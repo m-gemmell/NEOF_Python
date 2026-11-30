@@ -1,0 +1,41 @@
+---
+engine: knitr
+---
+# Transcription challenge
+![](/images/transcription.png){style="width:200px; background: white; border-radius:5px; border: 5px white solid" fig-align="center"}
+
+In a new __code cell__ create and run code to transcribe the DNA (__"DNA_string"__) to a RNA sequence.
+When a single strand of DNA is transcribed the resulting RNA strand is complemented with the relevant RNA bases.
+For example, the DNA sequence __"ACGT"__ will become the RNA sequence __"UGCA"__.
+
+Give this a good attempt, ensuring you copy and paste old code.
+
+The solution is in the below expandable box if you want to check your code or you need a quick hint.
+
+::: {.callout-note collapse="true"}
+## Transcribe loop
+```{python, eval=FALSE}
+#Transcribe
+#DNA string variable, yours does not need to be exactly the same
+DNA_string = "ATTCGAAGTCGTGTAGTACCGCGTATA"
+
+#Define our dictionary of transcripts
+transcripts = {
+  "A" : "U",
+  "T" : "A",
+  "G" : "C",
+  "C" : "G"
+}
+
+#Create an empty string to add the RNA bases to
+RNA = ""
+
+#Loop through each base in the string
+for base in DNA_string:
+  #Add the RNA base to the output string
+  RNA = RNA + transcripts[base]
+
+#Print the output string
+print(RNA)
+```
+:::

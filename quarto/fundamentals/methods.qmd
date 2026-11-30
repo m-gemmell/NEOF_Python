@@ -23,11 +23,15 @@ Let's try a couple of __<u id='method'>methods</u>__ associated with manipulatio
 sequencers = "illumina,oxford_nanopore,pac-bio"
 ```
 
+## Upper
+
 The `upper()` __<u id='method'>method</u>__ converts __<u id='string'>string</u> <u id='variable'>variables</u>__ to upper-case.
 
 ```{python, eval=FALSE}
 sequencers.upper()
 ```
+
+## Split
 
 The `split()` __<u id='method'>method</u>__ chops a <u id='string'>string</u> up wherever the specified sub-string occurs (comma in this case).
 
@@ -35,12 +39,16 @@ The `split()` __<u id='method'>method</u>__ chops a <u id='string'>string</u> up
 sequencers.split(",")
 ```
 
+## Multiple methods
+
 Multiple __<u id='method'>methods</u>__ can be used in one line. 
 This is the main advantage of the __<u id='method'>method</u>__ syntax.
 
 ```{python, eval=FALSE}
 sequencers.upper().split(",")
 ```
+
+## Count
 
 We can also use built-in __<u id='method'>methods</u>__ for some simple analysis using the "DNA1" __<u id='string'>string</u>__ generated earlier.
 Use the `count()` __<u id='method'>method</u>__ to count the number of each nucleotide in the string.
@@ -57,6 +65,8 @@ DNA1.count("G")
 ```{python, eval=FALSE}
 DNA1.count("T")
 ```
+
+## GC content
 
 By using the `len()` __<u id='function'>function</u>__ and the `count()` __<u id='method'>method</u>__, we can calculate the GC content of the DNA1 sequence:
 

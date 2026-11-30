@@ -1,0 +1,15 @@
+{
+  "hash": "70476f92b28004a52d22fc5d0b2d562c",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n# Nucleotide count comparison\n![](/images/abacus.png){style=\"width:200px; background: white; border-radius:5px\" fig-align=\"center\"}\n\nIn this page we'll compare the numbers of specific nucleotides between sequences.\nFor this we'll use the __method__ [`.count()`](/fundamentals/methods.qmd#count).\n\n## Compare counts of As\n\nCompare the counts of As of the **variables** `a` and `b`.\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Compare A content of a and b\nnt = \"A\"\nnt_count_1 = a.count(nt)\nnt_count_2 = b.count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n```\n:::\n\n\nCompare the counts of As of the **variables** `c` and `b`.\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Compare A content of c and b\nnt = \"A\"\nnt_count_1 = c.count(nt)\nnt_count_2 = b.count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n```\n:::\n\n\n## Case sensitivity\n\nYou will notice both pieces of code say the compared sequences don't have the same amounts of As.\nHowever `b` & `c` both have 2 As.\nThis result occurs as the __method__ `.count()` is case sensitive.\nTherefore, it's counting 2 As for `b` and only 1 for `c`.\n\n## Fixed A count comparison\n\nTo fix this case sensitivity issue we'll also use the __method__ [`.upper()`](/fundamentals/methods.qmd#upper).\nThis is good practice with DNA sequences.\n\nEdit your previous __code cells__ to:\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Compare A content of a and b\nnt = \"A\"\nnt_count_1 = a.upper().count(nt)\nnt_count_2 = b.upper().count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n```\n:::\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Compare A content of c and b\nnt = \"A\"\nnt_count_1 = c.upper().count(nt)\nnt_count_2 = b.upper().count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n```\n:::\n\n\nWhen you run the above code, they will now be correct for our purposes.",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

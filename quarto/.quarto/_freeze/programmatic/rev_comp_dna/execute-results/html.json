@@ -1,0 +1,15 @@
+{
+  "hash": "c16cf84fffe536828f57ca7f51eb5f65",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n\n# Reverse-complement a DNA sequence\n![](/images/reverse_complement.png){style=\"width:200px; background: white; border-radius:5px\" fig-align=\"center\"}\n\nTo generate the reverse complement we can use Python's built in `reversed()` **function** to reverse the __string__.\nThis reversed __string__ can then be used in the complementation. \nCopy your previous complementation code into a new __code cell__.\nEdit it to the below and run it.\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Reverse complement\n#DNA string variable, yours does not need to be exactly the same\nDNA_string = \"ATTCGAAGTCGTGTAGTACCGCGTATA\"\n\n#Define our dictionary of complements\ncomplements = {\n  \"A\" : \"T\",\n  \"T\" : \"A\",\n  \"G\" : \"C\",\n  \"C\" : \"G\"\n}\n\n#Create an empty string to add the complemented bases to\nrc_DNA = \"\"\n\n#Loop through each base in the reversed string\nfor base in reversed(DNA_string):\n  #Add the complemented base to the output string\n  rc_DNA = rc_DNA + complements[base]\n\n#Print the output string\nprint(rc_DNA)\n```\n:::\n\n\nRunning this new code will produce the reverse complement of our original DNA sequence.",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

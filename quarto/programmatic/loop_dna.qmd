@@ -1,0 +1,33 @@
+---
+engine: knitr
+---
+
+# Loop through DNA nucleotides
+![](/images/loop_thru_dna.png){style="width:200px; background: white; border-radius:5px; border: 5px solid white" fig-align="center"}
+
+**For loops** are extremely useful when we have a lot of values (for example, in a **list**) and we need to apply some commands to all of them.
+
+For demonstrative purposes the first code we will use will move through the DNA string, printing each base to the screen.
+
+Run the below code. 
+
+::: {.callout-note}
+Ensure lines inside a __for loop__ are indented. 
+Thankfully `jupyter-notebook` will automate a lot of this for you.
+:::
+
+```{python, eval=FALSE}
+#DNA string variable, yours does not need to be exactly the same
+DNA_string = "ATTCGAAGTCGTGTAGTACCGCGTATA"
+
+#Loop through each base in the string
+for base in DNA_string:
+  #Print the current base
+  print(base)
+```
+
+We can see from the output that the **loop** allows us to process each base in the string separately; in this case by printing them individually.
+
+::: {.callout-note}
+The __loop variable name__ `base` is arbitrary and chosen by us.
+:::

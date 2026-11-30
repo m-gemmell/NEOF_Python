@@ -562,5 +562,47 @@
   },
   "fundamentals/exercise.qmd": {
     "exercise.html": "74d88135"
+  },
+  "programmatic/logical_conditions.qmd": {
+    "logical_conditions.html": "9831d4ac"
+  },
+  "programmatic/if.qmd": {
+    "if.html": "e49e93c5"
+  },
+  "programmatic/if_else.qmd": {
+    "if_else.html": "6fb1c151"
+  },
+  "programmatic/dna_length.qmd": {
+    "dna_length.html": "e232686c"
+  },
+  "programmatic/nt_count.qmd": {
+    "nt_count.html": "f42fc584"
+  },
+  "programmatic/conditions_reflection.qmd": {
+    "conditions_reflection.html": "1faad1d8"
+  },
+  "programmatic/loops.qmd": {
+    "loops.html": "be211aaa"
+  },
+  "programmatic/for_loops.qmd": {
+    "for_loops.html": "5eb5b8e5"
+  },
+  "programmatic/loop_dna.qmd": {
+    "loop_dna.html": "13491903"
+  },
+  "programmatic/comp_dna.qmd": {
+    "comp_dna.html": "aad4f262"
+  },
+  "programmatic/rev_comp_dna.qmd": {
+    "rev_comp_dna.html": "d9c380cd"
+  },
+  "programmatic/transcription_challenge.qmd": {
+    "transcription_challenge.html": "674a35ed"
+  },
+  "programmatic/while_loops.qmd": {
+    "while_loops.html": "46c30944"
+  },
+  "programmatic/loop_reflections.qmd": {
+    "loop_reflections.html": "179db251"
   }
 }

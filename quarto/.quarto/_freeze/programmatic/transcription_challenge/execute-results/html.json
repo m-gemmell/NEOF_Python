@@ -1,0 +1,15 @@
+{
+  "hash": "271ff4cc317db7998005972527b943e3",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n# Transcription challenge\n![](/images/transcription.png){style=\"width:200px; background: white; border-radius:5px; border: 5px white solid\" fig-align=\"center\"}\n\nIn a new __code cell__ create and run code to transcribe the DNA (__\"DNA_string\"__) to a RNA sequence.\nWhen a single strand of DNA is transcribed the resulting RNA strand is complemented with the relevant RNA bases.\nFor example, the DNA sequence __\"ACGT\"__ will become the RNA sequence __\"UGCA\"__.\n\nGive this a good attempt, ensuring you copy and paste old code.\n\nThe solution is in the below expandable box if you want to check your code or you need a quick hint.\n\n::: {.callout-note collapse=\"true\"}\n## Transcribe loop\n\n::: {.cell}\n\n```{.python .cell-code}\n#Transcribe\n#DNA string variable, yours does not need to be exactly the same\nDNA_string = \"ATTCGAAGTCGTGTAGTACCGCGTATA\"\n\n#Define our dictionary of transcripts\ntranscripts = {\n  \"A\" : \"U\",\n  \"T\" : \"A\",\n  \"G\" : \"C\",\n  \"C\" : \"G\"\n}\n\n#Create an empty string to add the RNA bases to\nRNA = \"\"\n\n#Loop through each base in the string\nfor base in DNA_string:\n  #Add the RNA base to the output string\n  RNA = RNA + transcripts[base]\n\n#Print the output string\nprint(RNA)\n```\n:::\n\n:::",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

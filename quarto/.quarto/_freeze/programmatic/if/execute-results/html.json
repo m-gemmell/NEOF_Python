@@ -1,0 +1,15 @@
+{
+  "hash": "90ec06bc4005e6afecf1bf76416cd3e0",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n\n# If statements\n![](/images/switch.png){style=\"width:200px; background: white; border-radius:5px\" fig-align=\"center\"}\n\nBy testing whether certain comparisons evaluate as either **True** or **False**, we can change the flow of our programs.\n\nAn **if statement** is a programming statement which acts like a switch.\nIf the statement is **True**, the switch is activated.\nIf the statement is **False**, the switch remains inactivated.\n\nA generic **if statement** using pseudocode would have the following structure: <br>\n\n1.  If a condition is met:\n\n    2.  Perform a task\n\n## If examples\n\nTry out the examples below. \nYou will notice no results will appear when the conditions are `False`.\n\n\nDetermine if 1 is equal to 1.\nIf True print the statement \"1 is 1\".\n\n\n::: {.cell}\n\n```{.python .cell-code}\nif 1 == 1:\n  print(\"1 is 1\")\n```\n:::\n\n\nDetermine if \"team\" is not equal to \"teaim\".\nIf True print the statement \"There is no I in team\".\n\n\n::: {.cell}\n\n```{.python .cell-code}\nif \"team\" != \"teaim\":\n  print(\"There is no I in team\")\n```\n:::\n\n\nDetermine if the result of 2+2 is equal to 5.\nIf True print the statement \"4 is equal to 5\".\n\n\n::: {.cell}\n\n```{.python .cell-code}\nif (2+2) == 5:\n  print(\"4 is equal to 5\")\n```\n:::\n\n\nDetermine if the variable `x` is less than the variable `y`.\nIf True print a statement saying so.\n\n\n::: {.cell}\n\n```{.python .cell-code}\nx = 8 * 8\ny = 4 ** 3\nif x < y:\n  print(str(8*8) + \" is less than \" + str(4**3))\n```\n:::\n\n\nDetermine if the variable `x` is greater or equal to the variable `y`.\nIf True print a statement saying so.\n\n\n::: {.cell}\n\n```{.python .cell-code}\nif x >= y:\n  print(str(8*8) + \" is greater or equal to  \" + str(4**3))\n```\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

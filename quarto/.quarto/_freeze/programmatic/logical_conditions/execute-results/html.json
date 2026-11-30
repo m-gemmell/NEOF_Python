@@ -1,0 +1,15 @@
+{
+  "hash": "4c75872870b12686cd5accaf84038365",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n# Logical conditions\n![](/images/logical.png){style=\"width:200px; background: white; border-radius:5px\" fig-align=\"center\"}\n\nA powerful feature of most programming languages is the ability to compare values/**variables** and to make decisions based upon the outcome.\nThis type of behaviour is achieved using __logical conditions__.\n\nThe __conditions__ allowed depends on the type of data you are comparing.\nYou cannot use greater than (`>`) or less than (`<`) on **string variables** directly (although you could compare their lengths).\n\n## Python logical conditions\n\n**Python supports the following logical conditions:**\n\n- Equals: `a == b`\n- Does not equal: `a != b`\n- Less than: `a < b`\n- Less than or equal to: `a <= b`\n- Greater than: `a > b`\n- Greater than or equal to: `a >= b`\n\n## Examples\n\nAssign two string variables and determine if they are identical.\n\n\n::: {.cell}\n\n```{.python .cell-code}\na = \"ATTGCG\"\nb = \"AGCGAT\"\na==b\n```\n:::\n\n\nCompare various numbers using various **logical conditions**.\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Is 1 equal to 1?\n1 == 1\n#Is 2 equal to 10?\n2 == 10\n#Is 1 not equal to 1?\n1 != 1\n#Is 2 not equal to 10?\n2 != 10\n#Is 2 less than 10?\n2 < 10\n#Is 2 greater than 10?\n2 > 10\n#Is 1 greater or equal to 1\n1 >= 1\n#Is 1 less than or equal to 1?\n1 <= 1\n```\n:::\n\n\nCompare the lengths of your previously created `a` and `b` **variables**.\n\n\n::: {.cell}\n\n```{.python .cell-code}\nlen(a) == len(b)\n```\n:::\n\n\nThough useful to solely compare **variables**, these logical conditions are most typically used in **if** statements.",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

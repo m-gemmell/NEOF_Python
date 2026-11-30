@@ -1,0 +1,44 @@
+---
+engine: knitr
+---
+
+# DNA length comparison
+![](/images/measuring_tape.png){style="width:200px; background: white; border-radius: 5px" fig-align="center"}
+
+For our first **if else statement** we'll compare the lengths of the DNA **variables** we created in the last page.
+If the lengths are equal we'll print out a statement saying they are the same length.
+Else we'll print out a statement stating their length difference.
+
+## Length of a vs b
+
+Use the below code to compare the lengths of **variables** `a` and `b`.
+
+```{python, eval=FALSE}
+#Compare lengths of a and b
+dna1 = a
+dna2 = b
+if len(dna1) == len(dna2):
+  print("DNA sequences are the same length")
+else:
+  print("Length difference is " + str(len(dna1) - len(dna2)))
+```
+
+## Statement variables
+
+You may have noticed that we created the **variables** `dna1` and `dna2` to contain `a` and `b`.
+The **variables** `dna1` and `dna2` are then used in the **if else statement**.
+This is a common and useful practice when creating **statements** as it allows you to reuse the **statement** with other **variables** whilst not having to replace/change each instance of the **variables**.
+
+## Length of a vs c
+
+See the usefulness of **statement variables** in practice by copying your code for `a` vs `b` (the above code) into a new code cell and changing it to compare `a` vs `c` (the below code).
+
+```{python, eval=FALSE}
+#Compare lengths of a and c
+dna1 = a
+dna2 = c
+if len(dna1) == len(dna2):
+  print("DNA sequences are the same length")
+else:
+  print("Length difference is " + str(len(dna1) - len(dna2)))
+```

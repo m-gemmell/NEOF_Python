@@ -208,3 +208,7 @@ moth_visits_sep
 Fantastic! Hopefully you found those challenges helpful in practising and solidifying your python skills and knowledge.
 
 You can now save and __close and halt__ your __notebooks__.
+
+## Next step
+
+With the fundamental part complete you can continue onto the [Programmatic Python part](/programmatic/intro.qmd).

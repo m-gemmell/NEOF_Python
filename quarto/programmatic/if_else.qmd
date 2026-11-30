@@ -1,0 +1,34 @@
+---
+engine: knitr
+---
+# If else statements
+![](/images/wrong.png){style="width:200px; background: white; border-radius:5px; border: white 5px solid" fig-align="center"}
+
+We can also include an action for when the condition has not been met using **else**.
+The **else statement** works in conjunction with the **if** and offers a different action if the condition evaluated to **False**.
+
+1.  If a condition is met:
+    -   Perform a task
+2.  Else:
+    -   Do something else
+
+For example, we might have a string of nucleotide data which we want to move through, translating any thymine (T) bases into uracil (U).
+The other three bases (A, C, and G) do not require any processing.
+
+The **if** and **else statements** to do this would look something like (again, using pseudocode):
+
+1.  If the current nucleotide is "T":
+    -   Print "U"
+2.  Else:
+    -   Print the current nucleotide
+
+## DNA variables
+
+We will explore using __loops__ to move through data in the next section. For now, create the below __variables__ which we will use for some **if else statements** in the next two pages.
+
+```{python, eval=FALSE}
+#Create some DNA variables
+a = "ATTGCG"
+b = "AGCGAT"
+c = "GGTCATtat"
+```

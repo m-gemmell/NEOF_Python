@@ -1,0 +1,15 @@
+{
+  "hash": "1907fa470935118b7024c19cbaf18787",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n# If else statements\n![](/images/wrong.png){style=\"width:200px; background: white; border-radius:5px; border: white 5px solid\" fig-align=\"center\"}\n\nWe can also include an action for when the condition has not been met using **else**.\nThe **else statement** works in conjunction with the **if** and offers a different action if the condition evaluated to **False**.\n\n1.  If a condition is met:\n    -   Perform a task\n2.  Else:\n    -   Do something else\n\nFor example, we might have a string of nucleotide data which we want to move through, translating any thymine (T) bases into uracil (U).\nThe other three bases (A, C, and G) do not require any processing.\n\nThe **if** and **else statements** to do this would look something like (again, using pseudocode):\n\n1.  If the current nucleotide is \"T\":\n    -   Print \"U\"\n2.  Else:\n    -   Print the current nucleotide\n\n## DNA variables\n\nWe will explore using __loops__ to move through data in the next section. For now, create the below __variables__ which we will use for some **if else statements** in the next two pages.\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Create some DNA variables\na = \"ATTGCG\"\nb = \"AGCGAT\"\nc = \"GGTCATtat\"\n```\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

@@ -1,0 +1,61 @@
+---
+engine: knitr
+---
+# Logical conditions
+![](/images/logical.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+
+A powerful feature of most programming languages is the ability to compare values/**variables** and to make decisions based upon the outcome.
+This type of behaviour is achieved using __logical conditions__.
+
+The __conditions__ allowed depends on the type of data you are comparing.
+You cannot use greater than (`>`) or less than (`<`) on **string variables** directly (although you could compare their lengths).
+
+## Python logical conditions
+
+**Python supports the following logical conditions:**
+
+- Equals: `a == b`
+- Does not equal: `a != b`
+- Less than: `a < b`
+- Less than or equal to: `a <= b`
+- Greater than: `a > b`
+- Greater than or equal to: `a >= b`
+
+## Examples
+
+Assign two string variables and determine if they are identical.
+
+```{python, eval=FALSE}
+a = "ATTGCG"
+b = "AGCGAT"
+a==b
+```
+
+Compare various numbers using various **logical conditions**.
+
+```{python, eval=FALSE}
+#Is 1 equal to 1?
+1 == 1
+#Is 2 equal to 10?
+2 == 10
+#Is 1 not equal to 1?
+1 != 1
+#Is 2 not equal to 10?
+2 != 10
+#Is 2 less than 10?
+2 < 10
+#Is 2 greater than 10?
+2 > 10
+#Is 1 greater or equal to 1
+1 >= 1
+#Is 1 less than or equal to 1?
+1 <= 1
+```
+
+Compare the lengths of your previously created `a` and `b` **variables**.
+
+```{python, eval=FALSE}
+len(a) == len(b)
+```
+
+Though useful to solely compare **variables**, these logical conditions are most typically used in **if** statements.

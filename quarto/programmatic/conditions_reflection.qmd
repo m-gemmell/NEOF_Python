@@ -1,0 +1,8 @@
+# Conditions reflection
+![](/images/reflection.png){style="width:200px; background: white; border-radius:100px; border: white solid 5px" fig-align="center"}
+
+Marvellous! **If** and **else statements** can be used to make decisions in our programs by comparing values.
+This might be to check if two __strings__ are the same, two __lists__ contain the same number of items, or a __string__ of nucleotide data has 100 or more bases.
+We can think of them as switches.
+
+Often we need to make these **if**/**else** comparisons for every item in a data structure and to do this we can use __loops__.

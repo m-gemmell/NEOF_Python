@@ -208,7 +208,11 @@
     "href": "programmatic/intro.html",
     "title": "Programmatic python",
     "section": "",
-    "text": "Programmatic python"
+    "text": "In this section we are going to learn some programmatic Python coding including conditions and loops.\n\n\nCreate a new notebook called “03-Programmatic_coding”. Use this notebook in this chapter.\n\n\n\nAn overview of the sections in this part are below.\n\n\n\n\n\n\n\nLogical conditions are a powerful tool in many programming languages for comparison. In Python Logical conditions can be used to compare variables to inform decisions. This section will demonstrate this with the following types of statements:\n\nIf: If statements carry out a task if, and only if, the testing condition is True\nIf else: If else statements are like flow charts. They will carry out one task if True and another if False (i.e. else)\n\nYou will create statements with the two following sets of examples:\n\nDNA length comparison: Comparing the lengths of string variables in the form of DNA with len()\n\nCovers the use of statement variables to allow the easy reuse of statements\n\nNucleotide count comparison: Comparing the counts of a specific nucleotide between variables with .count()\n\nCovers case sensitivity and changing lower case to upper with .upper()",
+    "crumbs": [
+      "Programmatic",
+      "Programmatic python"
+    ]
   },
   {
     "objectID": "setup/jupyter.html",
@@ -824,7 +828,7 @@
     "href": "fundamentals/methods.html",
     "title": "Methods",
     "section": "",
-    "text": "Methods\n\n\n\n\n\nMethods are very similar to functions in that they process an input in some manner. They differ in that methods are associated with a particular data class (string, for example) and are called via the data itself.\nMethods are called using a different syntax; the variable is followed by . and the name of the method with a pair of braces.\nCreate a new markdown cell with the following:\n\n### Methods\n\nLet’s try a couple of methods associated with manipulation of string data:\n\n#Define a string called sequencers\nsequencers = \"illumina,oxford_nanopore,pac-bio\"\n\nThe upper() method converts string variables to upper-case.\n\nsequencers.upper()\n\nThe split() method chops a string up wherever the specified sub-string occurs (comma in this case).\n\nsequencers.split(\",\")\n\nMultiple methods can be used in one line. This is the main advantage of the method syntax.\n\nsequencers.upper().split(\",\")\n\nWe can also use built-in methods for some simple analysis using the “DNA1” string generated earlier. Use the count() method to count the number of each nucleotide in the string.\n\nDNA1.count(\"A\")\n\n\nDNA1.count(\"C\")\n\n\nDNA1.count(\"G\")\n\n\nDNA1.count(\"T\")\n\nBy using the len() function and the count() method, we can calculate the GC content of the DNA1 sequence:\n\n#Count the number of Gs and Cs in the sequence\nG_total = DNA1.count(\"G\")\nC_total = DNA1.count(\"C\")\n#Calculate the GC%\n((G_total + C_total) / len(DNA1)) * 100",
+    "text": "Methods are very similar to functions in that they process an input in some manner. They differ in that methods are associated with a particular data class (string, for example) and are called via the data itself.\nMethods are called using a different syntax; the variable is followed by . and the name of the method with a pair of braces.\nCreate a new markdown cell with the following:\n\n### Methods\n\nLet’s try a couple of methods associated with manipulation of string data:\n\n#Define a string called sequencers\nsequencers = \"illumina,oxford_nanopore,pac-bio\"\n\n\n\nThe upper() method converts string variables to upper-case.\n\nsequencers.upper()\n\n\n\n\nThe split() method chops a string up wherever the specified sub-string occurs (comma in this case).\n\nsequencers.split(\",\")\n\n\n\n\nMultiple methods can be used in one line. This is the main advantage of the method syntax.\n\nsequencers.upper().split(\",\")\n\n\n\n\nWe can also use built-in methods for some simple analysis using the “DNA1” string generated earlier. Use the count() method to count the number of each nucleotide in the string.\n\nDNA1.count(\"A\")\n\n\nDNA1.count(\"C\")\n\n\nDNA1.count(\"G\")\n\n\nDNA1.count(\"T\")\n\n\n\n\nBy using the len() function and the count() method, we can calculate the GC content of the DNA1 sequence:\n\n#Count the number of Gs and Cs in the sequence\nG_total = DNA1.count(\"G\")\nC_total = DNA1.count(\"C\")\n#Calculate the GC%\n((G_total + C_total) / len(DNA1)) * 100",
     "crumbs": [
       "Fundamentals",
       "Functions & methods",
@@ -1158,7 +1162,7 @@
     "href": "fundamentals/exercise.html",
     "title": "Fundamental exercise",
     "section": "",
-    "text": "To reinforce what you have learnt please attempt the challenges in this page.\nIn this exercise you are going to create, investigate, and manipulate data of UK moths found in light traps.\nSolutions are in the expandable boxes. Try your best to solve each challenge but use the solutions for help if you would like. Even if your method works it can be good to check the solution as there are many ways to do the same thing in python.\n\n\n\n\n\n\n\nCreate a new notebook called “02-Fundamental_exercises”. Use this notebook to carry out the challenges.\nRemember to use markdown cells to make headers and to save often.\n\n\n\n\n\n\n\n\n\n\nCreate a list variable called “moth_sightings_21sep” with the ordered string values:\n\n“Poplar Hawk-moth”\n“Elephant Hawk-moth”\n“Elephant Hawk-moth”\n“Cinnabar”\n“Poplar Hawk-moth”\n“Scarlet Tiger”\n“Scalloped Oak”\n\nThis is the species of the individual moths that visited the light trap on the 21st night of September.\nThen view the list.\n\n\n\n\n\n\nNoteMoth 1 solution\n\n\n\n\n\n\n#1\nmoth_sightings_21sep = [\"Poplar Hawk-moth\", \"Elephant Hawk-moth\", \"Elephant Hawk-moth\",\n                        \"Cinnabar\", \"Poplar Hawk-moth\", \"Scarlet Tiger\", \"Scalloped Oak\"]\nmoth_sightings_21sep\n\n\n\n\n\n\n\n\n\n\n\n\nUsing python code, calculate the percentage of individuals that were Elephant Hawk-moths in “moth_sightings_21sep”.\n\n\n\n\n\n\nTip\n\n\n\nOperators, the function len() and the method .count() (it can be used on string lists) will be useful.\n\n\n\n\n\n\n\n\nNoteMoth 2 solution\n\n\n\n\n\n\n#2\n(moth_sightings_21sep.count(\"Elephant Hawk-moth\") / len(moth_sightings_21sep)) * 100\n\n\n\n\n\n\n\n\n\n\n\n\nCreate a set called unique_moths from the “moth_sightings_21sep” list.\n\n\n\n\n\n\nNoteMoth 3 solution\n\n\n\n\n\n\n#3\nunique_moths = set(moth_sightings_21sep)\nunique_moths\n\n\n\n\n\n\n\n\n\n\n\n\nCreate a new list variable called “moth_sightings_22sep” with the ordered string values:\n\n“Poplar Hawk-moth”\n“Elephant Hawk-moth”\n“Elephant Hawk-moth”\n“Cinnabar”\n“Feathered Thorn”\n“Scarlet Tiger”\n“Elephant Hawk-moth”\n\n\n\n\n\n\n\nTip\n\n\n\nIt can be useful to copy, paste, and edit previous code.\n\n\n\n\n\n\n\n\nNoteMoth 4 solution\n\n\n\n\n\n\n#4\nmoth_sightings_22sep = [\"Poplar Hawk-moth\", \"Elephant Hawk-moth\", \"Elephant Hawk-moth\",\n                        \"Cinnabar\", \"Feathered Thorn\", \"Scarlet Tiger\", \"Elephant Hawk-moth\"]\nmoth_sightings_22sep\n\n\n\n\n\n\n\n\n\n\n\n\nAdd the string variable “Feathered Thorn” to the set “unique_moths”.\n\n\n\n\n\n\nNoteMoth 5 solution\n\n\n\n\n\n\n#5\nunique_moths.add(\"Feathered Thorn\")\nunique_moths\n\n\n\n\n\n\n\n\n\n\n\n\nThis is a multi stage challenge. Subset the lists in the following ways:\n\nSubset the 1st value of “moth_sightings_21sep”.\nSubset the 3rd to 5th values of “moth_sightings_22sep”.\nSubset the second last value of “moth_sightings_21sep”.\nSubset the first 4 values of “moth_sightings_22sep”.\nSubset the values from the 5th to the end of “moth_sightings_21sep”.\nSubset the three last values of “moth_sightings_22sep”.\n\n\n\n\n\n\n\nNoteMoth 6 solution\n\n\n\n\n\n\n#6.1\nmoth_sightings_21sep[0]\n\n\n#6.2\nmoth_sightings_22sep[2:5]\n\n\n#6.3\nmoth_sightings_21sep[-2]\n\n\n#6.4\nmoth_sightings_22sep[:4]\n\n\n#6.5\nmoth_sightings_21sep[4:]\n\n\n#6.6\nmoth_sightings_22sep[-3:]\n\n\n\n\n\n\n\n\n\n\n\n\nCreate a dictionary called “moth_visits_sep” containing the following key & value pairs:\n\n“Poplar Hawk-moth” : 45\n“Elephant Hawk-moth” : 72\n“Cinnabar” : 23\n“Scarlet Tiger” : 32\n“Scalloped Oak” : 10\n\n\n\n\n\n\n\nNoteMoth 7 solution\n\n\n\n\n\n\n#7\nmoth_visits_sep = {\n  \"Poplar Hawk-moth\" :  45, \n  \"Elephant Hawk-moth\" : 72,\n  \"Cinnabar\" : 23,\n  \"Scarlet Tiger\" : 32,\n  \"Scalloped Oak\" : 10\n}\nmoth_visits_sep\n\n\n\n\n\n\n\n\n\n\n\n\nAdd the key/value pair “Feathered Thorn” : 13 to the dictionary “moth_visits_sep”.\n\n\n\n\n\n\nNoteMoth 8 solution\n\n\n\n\n\n\n#8\nmoth_visits_sep[\"Feathered Thorn\"] = 13\nmoth_visits_sep\n\n\n\n\n\n\n\n\n\n\n\n\n\nFantastic! Hopefully you found those challenges helpful in practising and solidifying your python skills and knowledge.\nYou can now save and close and halt your notebooks.",
+    "text": "To reinforce what you have learnt please attempt the challenges in this page.\nIn this exercise you are going to create, investigate, and manipulate data of UK moths found in light traps.\nSolutions are in the expandable boxes. Try your best to solve each challenge but use the solutions for help if you would like. Even if your method works it can be good to check the solution as there are many ways to do the same thing in python.\n\n\n\n\n\n\n\nCreate a new notebook called “02-Fundamental_exercises”. Use this notebook to carry out the challenges.\nRemember to use markdown cells to make headers and to save often.\n\n\n\n\n\n\n\n\n\n\nCreate a list variable called “moth_sightings_21sep” with the ordered string values:\n\n“Poplar Hawk-moth”\n“Elephant Hawk-moth”\n“Elephant Hawk-moth”\n“Cinnabar”\n“Poplar Hawk-moth”\n“Scarlet Tiger”\n“Scalloped Oak”\n\nThis is the species of the individual moths that visited the light trap on the 21st night of September.\nThen view the list.\n\n\n\n\n\n\nNoteMoth 1 solution\n\n\n\n\n\n\n#1\nmoth_sightings_21sep = [\"Poplar Hawk-moth\", \"Elephant Hawk-moth\", \"Elephant Hawk-moth\",\n                        \"Cinnabar\", \"Poplar Hawk-moth\", \"Scarlet Tiger\", \"Scalloped Oak\"]\nmoth_sightings_21sep\n\n\n\n\n\n\n\n\n\n\n\n\nUsing python code, calculate the percentage of individuals that were Elephant Hawk-moths in “moth_sightings_21sep”.\n\n\n\n\n\n\nTip\n\n\n\nOperators, the function len() and the method .count() (it can be used on string lists) will be useful.\n\n\n\n\n\n\n\n\nNoteMoth 2 solution\n\n\n\n\n\n\n#2\n(moth_sightings_21sep.count(\"Elephant Hawk-moth\") / len(moth_sightings_21sep)) * 100\n\n\n\n\n\n\n\n\n\n\n\n\nCreate a set called unique_moths from the “moth_sightings_21sep” list.\n\n\n\n\n\n\nNoteMoth 3 solution\n\n\n\n\n\n\n#3\nunique_moths = set(moth_sightings_21sep)\nunique_moths\n\n\n\n\n\n\n\n\n\n\n\n\nCreate a new list variable called “moth_sightings_22sep” with the ordered string values:\n\n“Poplar Hawk-moth”\n“Elephant Hawk-moth”\n“Elephant Hawk-moth”\n“Cinnabar”\n“Feathered Thorn”\n“Scarlet Tiger”\n“Elephant Hawk-moth”\n\n\n\n\n\n\n\nTip\n\n\n\nIt can be useful to copy, paste, and edit previous code.\n\n\n\n\n\n\n\n\nNoteMoth 4 solution\n\n\n\n\n\n\n#4\nmoth_sightings_22sep = [\"Poplar Hawk-moth\", \"Elephant Hawk-moth\", \"Elephant Hawk-moth\",\n                        \"Cinnabar\", \"Feathered Thorn\", \"Scarlet Tiger\", \"Elephant Hawk-moth\"]\nmoth_sightings_22sep\n\n\n\n\n\n\n\n\n\n\n\n\nAdd the string variable “Feathered Thorn” to the set “unique_moths”.\n\n\n\n\n\n\nNoteMoth 5 solution\n\n\n\n\n\n\n#5\nunique_moths.add(\"Feathered Thorn\")\nunique_moths\n\n\n\n\n\n\n\n\n\n\n\n\nThis is a multi stage challenge. Subset the lists in the following ways:\n\nSubset the 1st value of “moth_sightings_21sep”.\nSubset the 3rd to 5th values of “moth_sightings_22sep”.\nSubset the second last value of “moth_sightings_21sep”.\nSubset the first 4 values of “moth_sightings_22sep”.\nSubset the values from the 5th to the end of “moth_sightings_21sep”.\nSubset the three last values of “moth_sightings_22sep”.\n\n\n\n\n\n\n\nNoteMoth 6 solution\n\n\n\n\n\n\n#6.1\nmoth_sightings_21sep[0]\n\n\n#6.2\nmoth_sightings_22sep[2:5]\n\n\n#6.3\nmoth_sightings_21sep[-2]\n\n\n#6.4\nmoth_sightings_22sep[:4]\n\n\n#6.5\nmoth_sightings_21sep[4:]\n\n\n#6.6\nmoth_sightings_22sep[-3:]\n\n\n\n\n\n\n\n\n\n\n\n\nCreate a dictionary called “moth_visits_sep” containing the following key & value pairs:\n\n“Poplar Hawk-moth” : 45\n“Elephant Hawk-moth” : 72\n“Cinnabar” : 23\n“Scarlet Tiger” : 32\n“Scalloped Oak” : 10\n\n\n\n\n\n\n\nNoteMoth 7 solution\n\n\n\n\n\n\n#7\nmoth_visits_sep = {\n  \"Poplar Hawk-moth\" :  45, \n  \"Elephant Hawk-moth\" : 72,\n  \"Cinnabar\" : 23,\n  \"Scarlet Tiger\" : 32,\n  \"Scalloped Oak\" : 10\n}\nmoth_visits_sep\n\n\n\n\n\n\n\n\n\n\n\n\nAdd the key/value pair “Feathered Thorn” : 13 to the dictionary “moth_visits_sep”.\n\n\n\n\n\n\nNoteMoth 8 solution\n\n\n\n\n\n\n#8\nmoth_visits_sep[\"Feathered Thorn\"] = 13\nmoth_visits_sep\n\n\n\n\n\n\n\n\n\n\n\n\n\nFantastic! Hopefully you found those challenges helpful in practising and solidifying your python skills and knowledge.\nYou can now save and close and halt your notebooks.\n\n\n\nWith the fundamental part complete you can continue onto the Programmatic Python part.",
     "crumbs": [
       "Fundamentals",
       "Fundamental exercise"
@@ -1206,6 +1210,435 @@
     "crumbs": [
       "Fundamentals",
       "Python fundamentals"
+    ]
+  },
+  {
+    "objectID": "fundamentals/exercise.html#next-step",
+    "href": "fundamentals/exercise.html#next-step",
+    "title": "Fundamental exercise",
+    "section": "",
+    "text": "With the fundamental part complete you can continue onto the Programmatic Python part.",
+    "crumbs": [
+      "Fundamentals",
+      "Fundamental exercise"
+    ]
+  },
+  {
+    "objectID": "programmatic/intro.html#setup",
+    "href": "programmatic/intro.html#setup",
+    "title": "Programmatic python",
+    "section": "",
+    "text": "Create a new notebook called “03-Programmatic_coding”. Use this notebook in this chapter.",
+    "crumbs": [
+      "Programmatic",
+      "Programmatic python"
+    ]
+  },
+  {
+    "objectID": "programmatic/logical_conditions.html",
+    "href": "programmatic/logical_conditions.html",
+    "title": "Logical conditions",
+    "section": "",
+    "text": "A powerful feature of most programming languages is the ability to compare values/variables and to make decisions based upon the outcome. This type of behaviour is achieved using logical conditions.\nThe conditions allowed depends on the type of data you are comparing. You cannot use greater than (&gt;) or less than (&lt;) on string variables directly (although you could compare their lengths).\n\n\nPython supports the following logical conditions:\n\nEquals: a == b\nDoes not equal: a != b\nLess than: a &lt; b\nLess than or equal to: a &lt;= b\nGreater than: a &gt; b\nGreater than or equal to: a &gt;= b\n\n\n\n\nAssign two string variables and determine if they are identical.\n\na = \"ATTGCG\"\nb = \"AGCGAT\"\na==b\n\nCompare various numbers using various logical conditions.\n\n#Is 1 equal to 1?\n1 == 1\n#Is 2 equal to 10?\n2 == 10\n#Is 1 not equal to 1?\n1 != 1\n#Is 2 not equal to 10?\n2 != 10\n#Is 2 less than 10?\n2 &lt; 10\n#Is 2 greater than 10?\n2 &gt; 10\n#Is 1 greater or equal to 1\n1 &gt;= 1\n#Is 1 less than or equal to 1?\n1 &lt;= 1\n\nCompare the lengths of your previously created a and b variables.\n\nlen(a) == len(b)\n\nThough useful to solely compare variables, these logical conditions are most typically used in if statements.",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Logical conditions"
+    ]
+  },
+  {
+    "objectID": "programmatic/logical_conditions.html#logical-conditions",
+    "href": "programmatic/logical_conditions.html#logical-conditions",
+    "title": "NEOF Python for bioinformatics",
+    "section": "",
+    "text": "A powerful feature of most programming languages is the ability to compare values/variables and to make decisions based upon the outcome. This type of behaviour is achieved using logical conditions.\nThe conditions allowed depends on the type of data you are comparing. You cannot use greater than (&gt;) or less than (&lt;) on string variables directly (although you could compare their lengths).\nPython supports the following logical conditions:\n\nEquals: a == b\nDoes not equal: a != b\nLess than: a &lt; b\nLess than or equal to: a &lt;= b\nGreater than: a &gt; b\nGreater than or equal to: a &gt;= b\n\nTry the following:\n\na = \"ATTGCG\"\nb = \"AGCGAT\"\na==b\n\n\nlen(a) == len(b)\n\nThese logical conditions are most typically used in if statements.",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Logical conditions"
+    ]
+  },
+  {
+    "objectID": "programmatic/if.html",
+    "href": "programmatic/if.html",
+    "title": "If statements",
+    "section": "",
+    "text": "By testing whether certain comparisons evaluate as either True or False, we can change the flow of our programs.\nAn if statement is a programming statement which acts like a switch. If the statement is True, the switch is activated. If the statement is False, the switch remains inactivated.\nA generic if statement using pseudocode would have the following structure: \n\nIf a condition is met:\n\nPerform a task\n\n\n\n\nTry out the examples below. You will notice no results will appear when the conditions are False.\nDetermine if 1 is equal to 1. If True print the statement “1 is 1”.\n\nif 1 == 1:\n  print(\"1 is 1\")\n\nDetermine if “team” is not equal to “teaim”. If True print the statement “There is no I in team”.\n\nif \"team\" != \"teaim\":\n  print(\"There is no I in team\")\n\nDetermine if the result of 2+2 is equal to 5. If True print the statement “4 is equal to 5”.\n\nif (2+2) == 5:\n  print(\"4 is equal to 5\")\n\nDetermine if the variable x is less than the variable y. If True print a statement saying so.\n\nx = 8 * 8\ny = 4 ** 3\nif x &lt; y:\n  print(str(8*8) + \" is less than \" + str(4**3))\n\nDetermine if the variable x is greater or equal to the variable y. If True print a statement saying so.\n\nif x &gt;= y:\n  print(str(8*8) + \" is greater or equal to  \" + str(4**3))",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "If statements"
+    ]
+  },
+  {
+    "objectID": "programmatic/if_else.html",
+    "href": "programmatic/if_else.html",
+    "title": "If else statements",
+    "section": "",
+    "text": "We can also include an action for when the condition has not been met using else. The else statement works in conjunction with the if and offers a different action if the condition evaluated to False.\n\nIf a condition is met:\n\nPerform a task\n\nElse:\n\nDo something else\n\n\nFor example, we might have a string of nucleotide data which we want to move through, translating any thymine (T) bases into uracil (U). The other three bases (A, C, and G) do not require any processing.\nThe if and else statements to do this would look something like (again, using pseudocode):\n\nIf the current nucleotide is “T”:\n\nPrint “U”\n\nElse:\n\nPrint the current nucleotide\n\n\n\n\nWe will explore using loops to move through data in the next section. For now, create the below variables which we will use for some if else statements in the next two pages.\n\n#Create some DNA variables\na = \"ATTGCG\"\nb = \"AGCGAT\"\nc = \"GGTCATtat\"",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "If else statements"
+    ]
+  },
+  {
+    "objectID": "programmatic/dna_length.html",
+    "href": "programmatic/dna_length.html",
+    "title": "DNA length comparison",
+    "section": "",
+    "text": "For our first if else statement we’ll compare the lengths of the DNA variables we created in the last page. If the lengths are equal we’ll print out a statement saying they are the same length. Else we’ll print out a statement stating their length difference.\n\n\nUse the below code to compare the lengths of variables a and b.\n\n#Compare lengths of a and b\ndna1 = a\ndna2 = b\nif len(dna1) == len(dna2):\n  print(\"DNA sequences are the same length\")\nelse:\n  print(\"Length difference is \" + str(len(dna1) - len(dna2)))\n\n\n\n\nYou may have noticed that we created the variables dna1 and dna2 to contain a and b. The variables dna1 and dna2 are then used in the if else statement. This is a common and useful practice when creating statements as it allows you to reuse the statement with other variables whilst not having to replace/change each instance of the variables.\n\n\n\nSee the usefulness of statement variables in practice by copying your code for a vs b (the above code) into a new code cell and changing it to compare a vs c (the below code).\n\n#Compare lengths of a and c\ndna1 = a\ndna2 = c\nif len(dna1) == len(dna2):\n  print(\"DNA sequences are the same length\")\nelse:\n  print(\"Length difference is \" + str(len(dna1) - len(dna2)))",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "DNA length comparison"
+    ]
+  },
+  {
+    "objectID": "programmatic/nt_count.html",
+    "href": "programmatic/nt_count.html",
+    "title": "Nucleotide count comparison",
+    "section": "",
+    "text": "In this page we’ll compare the numbers of specific nucleotides between sequences. For this we’ll use the method .count().\n\n\nCompare the counts of As of the variables a and b.\n\n#Compare A content of a and b\nnt = \"A\"\nnt_count_1 = a.count(nt)\nnt_count_2 = b.count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n\nCompare the counts of As of the variables c and b.\n\n#Compare A content of c and b\nnt = \"A\"\nnt_count_1 = c.count(nt)\nnt_count_2 = b.count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n\n\n\n\nYou will notice both pieces of code say the compared sequences don’t have the same amounts of As. However b & c both have 2 As. This result occurs as the method .count() is case sensitive. Therefore, it’s counting 2 As for b and only 1 for c.\n\n\n\nTo fix this case sensitivity issue we’ll also use the method .upper(). This is good practice with DNA sequences.\nEdit your previous code cells to:\n\n#Compare A content of a and b\nnt = \"A\"\nnt_count_1 = a.upper().count(nt)\nnt_count_2 = b.upper().count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n\n\n#Compare A content of c and b\nnt = \"A\"\nnt_count_1 = c.upper().count(nt)\nnt_count_2 = b.upper().count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n\nWhen you run the above code, they will now be correct for our purposes.",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Nucleotide count comparison"
+    ]
+  },
+  {
+    "objectID": "programmatic/conditions_reflection.html",
+    "href": "programmatic/conditions_reflection.html",
+    "title": "Conditions reflection",
+    "section": "",
+    "text": "Conditions reflection\n\n\n\n\n\nMarvellous! If and else statements can be used to make decisions in our programs by comparing values. This might be to check if two strings are the same, two lists contain the same number of items, or a string of nucleotide data has 100 or more bases. We can think of them as switches.\nOften we need to make these if/else comparisons for every item in a data structure and to do this we can use loops.",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Conditions reflection"
+    ]
+  },
+  {
+    "objectID": "programmatic/loops.html",
+    "href": "programmatic/loops.html",
+    "title": "Repeating instructions",
+    "section": "",
+    "text": "Repeating instructions\n\n\n\n\n\nWe now have some knowledge of Python data structures (lists, sets, and dictionaries), what type of data they hold, and how we can access the elements within them.\nHow might we apply something to each element of a list? Perhaps we need to count the number of characters in each entry in the list?\nWhere we need to apply the same commands to every item in a data structure, we can use a loop. This means that we do not need to manually apply the commands to every item in the list, one at a time.\nThere are several types of loop; we will cover some of the most important in this section.\n\n\n\n\n\n\nNote\n\n\n\nContinue using the notebook “03-Programmatic_coding” for this chapter.",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "Repeating instructions"
+    ]
+  },
+  {
+    "objectID": "programmatic/for_loops.html",
+    "href": "programmatic/for_loops.html",
+    "title": "For Loops",
+    "section": "",
+    "text": "For Loops\n\n\n\n\n\nOne of the most important and most common type of loops is the for loop.\nThe for loop runs through a set of variables (such as those in our list) and applies a command (or series of commands) to each element once. This is the loop that you will most often encounter.\nImagine you have a bag of 10 potatoes that you need to peel and put into a pot.\n\n \n\nUsing some pseudocode we can imagine how this script might look:\n\nfrom bag_of_potatoes pick up potato_01\npeel potato_01\nput potato_01 into pot\nfrom bag_of_potatoes pick up potato_02\npeel potato_02\nput potato_02 into pot ….(and so on)\n\nYou can see how inefficient this code is, especially if it was a particularly large bag of potatoes!\nInstead, we can use a for loop to recycle the code.\n\nfor each potato in bag_of_potatoes:\n\npeel potato\nput potato into pot\n\n\nThis loop would run until the bag of potatoes is empty, achieving the job in just three lines of code.\nThis pseudocode is actually very similar to the required Python syntax. The generic format of a for loop is:\n\nfor &lt;value&gt; in &lt;data_structure&gt;:\n  do something\n\nNote the colon (:) starting the loop and the tab indent of any commands inside the loop.",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "For Loops"
+    ]
+  },
+  {
+    "objectID": "programmatic/loop_dna.html",
+    "href": "programmatic/loop_dna.html",
+    "title": "Loop through DNA nucleotides",
+    "section": "",
+    "text": "Loop through DNA nucleotides\n\n\n\n\n\nFor loops are extremely useful when we have a lot of values (for example, in a list) and we need to apply some commands to all of them.\nFor demonstrative purposes the first code we will use will move through the DNA string, printing each base to the screen.\nRun the below code.\n\n\n\n\n\n\nNote\n\n\n\nEnsure lines inside a for loop are indented. Thankfully jupyter-notebook will automate a lot of this for you.\n\n\n\n#DNA string variable, yours does not need to be exactly the same\nDNA_string = \"ATTCGAAGTCGTGTAGTACCGCGTATA\"\n\n#Loop through each base in the string\nfor base in DNA_string:\n  #Print the current base\n  print(base)\n\nWe can see from the output that the loop allows us to process each base in the string separately; in this case by printing them individually.\n\n\n\n\n\n\nNote\n\n\n\nThe loop variable name base is arbitrary and chosen by us.",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "Loop through DNA nucleotides"
+    ]
+  },
+  {
+    "objectID": "programmatic/comp_dna.html",
+    "href": "programmatic/comp_dna.html",
+    "title": "Complement a DNA sequence",
+    "section": "",
+    "text": "Complement a DNA sequence\n\n\n\n\n\nNext, let’s use this loop functionality to do something useful to each base such as converting each nucleotide to the appropriate complement base.\nFor this, we will use a dictionary to swap each base for the complement. Recall that a dictionary has a key and value for each entry. We can define the ‘standard’ base as the key, and the ‘complement’ as the value.\nCreate and run the below code in a new code cell. With the code we first create the dictionary holding the complementary pairs of bases. This needs to come before the for loop.\n\n\n\n\n\n\nNote\n\n\n\nEach of the four lines of the dictionary need to have a leading TAB character.\n\n\n\n#Complement\n#DNA string variable, yours does not need to be exactly the same\nDNA_string = \"ATTCGAAGTCGTGTAGTACCGCGTATA\"\n\n#Define our dictionary of complements\ncomplements = {\n  \"A\" : \"T\",\n  \"T\" : \"A\",\n  \"G\" : \"C\",\n  \"C\" : \"G\"\n}\n\n#Loop through each base in the string\nfor base in DNA_string:\n  #Print the complemented base\n  print(complements[base])\n\nThe code will print out the complementary base for each iteration of the loop.\nMost likely we won’t want our output to consist of separate bases on their own lines. We can therefore build up an ‘output string’ to format the complemented sequence. The complemented base is added to the variable complement_DNA each time and the whole string is printed at the end.\nEdit, your previous code to the following:\n\n\n\n\n\n\nNote\n\n\n\nThe variable complement_DNA needs to be created before the for loop is run.\n\n\n\n#Complement\n#DNA string variable, yours does not need to be exactly the same\nDNA_string = \"ATTCGAAGTCGTGTAGTACCGCGTATA\"\n\n#Define our dictionary of complements\ncomplements = {\n  \"A\" : \"T\",\n  \"T\" : \"A\",\n  \"G\" : \"C\",\n  \"C\" : \"G\"\n}\n\n#Create an empty string to add the complemented bases to\ncomplement_DNA = \"\"\n\n#Loop through each base in the string\nfor base in DNA_string:\n  #Print the complemented base\n  #print(complements[base])\n  #Add the complemented base to the output string\n  complement_DNA = complement_DNA + complements[base]\n\n#Print the output string\nprint(complement_DNA)\n\nNow you have a variable containing the complemented sequences.",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "Complement a DNA sequence"
+    ]
+  },
+  {
+    "objectID": "programmatic/rev_comp_dna.html",
+    "href": "programmatic/rev_comp_dna.html",
+    "title": "Reverse-complement a DNA sequence",
+    "section": "",
+    "text": "Reverse-complement a DNA sequence\n\n\n\n\n\nTo generate the reverse complement we can use Python’s built in reversed() function to reverse the string. This reversed string can then be used in the complementation. Copy your previous complementation code into a new code cell. Edit it to the below and run it.\n\n#Reverse complement\n#DNA string variable, yours does not need to be exactly the same\nDNA_string = \"ATTCGAAGTCGTGTAGTACCGCGTATA\"\n\n#Define our dictionary of complements\ncomplements = {\n  \"A\" : \"T\",\n  \"T\" : \"A\",\n  \"G\" : \"C\",\n  \"C\" : \"G\"\n}\n\n#Create an empty string to add the complemented bases to\nrc_DNA = \"\"\n\n#Loop through each base in the reversed string\nfor base in reversed(DNA_string):\n  #Add the complemented base to the output string\n  rc_DNA = rc_DNA + complements[base]\n\n#Print the output string\nprint(rc_DNA)\n\nRunning this new code will produce the reverse complement of our original DNA sequence.",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "Reverse-complement a DNA sequence"
+    ]
+  },
+  {
+    "objectID": "programmatic/transcription_challenge.html",
+    "href": "programmatic/transcription_challenge.html",
+    "title": "Transcription challenge",
+    "section": "",
+    "text": "Transcription challenge\n\n\n\n\n\nIn a new code cell create and run code to transcribe the DNA (“DNA_string”) to a RNA sequence. When a single strand of DNA is transcribed the resulting RNA strand is complemented with the relevant RNA bases. For example, the DNA sequence “ACGT” will become the RNA sequence “UGCA”.\nGive this a good attempt, ensuring you copy and paste old code.\nThe solution is in the below expandable box if you want to check your code or you need a quick hint.\n\n\n\n\n\n\nNoteTranscribe loop\n\n\n\n\n\n\n#Transcribe\n#DNA string variable, yours does not need to be exactly the same\nDNA_string = \"ATTCGAAGTCGTGTAGTACCGCGTATA\"\n\n#Define our dictionary of transcripts\ntranscripts = {\n  \"A\" : \"U\",\n  \"T\" : \"A\",\n  \"G\" : \"C\",\n  \"C\" : \"G\"\n}\n\n#Create an empty string to add the RNA bases to\nRNA = \"\"\n\n#Loop through each base in the string\nfor base in DNA_string:\n  #Add the RNA base to the output string\n  RNA = RNA + transcripts[base]\n\n#Print the output string\nprint(RNA)",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "Transcription challenge"
+    ]
+  },
+  {
+    "objectID": "programmatic/while_loops.html",
+    "href": "programmatic/while_loops.html",
+    "title": "While loops",
+    "section": "",
+    "text": "While loops\n\n\n\n\n\nThe other type of loop you might encounter is the while loop. A while loop continues to run while a statement remains True. For example, returning to our bag of potatoes, a while loop for the same job might look like this:\n\nwhile bag_of_potatoes is not empty :\n\npeel potato\nput potato into pot\n\n\nThis loop would run until the last potato has been prepared, at which point the while statement would return False and the loop would be stopped.\nThe generic format of a while loop is as follows:\n\nwhile &lt;condition&gt; :\n  do something\n\nBelow are a few examples of while loops you can create and run. Ensure you understand why the code is giving you the output. If you are not sure please ask a demonstrator.\n\nx = 1\n#While loop\nwhile x &lt; 10:\n  x = x + 1\nx\n\n\nx = 1\n#Create new list containing 1 to add loop data to\nnum_list = [x]\n#While loop\nwhile x &gt;= -9:\n  x = x - 2\n  num_list.append(x)\nnum_list\n\n\n#Find first number after 101 that is divisible by 37\nx  = 101\n#Use modulus operator to end loop when the remainder from division is 0\nwhile (x % 37) != 0:\n  x = x + 1\nx\n\nWhile loops are much less commonly used and we will not spend any more time on them in this book. Hopefully you can see the difference between a for loop and a while loop and have an idea of how they run.",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "While loops"
+    ]
+  },
+  {
+    "objectID": "programmatic/loop_reflections.html",
+    "href": "programmatic/loop_reflections.html",
+    "title": "Loop reflection",
+    "section": "",
+    "text": "Perfect! Loops are really useful when we need to perform the same task, or commands, over-and-over again. Where we have data stored in a data structure such as a list, we can apply something to everything in the list using a for loop. This is an efficient way to code as it means we do not need to duplicate the instructions.\n\n\n\n\n\n\n\nYou can control loops further using break, continue and pass statements. We won’t cover these in this tutorial as they are much less common. You can find good resources covering Python control statements online.\n\n\n\nThe next part to cover is Genomic data analysis with Python",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "Loop reflection"
+    ]
+  },
+  {
+    "objectID": "programmatic/loop_reflections.html#further-control-statements",
+    "href": "programmatic/loop_reflections.html#further-control-statements",
+    "title": "Loop reflection",
+    "section": "",
+    "text": "You can control loops further using break, continue and pass statements. We won’t cover these in this tutorial as they are much less common. You can find good resources covering Python control statements online.",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "Loop reflection"
+    ]
+  },
+  {
+    "objectID": "programmatic/loop_reflections.html#next-step",
+    "href": "programmatic/loop_reflections.html#next-step",
+    "title": "Loop reflection",
+    "section": "",
+    "text": "The next part to cover is Genomic data analysis with Python",
+    "crumbs": [
+      "Programmatic",
+      "Loops",
+      "Loop reflection"
+    ]
+  },
+  {
+    "objectID": "programmatic/intro.html#sections",
+    "href": "programmatic/intro.html#sections",
+    "title": "Programmatic python",
+    "section": "",
+    "text": "An overview of the sections in this part are below.\n\n\n\n\n\n\n\nLogical conditions are a powerful tool in many programming languages for comparison. In Python Logical conditions can be used to compare variables to inform decisions. This section will demonstrate this with the following types of statements:\n\nIf: If statements carry out a task if, and only if, the testing condition is True\nIf else: If else statements are like flow charts. They will carry out one task if True and another if False (i.e. else)\n\nYou will create statements with the two following sets of examples:\n\nDNA length comparison: Comparing the lengths of string variables in the form of DNA with len()\n\nCovers the use of statement variables to allow the easy reuse of statements\n\nNucleotide count comparison: Comparing the counts of a specific nucleotide between variables with .count()\n\nCovers case sensitivity and changing lower case to upper with .upper()",
+    "crumbs": [
+      "Programmatic",
+      "Programmatic python"
+    ]
+  },
+  {
+    "objectID": "programmatic/logical_conditions.html#python-logical-conditions",
+    "href": "programmatic/logical_conditions.html#python-logical-conditions",
+    "title": "Logical conditions",
+    "section": "",
+    "text": "Python supports the following logical conditions:\n\nEquals: a == b\nDoes not equal: a != b\nLess than: a &lt; b\nLess than or equal to: a &lt;= b\nGreater than: a &gt; b\nGreater than or equal to: a &gt;= b",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Logical conditions"
+    ]
+  },
+  {
+    "objectID": "programmatic/logical_conditions.html#examples",
+    "href": "programmatic/logical_conditions.html#examples",
+    "title": "Logical conditions",
+    "section": "",
+    "text": "Assign two string variables and determine if they are identical.\n\na = \"ATTGCG\"\nb = \"AGCGAT\"\na==b\n\nCompare various numbers using various logical conditions.\n\n#Is 1 equal to 1?\n1 == 1\n#Is 2 equal to 10?\n2 == 10\n#Is 1 not equal to 1?\n1 != 1\n#Is 2 not equal to 10?\n2 != 10\n#Is 2 less than 10?\n2 &lt; 10\n#Is 2 greater than 10?\n2 &gt; 10\n#Is 1 greater or equal to 1\n1 &gt;= 1\n#Is 1 less than or equal to 1?\n1 &lt;= 1\n\nCompare the lengths of your previously created a and b variables.\n\nlen(a) == len(b)\n\nThough useful to solely compare variables, these logical conditions are most typically used in if statements.",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Logical conditions"
+    ]
+  },
+  {
+    "objectID": "programmatic/if.html#if-examples",
+    "href": "programmatic/if.html#if-examples",
+    "title": "If statements",
+    "section": "",
+    "text": "Try out the examples below. You will notice no results will appear when the conditions are False.\nDetermine if 1 is equal to 1. If True print the statement “1 is 1”.\n\nif 1 == 1:\n  print(\"1 is 1\")\n\nDetermine if “team” is not equal to “teaim”. If True print the statement “There is no I in team”.\n\nif \"team\" != \"teaim\":\n  print(\"There is no I in team\")\n\nDetermine if the result of 2+2 is equal to 5. If True print the statement “4 is equal to 5”.\n\nif (2+2) == 5:\n  print(\"4 is equal to 5\")\n\nDetermine if the variable x is less than the variable y. If True print a statement saying so.\n\nx = 8 * 8\ny = 4 ** 3\nif x &lt; y:\n  print(str(8*8) + \" is less than \" + str(4**3))\n\nDetermine if the variable x is greater or equal to the variable y. If True print a statement saying so.\n\nif x &gt;= y:\n  print(str(8*8) + \" is greater or equal to  \" + str(4**3))",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "If statements"
+    ]
+  },
+  {
+    "objectID": "programmatic/if_else.html#dna-variables",
+    "href": "programmatic/if_else.html#dna-variables",
+    "title": "If else statements",
+    "section": "",
+    "text": "We will explore using loops to move through data in the next section. For now, create the below variables which we will use for some if else statements in the next two pages.\n\n#Create some DNA variables\na = \"ATTGCG\"\nb = \"AGCGAT\"\nc = \"GGTCATtat\"",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "If else statements"
+    ]
+  },
+  {
+    "objectID": "programmatic/dna_length.html#length-of-a-vs-b",
+    "href": "programmatic/dna_length.html#length-of-a-vs-b",
+    "title": "DNA length comparison",
+    "section": "",
+    "text": "Use the below code to compare the lengths of variables a and b.\n\n#Compare lengths of a and b\ndna1 = a\ndna2 = b\nif len(dna1) == len(dna2):\n  print(\"DNA sequences are the same length\")\nelse:\n  print(\"Length difference is \" + str(len(dna1) - len(dna2)))",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "DNA length comparison"
+    ]
+  },
+  {
+    "objectID": "programmatic/dna_length.html#length-of-a-vs-c",
+    "href": "programmatic/dna_length.html#length-of-a-vs-c",
+    "title": "DNA length comparison",
+    "section": "",
+    "text": "See the usefulness of statement variables in practice by copying your code for a vs b (the above code) into a new code cell and changing it to compare a vs c (the below code).\n\n#Compare lengths of a and c\ndna1 = a\ndna2 = c\nif len(dna1) == len(dna2):\n  print(\"DNA sequences are the same length\")\nelse:\n  print(\"Length difference is \" + str(len(dna1) - len(dna2)))",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "DNA length comparison"
+    ]
+  },
+  {
+    "objectID": "programmatic/dna_length.html#statement-variables",
+    "href": "programmatic/dna_length.html#statement-variables",
+    "title": "DNA length comparison",
+    "section": "",
+    "text": "You may have noticed that we created the variables dna1 and dna2 to contain a and b. The variables dna1 and dna2 are then used in the if else statement. This is a common and useful practice when creating statements as it allows you to reuse the statement with other variables whilst not having to replace/change each instance of the variables.",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "DNA length comparison"
+    ]
+  },
+  {
+    "objectID": "fundamentals/methods.html#upper",
+    "href": "fundamentals/methods.html#upper",
+    "title": "Methods",
+    "section": "",
+    "text": "The upper() method converts string variables to upper-case.\n\nsequencers.upper()",
+    "crumbs": [
+      "Fundamentals",
+      "Functions & methods",
+      "Methods"
+    ]
+  },
+  {
+    "objectID": "fundamentals/methods.html#split",
+    "href": "fundamentals/methods.html#split",
+    "title": "Methods",
+    "section": "",
+    "text": "The split() method chops a string up wherever the specified sub-string occurs (comma in this case).\n\nsequencers.split(\",\")",
+    "crumbs": [
+      "Fundamentals",
+      "Functions & methods",
+      "Methods"
+    ]
+  },
+  {
+    "objectID": "fundamentals/methods.html#multiple-methods",
+    "href": "fundamentals/methods.html#multiple-methods",
+    "title": "Methods",
+    "section": "",
+    "text": "Multiple methods can be used in one line. This is the main advantage of the method syntax.\n\nsequencers.upper().split(\",\")",
+    "crumbs": [
+      "Fundamentals",
+      "Functions & methods",
+      "Methods"
+    ]
+  },
+  {
+    "objectID": "fundamentals/methods.html#count",
+    "href": "fundamentals/methods.html#count",
+    "title": "Methods",
+    "section": "",
+    "text": "We can also use built-in methods for some simple analysis using the “DNA1” string generated earlier. Use the count() method to count the number of each nucleotide in the string.\n\nDNA1.count(\"A\")\n\n\nDNA1.count(\"C\")\n\n\nDNA1.count(\"G\")\n\n\nDNA1.count(\"T\")",
+    "crumbs": [
+      "Fundamentals",
+      "Functions & methods",
+      "Methods"
+    ]
+  },
+  {
+    "objectID": "fundamentals/methods.html#len",
+    "href": "fundamentals/methods.html#len",
+    "title": "Methods",
+    "section": "",
+    "text": "By using the len() function and the count() method, we can calculate the GC content of the DNA1 sequence:\n\n#Count the number of Gs and Cs in the sequence\nG_total = DNA1.count(\"G\")\nC_total = DNA1.count(\"C\")\n#Calculate the GC%\n((G_total + C_total) / len(DNA1)) * 100",
+    "crumbs": [
+      "Fundamentals",
+      "Functions & methods",
+      "Methods"
+    ]
+  },
+  {
+    "objectID": "fundamentals/methods.html#gc-content",
+    "href": "fundamentals/methods.html#gc-content",
+    "title": "Methods",
+    "section": "",
+    "text": "By using the len() function and the count() method, we can calculate the GC content of the DNA1 sequence:\n\n#Count the number of Gs and Cs in the sequence\nG_total = DNA1.count(\"G\")\nC_total = DNA1.count(\"C\")\n#Calculate the GC%\n((G_total + C_total) / len(DNA1)) * 100",
+    "crumbs": [
+      "Fundamentals",
+      "Functions & methods",
+      "Methods"
+    ]
+  },
+  {
+    "objectID": "programmatic/nt_count.html#compare-counts-of-as",
+    "href": "programmatic/nt_count.html#compare-counts-of-as",
+    "title": "Nucleotide count comparison",
+    "section": "",
+    "text": "Compare the counts of As of the variables a and b.\n\n#Compare A content of a and b\nnt = \"A\"\nnt_count_1 = a.count(nt)\nnt_count_2 = b.count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n\nCompare the counts of As of the variables c and b.\n\n#Compare A content of c and b\nnt = \"A\"\nnt_count_1 = c.count(nt)\nnt_count_2 = b.count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Nucleotide count comparison"
+    ]
+  },
+  {
+    "objectID": "programmatic/nt_count.html#case-sensitivity",
+    "href": "programmatic/nt_count.html#case-sensitivity",
+    "title": "Nucleotide count comparison",
+    "section": "",
+    "text": "You will notice both pieces of code say the compared sequences don’t have the same amounts of As. However b & c both have 2 As. This result occurs as the method .count() is case sensitive. Therefore, it’s counting 2 As for b and only 1 for c.",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Nucleotide count comparison"
+    ]
+  },
+  {
+    "objectID": "programmatic/nt_count.html#fixed-a-count-comparison",
+    "href": "programmatic/nt_count.html#fixed-a-count-comparison",
+    "title": "Nucleotide count comparison",
+    "section": "",
+    "text": "To fix this case sensitivity issue we’ll also use the method .upper(). This is good practice with DNA sequences.\nEdit your previous code cells to:\n\n#Compare A content of a and b\nnt = \"A\"\nnt_count_1 = a.upper().count(nt)\nnt_count_2 = b.upper().count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n\n\n#Compare A content of c and b\nnt = \"A\"\nnt_count_1 = c.upper().count(nt)\nnt_count_2 = b.upper().count(nt)\nif nt_count_1 == nt_count_2:\n  print(\"DNA sequences have the same count of \" + nt)\nelse:\n  print(\"DNA sequences do not have the same count of \" + nt)\n\nWhen you run the above code, they will now be correct for our purposes.",
+    "crumbs": [
+      "Programmatic",
+      "Conditions",
+      "Nucleotide count comparison"
     ]
   }
 ]

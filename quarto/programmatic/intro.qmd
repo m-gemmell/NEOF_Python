@@ -1,1 +1,31 @@
 # Programmatic python
+![](/images/python_condition.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+In this section we are going to learn some programmatic __Python__ coding including __conditions__ and __loops__.
+
+## Setup
+
+Create a new notebook called __"03-Programmatic_coding"__. Use this notebook in this chapter.
+
+## Sections
+
+An overview of the sections in this part are below.
+
+### Conditions
+![](/images/logical.png){style="width:150px; background: white; border-radius:5px" fig-align="center"}
+
+[Logical conditions](/programmatic/logical_conditions.qmd) are a powerful tool in many programming languages for comparison.
+In Python **Logical conditions** can be used to compare **variables** to inform decisions.
+This section will demonstrate this with the following types of **statements**:
+
+- [If](/programmatic/if.qmd): If statements carry out a task if, and only if, the testing condition is `True`
+- [If else](/programmatic/if_else.qmd): If else statements are like flow charts. They will carry out one task if `True` and another if `False` (i.e. else)
+
+You will create statements with the two following sets of examples:
+
+- [DNA length comparison](/programmatic/dna_length.qmd): Comparing the lengths of **string variables** in the form of DNA with `len()`
+  - Covers the use of **statement variables** to allow the easy reuse of **statements**
+- [Nucleotide count comparison](/programmatic/conditions_reflection.qmd): Comparing the counts of a specific nucleotide between **variables** with `.count()`
+  - Covers case sensitivity and changing lower case to upper with `.upper()`
+
+### Loops

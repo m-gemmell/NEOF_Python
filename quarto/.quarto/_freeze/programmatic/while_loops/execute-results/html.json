@@ -1,0 +1,15 @@
+{
+  "hash": "a97cf3b1b3324941cd4f69a19c658a66",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n# While loops\n![](/images/while_loop.png){style=\"width:200px; background: white; border-radius:5px\" fig-align=\"center\"}\n\nThe other type of **loop** you might encounter is the **while** **loop**. A **while** **loop** continues to run **while** a statement remains **True**. For example, returning to our bag of potatoes, a **while** **loop** for the same job might look like this:\n\n1)  while bag_of_potatoes is not empty :\n    2)  peel potato\n    3)  put potato into pot\n\nThis **loop** would run until the last potato has been prepared, at which point the __while statement__ would return **False** and the __loop__ would be stopped.\n\nThe generic format of a **while** **loop** is as follows:\n\n\n::: {.cell}\n\n```{.python .cell-code}\nwhile <condition> :\n  do something\n```\n:::\n\n\nBelow are a few examples of __while loops__ you can create and run.\nEnsure you understand why the code is giving you the output.\nIf you are not sure please ask a demonstrator.\n\n\n::: {.cell}\n\n```{.python .cell-code}\nx = 1\n#While loop\nwhile x < 10:\n  x = x + 1\nx\n```\n:::\n\n\n::: {.cell}\n\n```{.python .cell-code}\nx = 1\n#Create new list containing 1 to add loop data to\nnum_list = [x]\n#While loop\nwhile x >= -9:\n  x = x - 2\n  num_list.append(x)\nnum_list\n```\n:::\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Find first number after 101 that is divisible by 37\nx  = 101\n#Use modulus operator to end loop when the remainder from division is 0\nwhile (x % 37) != 0:\n  x = x + 1\nx\n```\n:::\n\n\n**While** **loops** are much less commonly used and we will not spend any more time on them in this book. Hopefully you can see the difference between a **for** **loop** and a **while** **loop** and have an idea of how they run.",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

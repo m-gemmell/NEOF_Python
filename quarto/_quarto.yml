@@ -90,6 +90,30 @@ website:
       - href: fundamentals\dictionary.qmd
       - href: fundamentals\data_structure_mcq.qmd
     - href: fundamentals\exercise.qmd
+  - id: Programmatic
+    title: programmatic
+    style: floating
+    align: left
+    contents:
+    - href: programmatic/intro.qmd
+    - section: "Conditions"
+      contents:
+      - href: programmatic/logical_conditions.qmd
+      - href: programmatic/if.qmd
+      - href: programmatic/if_else.qmd
+      - href: programmatic/dna_length.qmd
+      - href: programmatic/nt_count.qmd
+      - href: programmatic\conditions_reflection.qmd
+    - section: "Loops"
+      contents:
+      - href: programmatic/loops.qmd
+      - href: programmatic/for_loops.qmd
+      - href: programmatic/loop_dna.qmd
+      - href: programmatic/comp_dna.qmd
+      - href: programmatic/rev_comp_dna.qmd
+      - href: programmatic/transcription_challenge.qmd
+      - href: programmatic\while_loops.qmd
+      - href: programmatic\loop_reflections.qmd
   - id: Appendix
     title: appendix
     style: floating

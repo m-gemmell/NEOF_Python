@@ -1,0 +1,66 @@
+---
+engine: knitr
+---
+
+# If statements
+![](/images/switch.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+
+By testing whether certain comparisons evaluate as either **True** or **False**, we can change the flow of our programs.
+
+An **if statement** is a programming statement which acts like a switch.
+If the statement is **True**, the switch is activated.
+If the statement is **False**, the switch remains inactivated.
+
+A generic **if statement** using pseudocode would have the following structure: <br>
+
+1.  If a condition is met:
+
+    2.  Perform a task
+
+## If examples
+
+Try out the examples below. 
+You will notice no results will appear when the conditions are `False`.
+
+
+Determine if 1 is equal to 1.
+If True print the statement "1 is 1".
+
+```{python, eval=FALSE}
+if 1 == 1:
+  print("1 is 1")
+```
+
+Determine if "team" is not equal to "teaim".
+If True print the statement "There is no I in team".
+
+```{python, eval=FALSE}
+if "team" != "teaim":
+  print("There is no I in team")
+```
+
+Determine if the result of 2+2 is equal to 5.
+If True print the statement "4 is equal to 5".
+
+```{python, eval=FALSE}
+if (2+2) == 5:
+  print("4 is equal to 5")
+```
+
+Determine if the variable `x` is less than the variable `y`.
+If True print a statement saying so.
+
+```{python, eval=FALSE}
+x = 8 * 8
+y = 4 ** 3
+if x < y:
+  print(str(8*8) + " is less than " + str(4**3))
+```
+
+Determine if the variable `x` is greater or equal to the variable `y`.
+If True print a statement saying so.
+
+```{python, eval=FALSE}
+if x >= y:
+  print(str(8*8) + " is greater or equal to  " + str(4**3))
+```

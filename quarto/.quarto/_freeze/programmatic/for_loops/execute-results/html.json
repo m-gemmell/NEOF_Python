@@ -1,0 +1,15 @@
+{
+  "hash": "5dd6352214e1a2f0d1ec6cc2bb47404f",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n\n# For Loops\n![](/images/assembly_line_robot.png){style=\"width:200px; background: white; border-radius:5px; border: white solid 5px\" fig-align=\"center\"}\n\nOne of the most important and most common type of **loops** is the **for** **loop**.\n\nThe **for** **loop** runs through a set of **variables** (such as those in our list) and applies a **command** (or series of commands) to each element once. This is the **loop** that you will most often encounter.\n\nImagine you have a bag of 10 potatoes that you need to peel and put into a pot.\n\n<center>\n![](/images/potatoes.jpg){style=\"width:200px; background: white; border-radius:5px\"}\n![](/images/boiling_pot.webp){style=\"width:200px; background: white; border-radius:5px\"}\n</center>\n\nUsing some pseudocode we can imagine how this script might look:\n\n1)  from bag_of_potatoes pick up potato_01\n2)  peel potato_01\n3)  put potato_01 into pot\n4)  from bag_of_potatoes pick up potato_02\n5)  peel potato_02\n6)  put potato_02 into pot ....(and so on)\n\nYou can see how inefficient this code is, especially if it was a particularly large bag of potatoes!\n\nInstead, we can use a **for** **loop** to recycle the code.\n\n1)  **for** each potato in bag_of_potatoes:\n    2)  peel potato\n    3)  put potato into pot\n\nThis **loop** would run until the bag of potatoes is empty, achieving the job in just three lines of code.\n\nThis pseudocode is actually very similar to the required Python syntax. The generic format of a **for** **loop** is:\n\n\n::: {.cell}\n\n```{.python .cell-code}\nfor <value> in <data_structure>:\n  do something\n```\n:::\n\n\nNote the colon (`:`) starting the loop and the tab indent of any commands inside the loop.",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

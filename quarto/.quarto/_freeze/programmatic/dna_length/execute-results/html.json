@@ -1,0 +1,15 @@
+{
+  "hash": "b9f6af653eb01df064758b67eb10e45a",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\nengine: knitr\n---\n\n# DNA length comparison\n![](/images/measuring_tape.png){style=\"width:200px; background: white; border-radius: 5px\" fig-align=\"center\"}\n\nFor our first **if else statement** we'll compare the lengths of the DNA **variables** we created in the last page.\nIf the lengths are equal we'll print out a statement saying they are the same length.\nElse we'll print out a statement stating their length difference.\n\n## Length of a vs b\n\nUse the below code to compare the lengths of **variables** `a` and `b`.\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Compare lengths of a and b\ndna1 = a\ndna2 = b\nif len(dna1) == len(dna2):\n  print(\"DNA sequences are the same length\")\nelse:\n  print(\"Length difference is \" + str(len(dna1) - len(dna2)))\n```\n:::\n\n\n## Statement variables\n\nYou may have noticed that we created the **variables** `dna1` and `dna2` to contain `a` and `b`.\nThe **variables** `dna1` and `dna2` are then used in the **if else statement**.\nThis is a common and useful practice when creating **statements** as it allows you to reuse the **statement** with other **variables** whilst not having to replace/change each instance of the **variables**.\n\n## Length of a vs c\n\nSee the usefulness of **statement variables** in practice by copying your code for `a` vs `b` (the above code) into a new code cell and changing it to compare `a` vs `c` (the below code).\n\n\n::: {.cell}\n\n```{.python .cell-code}\n#Compare lengths of a and c\ndna1 = a\ndna2 = c\nif len(dna1) == len(dna2):\n  print(\"DNA sequences are the same length\")\nelse:\n  print(\"Length difference is \" + str(len(dna1) - len(dna2)))\n```\n:::\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

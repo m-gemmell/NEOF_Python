@@ -1,0 +1,17 @@
+# Loop reflection
+![](/images/reflection.png){style="width:200px; background: white; border-radius:5px; border: 5px solid white" fig-align="center"}
+
+Perfect! **Loops** are really useful when we need to perform the same task, or commands, over-and-over again. 
+Where we have data stored in a data structure such as a **list**, we can apply something to everything in the **list** using a **for** **loop**. 
+This is an efficient way to code as it means we do not need to duplicate the instructions.
+
+## Further control statements
+![](/images/controller.png){style="width:200px; background: white; border-radius:5px; border: 5px solid white" fig-align="center"}
+
+You can control **loops** further using __break__, __continue__ and __pass__ __statements__.
+We won't cover these in this tutorial as they are much less common. 
+You can find good resources covering __Python control statements__ [online](https://www.tutorialspoint.com/python/python_loop_control.htm).
+
+## Next step
+
+The next part to cover is [Genomic data analysis with Python](/genomic/intro.qmd)
