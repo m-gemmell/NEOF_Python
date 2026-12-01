@@ -7,7 +7,7 @@ engine: knitr
 
 **For loops** are extremely useful when we have a lot of values (for example, in a **list**) and we need to apply some commands to all of them.
 
-For demonstrative purposes the first code we will use will move through the DNA string, printing each base to the screen.
+For demonstrative purposes the first code we will use will move through a DNA string, printing each base to the screen.
 
 Run the below code. 
 

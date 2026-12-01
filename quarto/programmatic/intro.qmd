@@ -29,3 +29,16 @@ You will create statements with the two following sets of examples:
   - Covers case sensitivity and changing lower case to upper with `.upper()`
 
 ### Loops
+![](/images/loopdeloo.png){style="width:150px; background: white; border-radius: 5px; border: white solid 5px" fig-align="center"}
+
+[Loops](/programmatic/loops.qmd) are a great way to repeat the same set of instructions over a range of values (e.g. a **list**).
+
+We will primarily look at the most common type of loop, [the while loop](/programmatic/while_loops.qmd).
+After learning the theory you will go through multiple examples as practice.
+
+- [Loop through DNA nucleotides](/programmatic/loop_dna.qmd) to print out each base in a new line
+- [Complement a DNA sequence](/programmatic/comp_dna.qmd), creating a **variable** containing it
+- [Reverse-complement a DNA sequence](/programmatic/rev_comp_dna.qmd) with `reversed()`
+- [Transcription challenge](/programmatic/transcription_challenge.qmd) entailing the creation of a **variable** with the transcribed RNA sequence of DNA
+
+After the host of above examples and one challenge there is a quick introduction to [while loops](/programmatic/while_loops.qmd).

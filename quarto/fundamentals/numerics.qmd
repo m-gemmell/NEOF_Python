@@ -18,7 +18,9 @@ Create the following __markdown cell__:
 ```{python, eval=FALSE}
 #### Integers
 ```
- 
+
+### Roman numerals
+
 Create and run the following __code cells__:
     
 ```{python, eval=FALSE}
@@ -74,6 +76,8 @@ Create a new __markdown cell__ with the following:
 ```{python, eval=FALSE}
 #### Floats
 ```
+
+### Rational floats
 
 Run the following code:
 

@@ -20,6 +20,8 @@ Create a new __markdown cell__ with the following:
 ### Classes
 ```
 
+## Type
+
 You can check the __<u id='class'>class</u>__ of a __<u id='variable'>variable</u>__ by passing it to the `type()` __<u id='function'>function</u>__.
 
 ```{python, eval=FALSE}

@@ -1,3 +1,21 @@
 # Genomic data analysis
+![](/images/biopython_logo.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
-(The Practical python bit)
+**Biopython** is a suite of **libraries** and tools designed for analysis of biological datasets in Python, largely centred around the processing of DNA sequence data.
+
+You can find much more information about **Biopython** on its [website](https://biopython.org/).
+
+During this section on **Biopython** we are going to be using the **SeqIO** **module**.
+
+The knowledge and approaches from the previous chapters will now be used to process some genomic DNA sequence data.
+
+## SeqIO
+<center>
+![](/images/seqio.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px"}
+</center>
+
+The **SeqIO** tools are the main Sequence Input/Output interface for **Biopython**. It provides a relatively simple, uniform interface for working with various types of DNA sequence files. The **module** reads raw sequence files (such as .FASTQ files you will likely receive from your sequencing facility) and converts them to a Python readable format; a [SeqRecord](https://biopython.org/wiki/SeqRecord) **class**.
+
+## Setup
+
+Create a new notebook called **"04-Practical_python"**. Use this notebook in this chapter.

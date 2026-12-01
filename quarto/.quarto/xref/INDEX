@@ -604,5 +604,86 @@
   },
   "programmatic/loop_reflections.qmd": {
     "loop_reflections.html": "179db251"
+  },
+  "fundamentals/subsetting_lists.qmd": {
+    "subsetting_lists.html": "e1e3d2ca"
+  },
+  "genomic/reading.qmd": {
+    "reading.html": "a27e7331"
+  },
+  "genomic/fastq.qmd": {
+    "fastq.html": "6765282d"
+  },
+  "genomic/reading_fastq.qmd": {
+    "reading_fastq.html": "7f9bddb0"
+  },
+  "genomic/fastq_records.qmd": {
+    "fastq_records.html": "5969e0f6"
+  },
+  "genomic/reading_and_using.qmd": {
+    "reading_and_using.html": "bf454648"
+  },
+  "genomic/modifying_reads.qmd": {
+    "modifying_reads.html": "573efd82"
+  },
+  "genomic/count_reads.qmd": {
+    "count_reads.html": "83b1cb2b"
+  },
+  "genomic/translate.qmd": {
+    "translate.html": "ccbfc3d5"
+  },
+  "genomic/read_mcqs.qmd": {
+    "read_mcqs.html": "b21f8af6"
+  },
+  "genomic/filter_dna.qmd": {
+    "filter_dna.html": "0dc9d10e"
+  },
+  "genomic/length_filter.qmd": {
+    "length_filter.html": "cb42206c"
+  },
+  "genomic/filter_pcr.qmd": {
+    "filter_pcr.html": "5042e460"
+  },
+  "genomic/filter_length.qmd": {
+    "filter_length.html": "bce26039"
+  },
+  "genomic/modify_reflection.qmd": {
+    "modify_reflection.html": "da58e688"
+  },
+  "genomic/data_stream.qmd": {
+    "data_stream.html": "f2e4a66c"
+  },
+  "genomic/open.qmd": {
+    "open.html": "a9aa392c"
+  },
+  "genomic/read_data.qmd": {
+    "read_data.html": "ccd0a03a"
+  },
+  "genomic/write_data.qmd": {
+    "write_data.html": "2f018c97"
+  },
+  "genomic/filtered_undulate.qmd": {
+    "filtered_undulate.html": "fd1a9ed7"
+  },
+  "genomic/reading_and_writing_recap.qmd": {
+    "reading_and_writing_recap.html": "a6bd1bc1"
+  },
+  "genomic/logical_operators.qmd": {
+    "logical_operators.html": "f4f2a05c"
+  },
+  "genomic/and.qmd": {
+    "and.html": "b4a0a7e3"
+  },
+  "genomic/gc_filter.qmd": {
+    "gc_filter.html": "072ca9cd"
+  },
+  "genomic/or.qmd": {
+    "or.html": "3db9837e"
+  },
+  "genomic/amino_acid.qmd": {
+    "amino_acid.html": "722b0a44"
+  },
+  "genomic/logical_reflections.qmd": {
+    "logical_reflections.html": "b75e29d0"
   }
 }

@@ -1,0 +1,42 @@
+---
+engine: knitr
+---
+# Read a data file
+![](/images/reading_glasses.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+
+Create your first coding __cell__ in your __"05-Reading_and_writing"__ notebook. Add the location of your working directory and load the __SeqIO library__.
+
+::: {.callout-note}
+Ensure `wd =` is set to __your__ working directory (not `nsc201`).
+:::
+
+```{python, eval=FALSE}
+wd = "/pub14/tea/nsc201/Python_course_data"
+from Bio import SeqIO
+```
+
+## Read in a csv
+
+Add the below code to __read__ the provided file __"patients_data.csv"__.
+
+```{python, eval=FALSE}
+#Open input file for reading and add to a data stream
+with open(wd + "/patients_gut_data.csv", 'r') as input_file:
+  #Loop through lines/rows of input_file
+  for row in input_file:
+    print(row)
+```
+
+When you run the code the file contents will be printed. We will learn to organise this output in a more usable way in the supplementary material.
+
+## With and as
+
+We have 2 new python words in the above code:
+
+- __`with`__: This python __statement__ allows us to carry out further tasks __with__ some data.
+  - In this case we are using data __read__/opened from the file __"patients_gut_data.csv"__
+  - This is then passed to a __for loop statement__ to print each line of the file
+  - This is known as a __data stream__
+- __`as`__: This python __keyword__ creates an alias for our `with` __statement__
+  - In the above code we __open__ a file and store the read information as a __variable__ called `input_file`
+  - This variable name is arbitrary and chosen by the user

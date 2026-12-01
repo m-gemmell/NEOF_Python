@@ -51,7 +51,7 @@ sequencers.upper().split(",")
 ## Count
 
 We can also use built-in __<u id='method'>methods</u>__ for some simple analysis using the "DNA1" __<u id='string'>string</u>__ generated earlier.
-Use the `count()` __<u id='method'>method</u>__ to count the number of each nucleotide in the string.
+Use the `count()` __<u id='method'>method</u>__ to count the number of each nucleotide in the <u id='string'>string</u>.
 
 ```{python, eval=FALSE}
 DNA1.count("A")
@@ -66,9 +66,17 @@ DNA1.count("G")
 DNA1.count("T")
 ```
 
+The `count()` __<u id='method'>method</u>__ is not limited to a single character but can be used to count the number of any pattern in a <u id='string'>string</u>.
+A pattern can be one character to an infinite amount of characters.
+Examples include:
+
+- `"A"`
+- `"TAG"`
+- `"I am a pattern"`
+
 ## GC content
 
-By using the `len()` __<u id='function'>function</u>__ and the `count()` __<u id='method'>method</u>__, we can calculate the GC content of the DNA1 sequence:
+By using the `len()` __<u id='function'>function</u>__ and the `count()` __<u id='method'>method</u>__, we can calculate the GC content of the DNA1 sequence.
 
 ```{python, eval=FALSE}
 #Count the number of Gs and Cs in the sequence

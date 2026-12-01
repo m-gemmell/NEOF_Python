@@ -2,9 +2,13 @@
 engine: knitr
 ---
 # While loops
-![](/images/while_loop.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+![](/images/while_loop.png){style="width:200px; background: white; border-radius:5px; border: white 5px solid" fig-align="center"}
 
-The other type of **loop** you might encounter is the **while** **loop**. A **while** **loop** continues to run **while** a statement remains **True**. For example, returning to our bag of potatoes, a **while** **loop** for the same job might look like this:
+The other type of **loop** you might encounter is the **while** **loop**. A **while** **loop** continues to run **while** a statement remains **True**. 
+
+## While for potatoes
+
+For example, returning to our bag of potatoes, a **while** **loop** for the same job might look like this:
 
 1)  while bag_of_potatoes is not empty :
     2)  peel potato
@@ -12,12 +16,16 @@ The other type of **loop** you might encounter is the **while** **loop**. A **wh
 
 This **loop** would run until the last potato has been prepared, at which point the __while statement__ would return **False** and the __loop__ would be stopped.
 
+## While loop format
+
 The generic format of a **while** **loop** is as follows:
 
 ```{python, eval=FALSE}
 while <condition> :
   do something
 ```
+
+## Examples
 
 Below are a few examples of __while loops__ you can create and run.
 Ensure you understand why the code is giving you the output.

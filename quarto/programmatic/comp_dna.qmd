@@ -8,13 +8,11 @@ Next, let's use this **loop** functionality to do something useful to each base 
 
 For this, we will use a **dictionary** to swap each base for the complement. Recall that a **dictionary** has a **key** and **value** for each entry. We can define the 'standard' base as the **key**, and the 'complement' as the **value**.
 
+## Print out complement bases
+
 Create and run the below code in a new __code cell__.
 With the code we first create the **dictionary** holding the complementary pairs of bases. 
 This needs to come before the __for loop__. 
-
-::: {.callout-note}
-Each of the four lines of the **dictionary** need to have a leading TAB character.
-:::
 
 ```{python, eval=FALSE}
 #Complement
@@ -37,9 +35,12 @@ for base in DNA_string:
 
 The code will print out the complementary base for each iteration of the loop.
 
+## Complement sequence variable
+
 Most likely we won't want our output to consist of separate bases on their own lines.
 We can therefore build up an 'output __string__' to format the complemented sequence. 
-The complemented base is added to the **variable** `complement_DNA` each time and the whole **string** is printed at the end.
+During each loop the complemented base is added to the **variable** `complement_DNA`.
+The whole complemented DNA **string** is then printed at the end of the loop.
 
 Edit, your previous code to the following:
 

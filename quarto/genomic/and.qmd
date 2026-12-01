@@ -1,0 +1,64 @@
+---
+engine: knitr
+---
+# And logical operator
+![](/images/and.png){style="width:150px; background: white; border: white 5px solid; border-radius:5px" fig-align="center"}
+
+We will first look at the `and` __logical operator__. 
+This allows us to compare two comparisons. 
+__If__ both are `True` the __conditional statement__ will return as `True`.
+__If__ either/both are `False` the __conditional statement__ will return as `False`.
+Lets show a few examples.
+
+First create a few demonstration variables.
+
+```{python, eval = FALSE}
+num_list = [1,2,3,4,5,6,7,8,9]
+string_list = ["one","two","three","four","five","six","seven","eight","nine"]
+```
+
+Print numbers between 3 __and__ 7.
+
+```{python, eval = FALSE}
+#Loop through numbers
+for num in num_list:
+  #If number is greater than 3 and less than 7
+  if num > 3 and num < 7:
+    #Print number
+    print(num)
+```
+
+Print numbers divisible by 2 that are also greater than 5.
+
+```{python, eval = FALSE}
+#Loop through numbers
+for num in num_list:
+  #If number is divisible by 2 and greater than 5
+  if num%2 == 0 and num > 5:
+    #Print number
+    print(num)
+```
+
+Print strings that are longer than three characters __and__ have at least one letter __e__.
+
+```{python, eval = FALSE}
+#Loop through strings
+for string in string_list:
+  #If string length is greater than 3 and the "e" count is greater than 0
+  if len(string) > 3 and string.count("e") > 0:
+    #Print the string
+    print(string)
+```
+
+Print strings shorter or equal to 3 characters __and__ that have no __e__.
+
+```{python, eval = FALSE}
+#Loop through strings
+for string in string_list:
+  #If string length is less than or equal to 3 and the "e" count is 0
+  if len(string) <= 3 and string.count("e") == 0:
+    #Print the string
+    print(string)
+```
+
+In the above examples we have only used one `and` __operator__. You can use multiple but of course the more you use the more complex your __statement__ becomes.

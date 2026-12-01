@@ -1,0 +1,13 @@
+# Modifying reflection
+![](/images/reflection.png){style="width:200px; background: white; border-radius: 100px; border: white 5px solid" fig-align="center"}
+
+Outstanding! In this section we used your knowledge of reading FASTQ files, to:
+
+- Loop through the data
+- Use conditions to check certain characteristics of the data
+- Filter out short reads
+- Trim off PCR primers
+
+With this we've created a pipeline.
+
+In the next section we'll learn how to write data out and store it in a new file.

@@ -8,17 +8,28 @@ engine: knitr
 A __<u id='function'>function</u>__ is a distinct piece of code which requires data for it to run.
 To run a __<u id='function'>function</u>__ you need the name of the __<u id='function'>function</u>__ followed by a pair of braces (`()`) with the desired input within the braces. 
 
+## Previous functions
+
 We have already used some __<u id='function'>functions</u>__: 
  
- - __`int()`__
- - __`str()`__
- - __`float()`__
- - __`type()`__
- 
-Imagine that we need to find the length of a __<u id='string'>string</u>__ of nucleotides (i.e. how many bases are in a piece of DNA).
-In this instance, we can use the built-in `len()` __<u id='function'>function</u>__ on the __<u id='string'>string</u>__:
+ - __`int()`__: Transform a value to an <u id='integer'>integer</u>
+ - __`str()`__: Transform a value to a <u id='string'>string</u>
+ - __`float()`__: Transform a value to a <u id='float'>float</u>
+ - __`type()`__: Check the class of a <u id='variable'>variable</u>
+ - __`print()`__: Print out a <u id='variable'>variable</u>/output
 
-__Note__: Use any __<u id='string'>string</u>__ of 'ACGT' you like, no need to copy this one exactly.
+::: {.callout-tip}
+This material's [cheatsheet](/appendix/cheatsheet.qmd) contains a quick reference to all the __<u id='function'>functions</u>__ and <u id='method'>methods</u> covered.
+:::
+
+## Len
+
+Imagine that we need to find the length of a __<u id='string'>string</u>__ of nucleotides (i.e. how many bases are in a piece of DNA).
+In this instance, we can use the built-in `len()` __<u id='function'>function</u>__ on the __<u id='string'>string</u>__.
+
+::: {.callout-note}
+Use any __<u id='string'>string</u>__ of 'ACGT' you like, no need to copy the one below exactly.
+:::
 
 ```{python, eval=FALSE}
 #Random DNA sequence
@@ -36,6 +47,8 @@ DNA2 = "AGCTGACTGCATGATTGCTGATCAACAGT"
 len(DNA2)
 ```
 
+## Combining strings
+
 You can use the `+` __<u id='operator'>operator</u>__ to paste 2 or more __<u id='string'>strings</u>__ together which is useful.
 
 ```{python, eval=FALSE}
@@ -47,7 +60,9 @@ DNA3
 len(DNA3)
 ```
 
-The below code incorporates previously made __<u id='variable'>variables</u>__ and used __<u id='function'>functions</u>__.
+## Making a sentence from numbers
+
+The below code incorporates previously made __<u id='variable'>variables</u>__ and used __<u id='function'>functions</u>__ to create a sentence.
 Make a good attempt to understand it.
 You can try running smaller parts of the code to more easily see what each part is doing (e.g. only run `str(X)`).
 If you are unsure please ask a demonstrator, they are more than happy to help.
@@ -57,11 +72,13 @@ maths_sentence = str(X) + " + " + str(V) + " = " + str(X + V)
 maths_sentence
 ```
 
+CHeck the length of your newly created <u id='string'>string</u> <u id='variable'>variable</u>.
+
 ```{python, eval=FALSE}
 len(maths_sentence)
 ```
 
-You'll notice that each character (including spaces ` `) adds to the length.
+You'll notice that each character (including spaces) adds to the length.
 
 ```{r, echo=FALSE}
 #Tippy tooltips

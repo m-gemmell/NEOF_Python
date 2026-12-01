@@ -1,0 +1,70 @@
+---
+engine: knitr
+---
+# Reading and using files
+![](/images/disappear.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+A peculiarity of **Python** is that when a file has been read and then used it is removed from memory.
+
+## In and out
+
+To demonstrate, create and run the three below **code cells**:
+
+```{python, eval=FALSE}
+#Parse file
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+```
+
+```{python, eval=FALSE}
+#Print IDs
+for record in R_undulata_data:
+  print(record.id)
+```
+
+```{python, eval=FALSE}
+#Print sequences
+for record in R_undulata_data:
+  print(record.seq)
+```
+
+Running them from top to bottom you will find that only the second **code cell** gives you output. The data in the variable **R_undulata_data** was used by the **for loop** in the 2nd code cell. Because it is a **python variable** created by __reading__ a file the information is then removed. Once you have __read__ information and used it once you need to __reread__ the information to use it again.
+
+## ID only
+
+Try running the code from the 3 **code cells** in 1 **code cell**.
+
+```{python, eval=FALSE}
+#Parse file
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+#Print IDs
+for record in R_undulata_data:
+  print(record.id)
+#Print sequences
+for record in R_undulata_data:
+  print(record.seq)
+```
+
+Again, you will only get the **ID** information.
+
+## Rereading
+
+However, if you read the file again after using the **ID** information you can get both.
+
+```{python, eval=FALSE}
+#Parse file
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+#Print IDs
+for record in R_undulata_data:
+  print(record.id)
+#Parse file
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+#Print sequences
+for record in R_undulata_data:
+  print(record.seq)
+```
+
+::: {.callout-note}
+After running the below you will need to scroll through a lot of **IDs** to see the **Sequences**.
+:::
+
+This is an important concept so we'll touch on it again later.

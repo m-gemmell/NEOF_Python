@@ -1,0 +1,26 @@
+---
+engine: knitr
+---
+# FASTQ record elements
+![](/images/elements.png){style="width:150px; background: white; border-radius:5px" fig-align="center"}
+
+We can look through the FASTQ **variable** using a __for loop__. Each of the four-unit repeats of the FASTQ file is read as a separate 'record element' and we can access them in the script.
+
+## Element suffixes
+
+When looping through the data the different FASTQ record elements are called by using the __loop variable__ and a suffix for the type of element. The suffixes of interest are:
+
+-   **`.id`**: The sequence identifier
+-   **`.seq`**: The sequence
+- __`.letter_annotations["phred_quality"]`__: A list of the phred quality scores (numbers)
+
+## Print ids and records
+
+We can print this information for each record with the following **for loop**:
+
+```{python, eval=FALSE}
+#Print IDs and sequences
+for record in R_undulata_data:
+  print(record.id)
+  print(record.seq)
+```

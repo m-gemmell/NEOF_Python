@@ -62,7 +62,7 @@ opts_p <- c("__`.add()`__", "__`.append()`__", answer="__`set()`__")
 
 We are going to be using these data structures to look at and manipulate DNA sequence data specifically, but the principles apply to any datasets stored in these structures.
 
-Ensure you save your notebook. However, don't close it as you may find its contents useful for the next chapter of exercises.
+Ensure you save your notebook. However, don't close it as you may find its contents useful for the next page of exercises.
 
 ```{r, echo=FALSE}
 #Tippy tooltips

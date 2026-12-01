@@ -1,0 +1,38 @@
+---
+engine: knitr
+---
+# Filter by GC% range
+![](/images/40_60_range.png){style="width:400px; background: white; border-radius:5px" fig-align="center"}
+
+With the `and` __logical operator__ we can filter by a GC% range.
+
+The next bit of coding will retain reads with a GC% between 40% and 60%. This is not normally something you would do but instead we've included it for demonstrative purposes.
+
+```{python, eval=FALSE}
+#Read in the fastq data
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+
+#Initialise an empty list to hold the records that we want to keep
+gc_sequences = []
+
+#Variables for choice of min and max gc%
+min_gc = 40
+max_gc = 60
+
+#Loop through the fastq records
+for record in R_undulata_data:
+  #Calculate GC%
+  gc_count = record.seq.upper().count("G") + record.seq.upper().count("C")
+  gc_perc = (gc_count / len(record.seq)) * 100
+  #If GC percent is greater than min and less than max
+  if gc_perc > min_gc and gc_perc < max_gc:
+    #Add the record to the list of records
+    gc_sequences.append(record)
+
+#Print statement to show number of reads retained after length filtering
+print("Found " + str(len(gc_sequences)) + " reads with GC% range between " + 
+  str(min_gc) + "% and " + str(max_gc) + "%.")
+```
+
+Ensure you understand the above code before continuing.
+Please ask a demonstrator if you are unsure.

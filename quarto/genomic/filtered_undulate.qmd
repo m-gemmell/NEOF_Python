@@ -1,0 +1,32 @@
+---
+engine: knitr
+---
+# Write out the filtered Undulate ray sequence data
+![](/images/Leucoraja erinacea.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+
+Returning to our example data relating to the undulate ray, we have a list of sequence records (trimmed_sequences).
+These have passed our filters and we now want to write out the FASTQ file so that it might be further analysed using another piece of software.
+
+::: {.callout-important}
+Return to your "04-Practical_python" notebook.
+:::
+
+## SeqIO.write
+
+At the bottom of the "04-Practical_python" notebook, we'll __write__ the trimmed data to a new fastq file.
+We can carry this out with `SeqIO's` built in `write()` __method__, specifying we want a FASTQ format file.
+
+::: {.callout-note}
+Ensure the __cells__ above your new __cell__ have been run.
+:::
+
+```{python, eval=FALSE}
+#Open a new file for writing and add it to a data stream
+with open(wd + "/R_undulata_filtered_seqs.fastq", 'w') as output_file:
+  #Write the previously created trimmed_sequence data to the output file as a fastq file
+  SeqIO.write(trimmed_sequences, output_file, "fastq")
+```  
+
+This trimmed, filtered file would now be ready to go into whichever subsequent analysis was desired.
+
+Use your `jupyter-notebook` file navigator to check that the file exists and that it is approximately 3MBs in size.

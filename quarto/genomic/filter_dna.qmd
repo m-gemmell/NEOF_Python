@@ -1,0 +1,10 @@
+# Filtering DNA Data
+![](/images/modify_dna.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+Suppose we want to filter raw sequence reads by some parameter.
+For example, we could:
+
+- Remove reads of a certain length.
+- Remove sections of a sequence such as PCR primers.
+
+In this section we will use our knowledge of __loops__ and __conditions__ to perform these tasks. Continue using your __"04-Practical_python"__ notebook.

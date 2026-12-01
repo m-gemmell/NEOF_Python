@@ -8,12 +8,16 @@ engine: knitr
 A __<u id='set_tooltip'>set</u>__ is similar to a __<u id='list'>list</u>__ except that it can only hold __unique__ values.
 A __<u id='set_tooltip'>set</u>__ also differs from a __<u id='list'>list</u>__ in that they do not retain the order of the elements (unordered).
 
+## Set assignment
+
 __<u id='set_tooltip'>Sets</u>__ are defined using the curly braces (`{}`). Define a __<u id='set_tooltip'>set</u>__ containing the plants found on the one pound coin. 
 
 ```{python, eval=FALSE}
 plants_set = {"Leek", "Rose", "Shamrock"}
 plants_set
 ```
+
+## Add
 
 We forgot the Scottish thistle! 
 We can add a new element to our __<u id='set_tooltip'>set</u>__ using the `.add()` __<u id='method'>method</u>__.
@@ -42,6 +46,8 @@ Add some gene IDs to a __<u id='list'>list</u>__.
 gene_IDs = ["Agl", "Pygm", "Pgm2", "Ugp2", "Pygm", "Pgm2"]
 gene_IDs
 ```
+
+### Set
 
 We can transform the __<u id='list'>list</u>__ into a __<u id='set_tooltip'>set</u>__ using the __<u id='function'>function</u>__ `set()`.
 

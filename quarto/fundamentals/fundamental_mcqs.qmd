@@ -8,7 +8,7 @@ Brilliant! That is the end of this chapter.
 Have you saved your notebook?
 It is good practice to save it regularly.
 
-Choose the correct option to complete each sentence below:
+Choose the correct option to complete each sentence below.
 
 ```{r, echo = FALSE}
 opts_p <- c(answer="__Class__", "__Comments__", "__String__")

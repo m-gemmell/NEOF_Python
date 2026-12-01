@@ -2,7 +2,7 @@
 engine: knitr
 ---
 # Transforming variables
-![](/images/transform.png){style="width:200px; background:white; border-radius:5px" fig-align="center"}
+![](/images/transform.png){style="width:200px; background:white; border-radius:100px" fig-align="center"}
 
 __<u id='variable'>Variables</u>__ can be transformed from one __<u id='class'>class</u>__ to another provided the value can be coerced into the new data type (I.e. you could not transform a  __<u id='string'>string</u>__ of text to a __<u id='float'>floating point numbers</u>__). 
 
@@ -14,7 +14,7 @@ Create a new __markdown cell__ with the following:
 
 ## Float to integer
 
-To transform a __<u id='float'>float</u>__ to an __<u id='integer'>integer</u>__ use the `int()` __<u id='function'>function</u>__ (note the loss of precision):
+To transform a __<u id='float'>float</u>__ to an __<u id='integer'>integer</u>__ use the `int()` __<u id='function'>function</u>__ (note the loss of precision).
 ```{python, eval=FALSE}
 a_float = 17.45
 int(a_float)
@@ -22,23 +22,23 @@ int(a_float)
 
 ## Integer to string
 
-To transform an __<u id='integer'>integer</u>__ to a __<u id='string'>string</u>__ use the `str()` __<u id='function'>function</u>__:
+To transform an __<u id='integer'>integer</u>__ to a __<u id='string'>string</u>__ use the `str()` __<u id='function'>function</u>__.
 ```{python, eval=FALSE}
 an_integer = 783473
 str(an_integer)
 ```
 
-## Numeric to integer
+## String to integer
 
-You can transform a numeric __<u id='string'>string</u>__ to an __<u id='integer'>integer</u>__:
+You can transform a numeric __<u id='string'>string</u>__ to an __<u id='integer'>integer</u>__.
 ```{python, eval=FALSE}
 a_numeric_string = "256"
 int(a_numeric_string)
 ```
 
-## To float
+## String to float
 
-You can also transform to a __<u id='float'>floating point</u>__ using `float()`:
+You can also transform a numeric __<u id='string'>string</u>__ to a __<u id='float'>floating point</u>__ using `float()`.
 ```{python, eval=FALSE}
 a_float_string = "3.14"
 float(a_float_string)

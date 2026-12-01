@@ -1,0 +1,31 @@
+---
+engine: knitr
+---
+# Length filtering
+![](/images/filter_2.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+Using what we know, we will create code to remove/filter reads shorter than a specified read-length threshold from a FastQ file.
+
+Write, run, and try to understand the below code.
+
+```{python, eval=FALSE}
+#Read in the fastq data
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+
+#Initialise an empty list to hold the records that we want to keep
+wanted_sequences = []
+
+#Variable for choice of minimum length
+#in this case we will choose 100
+min_len = 100
+
+#Loop through the fastq records
+for record in R_undulata_data:
+  #If condition to determine if sequence length is greater or equal to minimum length
+  if len(record.seq) >= min_len:
+    #Add the record to the list of records that meet the minimum length threshold
+    wanted_sequences.append(record)
+
+#Print statement to show number of reads retained after length filtering
+print("Found " + str(len(wanted_sequences)) + " reads >= " + str(min_len) + "bp in length.")
+```

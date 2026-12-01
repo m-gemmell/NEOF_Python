@@ -6,7 +6,11 @@ engine: knitr
 ![](/images/cells.png){style="width:200px; background: white; border-radius:5px; border: 5px white solid" fig-align="center"}
 
 We are using a __code cell__ per piece of code that gives an output. 
-We do this as when using `jupyter-notebook` with `python` it will normally only show the last output from a __code cell__.
+Why?
+
+## One output per code cell
+
+When using `jupyter-notebook` with `python` it will normally only show the last output from a __code cell__.
 
 Create and run the below __code cells__ to see this in action.
 
@@ -19,6 +23,8 @@ Create and run the below __code cells__ to see this in action.
 1 == 1
 2 > 4
 ```
+
+## Print for multiple output
 
 However, you can use the `print()` <u id='function'>function</u> to bypass this. 
 The output from every single `print()` <u id='function'>function</u> will be printed in `jupyter-notebook`.
@@ -33,7 +39,7 @@ print(2 > 4)
 ```
 
 This is essential when writing longer pieces of code that need multiple outputs.
-In this book we will stick with the multiple __code cells__ approach as we find it easier than having to use `print()` constantly.
+In this book we will stick with the multiple __code cells__ approach as we find it easier and clearer than having to use `print()` constantly.
 However, if you prefer using fewer __code cells__ and more `print()` __<u id='function'>functions</u>__ please feel free to do so.
 
 ```{r, echo=FALSE}

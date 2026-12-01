@@ -1,0 +1,29 @@
+---
+engine: knitr
+---
+# Count reads
+![](/images/count.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+
+We can implement a counter to tally the total number of reads in the file.
+
+Create the below **for** **loop** to count the number of reads/records.
+
+```{python, eval=FALSE}
+#Count reads/records
+#Parse file
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+
+#Start a counter to track the number of reads/records
+counter = 0
+
+#Count reads/records
+for record in R_undulata_data:
+  #Increase the counter by 1 each time it sees a new read
+  counter = counter + 1
+
+#Save the number of reads/records for later use
+num_raw_reads = counter
+
+#Print the information
+print("Raw sequence file has " + str(num_raw_reads) + " sequence records.")
+```

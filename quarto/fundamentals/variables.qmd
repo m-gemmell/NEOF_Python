@@ -8,8 +8,12 @@ engine: knitr
 __<u id='variable'>Variables</u>__ are used to store information which can then be referenced or manipulated later. 
 It is useful to label data with descriptive names which are easily read by humans. 
 You can think of a __<u id='variable'>variable</u>__ as a 'container' to hold a piece of information. 
-  
+
+## Variable assignment
+
 __<u id='variable'>Variables</u>__ are assigned a value using the equals (`=`) character.
+
+## Variable name rules
 
 __<u id='variable'>Variable</u> name rules__:
 
@@ -19,7 +23,10 @@ __<u id='variable'>Variable</u> name rules__:
   - No punctuation such as full stops, quotes, commas, colons, etc. are allowed
 - They are case sensitive
 
+## Classes
+
 Python supports several <u id='class'>classes</u> (or types) of __<u id='variable'>variables</u>__ including __<u id='string'>strings</u>__, __<u id='integer'>integers</u>__, __<u id='float'>floats</u>__, and __<u id='boolean'>booleans</u>__.
+We'll cover each of these in the next 3 pages.
 
 In a new __Markdown cell__ add the following:
 

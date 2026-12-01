@@ -86,6 +86,7 @@ website:
       contents:
       - href: fundamentals\data_structures.qmd
       - href: fundamentals\lists.qmd
+      - href: fundamentals/subsetting_lists.qmd
       - href: fundamentals\sets.qmd
       - href: fundamentals\dictionary.qmd
       - href: fundamentals\data_structure_mcq.qmd
@@ -114,6 +115,43 @@ website:
       - href: programmatic/transcription_challenge.qmd
       - href: programmatic\while_loops.qmd
       - href: programmatic\loop_reflections.qmd
+  - id: Genomic
+    title: genomic
+    style: floating
+    align: left
+    contents:
+    - href: genomic/intro.qmd
+    - section: "Reading"
+      contents:
+      - href: genomic/fastq.qmd
+      - href: genomic/reading_fastq.qmd
+      - href: genomic/fastq_records.qmd
+      - href: genomic/reading_and_using.qmd
+      - href: genomic/translate.qmd
+      - href: genomic/count_reads.qmd
+      - href: genomic/read_mcqs.qmd
+    - section: "Modifying"
+      contents:
+      - href: genomic/filter_dna.qmd
+      - href: genomic/filter_length.qmd
+      - href: genomic/filter_pcr.qmd
+      - href: genomic/modify_reflection.qmd
+    - section: "Read and writing"
+      contents:
+      - href: genomic/data_stream.qmd
+      - href: genomic/open.qmd
+      - href: genomic/read_data.qmd
+      - href: genomic/write_data.qmd
+      - href: genomic/filtered_undulate.qmd
+      - href: genomic/reading_and_writing_recap.qmd
+    - section: "Logical operators"
+      contents:
+      - href: genomic/logical_operators.qmd
+      - href: genomic/and.qmd
+      - href: genomic/gc_filter.qmd
+      - href: genomic/or.qmd
+      - href: genomic/amino_acid.qmd
+      - href: genomic/logical_reflections.qmd
   - id: Appendix
     title: appendix
     style: floating

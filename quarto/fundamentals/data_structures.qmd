@@ -13,6 +13,12 @@ For example, consider a set of measurements of the peak day temperature over
 a period of a week. 
 A group of data points such as these can be stored in a __<u id='list'>list</u>__.
 
+In this section we'll cover:
+
+- <u id='list'>Lists</u>
+- <u id='set_tooltip'>Sets</u>
+- <u id='dictionary_tooltip'>Dictionaries</u>
+
 Use the same notebook (__"01-Fundamentals"__) and add the following __markdown cell__:
 
 ```{python, eval=FALSE}

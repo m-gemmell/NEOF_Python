@@ -1,0 +1,21 @@
+---
+engine: knitr
+---
+# Translate
+![](/images/DNA_translation.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+We can perform various operations on each of the record elements.
+
+__Biopython__ has a built in `.translate()` **method** to convert nucleotide sequences into protein sequences. In this case we are not considering reading frames and we'll likely have lots of non-coding data.
+
+See this in action with the below code.
+
+```{python, eval=FALSE}
+#Translate
+#Parse file
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+#Print IDs and translated sequences
+for record in R_undulata_data:
+  print(record.id)
+  print(record.seq.translate())
+```

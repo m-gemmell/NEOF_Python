@@ -1,13 +1,13 @@
 # Repeating instructions
 ![](/images/loopdeloo.png){style="width:200px; background: white; border-radius: 5px; border: white solid 5px" fig-align="center"}
 
-We now have some knowledge of Python data structures (**lists**, **sets**, and **dictionaries**), what type of data they hold, and how we can access the elements within them.
+You have knowledge of Python data structures (**lists**, **sets**, and **dictionaries**), what type of data they hold, and how we can access the elements within them.
 
 How might we apply something to each element of a **list**? Perhaps we need to count the number of characters in each entry in the **list**?
 
 Where we need to apply the same commands to every item in a data structure, we can use a **loop**. This means that we do not need to manually apply the commands to every item in the **list**, one at a time.
 
-There are several types of **loop**; we will cover some of the most important in this section.
+There are several types of **loops**; we will cover **for loops** and **while loops** in this section.
 
 ::: {.callout-note}
 Continue using the notebook __"03-Programmatic_coding"__ for this chapter.

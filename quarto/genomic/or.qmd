@@ -1,0 +1,58 @@
+---
+engine: knitr
+---
+# Or logical operator
+![](/images/oar.png){style="width:150px; background: white; border-radius:5px" fig-align="center"}
+
+For this we will use the `or` __logical operator__. This allows us to test two comparisons and __if__ the first __or__ second is `True` the __condition__ will return the output. Lets go through a few examples.
+
+We will use the same variables as our `and` __operator__ examples.
+
+```{python, eval = FALSE}
+num_list = [1,2,3,4,5,6,7,8,9]
+string_list = ["one","two","three","four","five","six","seven","eight","nine"]
+```
+
+Print numbers greater than 4 __or__ if they are odd.
+
+```{python, eval = FALSE}
+#Loop through numbers
+for num in num_list:
+  #If number is greater than 4 or odd
+  if num > 4 or num%2 == 1:
+    #Print number
+    print(num)
+```
+
+Print numbers less than or equal to 2 __or__ greater than or equal to 8.
+
+```{python, eval = FALSE}
+#Loop through numbers
+for num in num_list:
+  #If number is less than or equal to 2 or greater than or equal to 8
+  if num <= 2 or num >= 8:
+    #Print number
+    print(num)
+```
+
+Print strings shorter than 4 characters __or__ longer than 4 characters.
+
+```{python, eval = FALSE}
+#Loop through strings
+for string in string_list:
+  #If string length is less than or greater than 4
+  if len(string) < 4 or len(string) > 4:
+    #Print the string
+    print(string)
+```
+
+Print strings with an __n__ count of more than 0 __or__ an __e__ count of 0.
+
+```{python, eval = FALSE}
+#Loop through strings
+for string in string_list:
+  #If n count is greater than 0 or e count is 0
+  if string.count("n") > 0 or string.count("e") == 0:
+    #Print the string
+    print(string)
+```

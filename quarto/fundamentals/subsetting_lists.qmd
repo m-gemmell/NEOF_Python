@@ -1,0 +1,148 @@
+---
+engine: knitr
+---
+# Subsetting lists
+![](/images/noun-list-5537185.png){style="width:150px; background:white; border-radius:5px" fig-align="center"}
+
+A value from a __<u id='list'>list</u>__ can be retrieved by the **position** it occupies in the <u id='list'>list</u>.
+This selection can be carried out using square braces (`[]`).
+
+This process of selecting a certain portion of data is known as __subsetting__.
+
+::: {.callout-note}
+## Reminder
+Create your own informative __markdown cells__.
+:::
+
+## Start from 0
+
+One of the most vital aspects to grasp for Python is that data structures start at position __zero__.
+This can be confusing but is a common feature of many programming languages.
+
+## Single values
+![](/images/one_hand.png){style="width:200px; background:white; border-radius:5px; border:white solid 5px" fig-align="center"}
+
+To select the first entry in a __<u id='list'>list</u>__ we use position "0" in the square braces.
+
+```{python, eval=FALSE}
+#Get the first value
+gene_fold_change[0]
+```
+
+To select the fifth entry we use position "4".
+
+```{python, eval=FALSE}
+#Get the fifth value
+gene_fold_change[4]
+```
+
+### Negative position
+
+We can also use a negative value to count from the other end of the __<u id='list'>list</u>__. 
+This starts from "-1" for the last position.
+
+Get the last value in the __<u id='list'>list</u>__.
+
+```{python, eval=FALSE}
+#Get the last value (without knowing the length of the list)
+gene_fold_change[-1]
+```
+
+## Multiple values
+![](/images/four_hand.png){style="width:200px; background:white; border-radius:5px; border:white 5px solid" fig-align="center"}
+
+The same technique also works to select a range of values from the __<u id='list'>list</u>__. 
+The upper and lower positions of the range are selected. 
+These are given in square brackets, separated by a colon (`X:Y`). 
+
+### Inclusive:exclusive
+
+When using a range in this manner:
+
+- The first number (`X:`) is inclusive. 
+- The last number (`:Y`) is exclusive.
+
+In other words all the positions except the last one will be selected.
+
+### Number range subset
+
+Try out the following code blocks to subset ranges of values.
+
+```{python, eval=FALSE}
+#Create a list containing the numbers 1 to 7
+one_to_seven = [1,2,3,4,5,6,7]
+one_to_seven
+```
+```{python, eval=FALSE}
+#Subset the third and fourth values
+one_to_seven[2:4]
+```
+```{python, eval=FALSE}
+#Subset the first to fifth values
+one_to_seven[0:5]
+```
+```{python, eval=FALSE}
+#Subset the first value
+one_to_seven[0:1]
+```
+
+If you find this confusing you are not the only one so please don't feel bad about it.
+It will take time and effort for most people to get used to this.
+
+### Everything after or before
+
+To subset everything from a certain position onwards, leave the upper value blank.
+
+```{python, eval=FALSE}
+#Subset the sixth value to the end
+one_to_seven[5:]
+```
+
+This also works to select everything before a certain position.
+
+```{python, eval=FALSE}
+#Subset everything up to (but excluding) the third value
+one_to_seven[:2]
+```
+
+__<u id='list'>Lists</u>__ are incredibly useful but have their limitations so it is good to learn other data structures.
+
+```{r, echo=FALSE}
+#Tippy tooltips
+tippy::tippy_this(elementId = "list", 
+                  tooltip = "list = [value1,value2]",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "set_tooltip", 
+                  tooltip = "set{unique_value1,unique_value2}",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "dictionary_tooltip", 
+                  tooltip = "dictionary = {key:value}",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "function", 
+                  tooltip = "function_name(variable)",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "method", 
+                  tooltip = "variable.method_name()",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "operator", 
+                  tooltip = "+, -, *, /, and more",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "string", 
+                  tooltip = "Text, denoted by quotes (\"text\" or 'text')",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "integer", 
+                  tooltip = "Whole numbers, e.g. 1, 2, 3, etc",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "float", 
+                  tooltip = "Real numbers (can contain decimal point), e.g. 1, 2.5, 3.14, etc",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "boolean", 
+                  tooltip = "True or False",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "variable", 
+                  tooltip = "Container of information with a name",
+                  arrow = TRUE, placement = "bottom")
+tippy::tippy_this(elementId = "class", 
+                  tooltip = "Type of data, e.g. string, integer, float, boolean, etc.",
+                  arrow = TRUE, placement = "bottom")
+```

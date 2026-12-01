@@ -8,10 +8,10 @@ engine: knitr
 Fabulous! We have explored __<u id='function'>functions</u>__ and __<u id='method'>methods</u>__, and can now apply them to __<u id='variable'>variables</u>__.
 You'll learn more __<u id='function'>functions</u>__ and __<u id='method'>methods</u>__ throughout this course.
 
-It is nigh impossible to learn all the __<u id='function'>functions</u>__ and __<u id='method'>methods</u>__.
+It is nigh impossible to learn all Python __<u id='function'>functions</u>__ and __<u id='method'>methods</u>__.
 During this course and afterwards you can refer to the [cheatsheet in the appendix](/appendix/cheatsheet.qmd) to get a quick summary of all the __<u id='function'>functions</u>__ and __<u id='method'>methods</u>__ used in this book.
 
-Choose the correct option to complete the below sentences:
+Choose the correct option to complete the below sentences.
 
 ```{r, echo = FALSE}
 opts_p <- c("__Functions__", answer="__Methods__", "__Operators__")

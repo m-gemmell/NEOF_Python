@@ -19,7 +19,9 @@ Create a new __markdown cell__ with the following:
 #### Booleans
 ```
 
-Run the following code:
+## Numerics comparisons
+
+Create and run the below code to compare numerics.
 
 ```{python, eval=FALSE}
 1 == 1
@@ -39,6 +41,15 @@ Run the following code:
 ```{python, eval=FALSE}
 (10 * 30) > 20
 ```
+
+## Variable comparisons
+
+Compare some previously created <u id='variable'>variables</u> with the below code.
+
+::: {.callout-note}
+The symbol `=` is used for <u id='variable'>variable</u> assignment whilst `==` is a logical condition.
+:::
+
 ```{python, eval=FALSE}
 #Use one of our previously created integer variables
 a_bool = X > 4

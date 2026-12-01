@@ -1,0 +1,42 @@
+# Reading recap
+![](/images/question_bubble_orange.png){style="width:150px; background: white; border-radius:5px; border: 5px solid white" fig-align="center"}
+
+Superb! That is the end of this section. Ensure you are saving your **notebook** regularly.
+
+For a quick recap, choose the correct option to complete the below sentences.
+
+```{r, echo = FALSE}
+opts_p <- c(answer="__Biopython__", "__FASTQ__", "__Read__")
+```
+
+1.  \_\_\_\_\_\_\_\_ is a suite of Python **libraries** and tools, useful for analysing biological datasets. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c("__Biopython__", "__FASTQ__", answer="__Read__")
+```
+
+2.  Information on \_\_\_\_\_\_\_\_ files is lost once used. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c("__Biopython__", answer="__FASTQ__", "__Read__")
+```
+
+3.  \_\_\_\_\_\_\_\_ files have 4 elements per record/entry. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c("__`.seq`__", answer="__`SeqIO.parse()`__", "__`.translate()`__")
+```
+
+4.  The **function** \_\_\_\_\_\_\_\_ can read/parse fastq files. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c("__`.seq`__", "__`SeqIO.parse()`__", answer="__`.translate()`__")
+```
+
+5.  The `SeqIO` **method** \_\_\_\_\_\_\_\_ can be used to translate DNA sequences to amino acid sequences. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c(answer="__`.seq`__", "__`SeqIO.parse()`__", "__`.translate()`__")
+```
+
+6.  The sequence element in a parsed fastq file is referred to by the suffix \_\_\_\_\_\_\_\_. `r longmcq(opts_p)`

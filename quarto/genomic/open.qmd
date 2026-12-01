@@ -1,0 +1,15 @@
+---
+engine: knitr
+---
+# Open
+![](/images/open_file.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+The `open` __function__ asks the Python interpreter to make a link to the specified file and __open__ a data stream.
+We need to specify the __mode__ by which the file is __opened__.
+The most common __modes__ are:
+ 
+ - __'w'   - WRITE__: __Open__ for writing. If the file doesn't exist, it will be created. If it does exist, it will be replaced by a new, empty file.
+ - __'r'   - READ__: __Open__ an existing file for reading.
+ - __'a'   - APPEND__: __Open__ for reading and writing. If the file doesn't exist, it will be created. If it does exist, new data will be added to the end of the existing file.
+ 
+There are other modes but these three cover the majority of file tasks.

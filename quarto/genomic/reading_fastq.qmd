@@ -1,0 +1,56 @@
+---
+engine: knitr
+---
+# Read a FASTQ into Python
+![](/images/Leucoraja erinacea.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+
+**Scenario:** You have just received some FASTQ formatted data back from your sequencing facility. The data was generated using a  whole-genome sequencing approach to sequence the genome of the undulate ray, *Raja undulata*.
+
+We are going to read the data into Python, ready to do some data processing and analyses.
+
+## Loading the python library
+![](/images/library_1.png){style="width:150px; background: white; border-radius:5px; border: 5px solid white" fig-align="center"}
+
+We need to load a __Python library__:
+
+-   **Biopython** (`Bio`): a suite of bioinformatics focused Python tools.
+    -   From this __library__ we will import the __module__ `SeqIO`
+
+To load (**import**) this __library__ and **module** add the following towards the top of your notebook.
+
+```{python, eval=FALSE}
+#Import libraries and modules
+from Bio import SeqIO
+```
+
+It is also good to create a **variable** called "wd" that contains your working directory when working with files. Set this __variable__ to your __"Python_course_data"__ filepath by adding a version of the following:
+
+```{python, eval=FALSE}
+#Working directory
+wd = "/pub14/tea/nsc201/Python_course_data"
+```
+
+::: {.callout-note}
+The code code contains an instructor's directory. Ensure to set your own. A [previous command](/fundamentals/scripting.html#working-directory) may be useful.
+:::
+
+## Read a file of sequence data
+![](/images/mobile_read.png){style="width:100px; background: white; border-radius:5px; border: 5px solid white" fig-align="center"}
+
+We are going to use `SeqIO`'s (which stands for sequence in/out) `parse()` **function** which splits the FASTQ file into its separate components.
+
+We'll store the information in the variable called `R_undulata_data`.
+
+`SeqIO.parse` requires two arguments:
+
+-   The filepath of the file to be read.
+-   The format of that file.
+
+```{python, eval=FALSE}
+#Parse file
+R_undulata_data = SeqIO.parse(wd + "/R_undulata_WGS.fastq", "fastq")
+```
+
+::: {.callout-note}
+When using a **function** from a module you need to have the module name before the function name (e.g. `SeqIO.parse()`).
+:::

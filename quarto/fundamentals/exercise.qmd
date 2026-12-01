@@ -210,5 +210,6 @@ Fantastic! Hopefully you found those challenges helpful in practising and solidi
 You can now save and __close and halt__ your __notebooks__.
 
 ## Next step
+![](/images/python_condition.png){style="width:150px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 With the fundamental part complete you can continue onto the [Programmatic Python part](/programmatic/intro.qmd).

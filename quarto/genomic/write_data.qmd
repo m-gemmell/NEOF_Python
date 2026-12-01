@@ -1,0 +1,25 @@
+---
+engine: knitr
+---
+# Write data to a file
+![](/images/write_feather.png){style="width:100px; background: white; border-radius:5px" fig-align="center"}
+
+Copy, paste, and edit your code form the previous page to add a second __data stream__.
+This is done by first opening a new file for __write__ access.
+
+Looping through the `input_file`, for each row/line, we'll add the string "Study_2022," to the start.
+This modified line/row will be __written__ to the output file using the `.write()` __method__.
+
+```{python, eval=FALSE}
+#Create output file for writing and add to a data stream
+with open(wd + "/patients_modified.csv", 'w') as output_file:
+  #Open input file for reading and add to a data stream
+  with open(wd + "/patients_gut_data.csv", 'r') as input_file:
+    #Loop through lines/rows of input_file
+    for row in input_file:
+      #Write row/line to output_file
+      output_file.write("Study_2022," + row)
+```
+
+Open your new file (__"patients_modified.csv"__) in the `jupyter-notebook` file navigator by clicking on it.
+You will see that each row in the data now starts with the "Study_2022" __string__.

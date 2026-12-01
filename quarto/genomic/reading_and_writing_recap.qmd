@@ -1,0 +1,36 @@
+# Reading and writing recap
+![](/images/question_bubble_red.png){style="width:150px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+Sublime! You've successfully finished this chapter.
+
+For a quick recap, choose the correct option to complete the below sentences:
+
+```{r, echo = FALSE}
+opts_p <- c(answer="__`open()`__", "__`SeqIO.write()`__", "__`.write()`__")
+```
+1. The \_\_\_\_\_\_\_\_ __function__ is used to __read__, __write__, or __append__ data from/to files. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c("__`open()`__", "__`SeqIO.write()`__", answer="__`.write()`__")
+```
+2. The \_\_\_\_\_\_\_\_ __method__ is used to __write__ data to a file. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c("__`open()`__", answer="__`SeqIO.write()`__", "__`.write()`__")
+```
+3. The \_\_\_\_\_\_\_\_ __function__ is used to write biological data (such as fastq) to files. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c("__`>=`__", "__`.startswith()`__", answer="__`with`__")
+```
+4. The \_\_\_\_\_\_\_\_ __statement__ opens a data stream allowing you to carry out more tasks with opened data. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c(answer="__`>=`__", "__`.startswith()`__", "__`with`__")
+```
+5. You can check the lengths of reads with the logical condition \_\_\_\_\_\_\_\_. `r longmcq(opts_p)`
+
+```{r, echo = FALSE}
+opts_p <- c("__`>=`__", answer="__`.startswith()`__", "__`with`__")
+```
+6. You can check for the presence of a PCR sequence at the start of each sequence with the __method__ \_\_\_\_\_\_\_\_. `r longmcq(opts_p)`

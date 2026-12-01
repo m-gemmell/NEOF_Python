@@ -8,13 +8,18 @@ The third data structure we will learn is the **<u id='dictionary_tooltip'>dicti
 A __<u id='dictionary_tooltip'>dictionary</u>__ is an ordered data structure which holds **pairs** of values; a **key** and a **value**.
 
 For example, say we want to store the gene identifiers alongside our fold-change data that we recorded earlier in a __<u id='list'>list</u>__. 
-Each gene identifier/fold-change pair is the __key__/__value__ of the __<u id='dictionary_tooltip'>dictionary</u>__.
+In this case the gene identifier would be the __key__ and the fold-change the __value__ of each pair. 
 
-__<u id='dictionary_tooltip'>Dictionaries</u>__ are also defined using the curly braces but a pair of values are given each time, separated by a colon (`{key:value}`).
+## Dictionary assignment
 
-Enter the following. 
+__<u id='dictionary_tooltip'>Dictionaries</u>__ are defined using the curly braces (like <u id='set_tooltip'>sets</u>) with a pair of values given each time, separated by a colon (`{key:value}`).
 
-__Note__: You need to press enter after each line.
+Create a __<u id='dictionary_tooltip'>dictionary</u>__ with the below code.
+
+::: {.callout-note}
+Each __key/pair__ needs to be on its own indented line like below.
+:::
+
 
 ```{python, eval=FALSE}
 gene_fold_change = {
@@ -29,8 +34,12 @@ gene_fold_change = {
 gene_fold_change
 ```
 
+## Dictionary indexing
+
 __<u id='dictionary_tooltip'>Dictionaries</u>__ are **indexed** meaning that individual records can be retrieved 
 very quickly (important if you are working with very large dictionaries).
+
+### Retrieve value
 
 We can retrieve the information for "Gys1" by using the identifier as the **key** 
 and the __<u id='dictionary_tooltip'>dictionary</u>__ will then return the **value**.
@@ -39,7 +48,9 @@ and the __<u id='dictionary_tooltip'>dictionary</u>__ will then return the **val
 gene_fold_change["Gys1"]
 ```
 
-New values can be added to the __<u id='dictionary_tooltip'>dictionary</u>__ in a similar way to how they are retrieved:
+### Add key/value pair
+
+New values can be added to the __<u id='dictionary_tooltip'>dictionary</u>__ in a similar way to how they are retrieved.
 ```{python, eval=FALSE}
 gene_fold_change["ZT1"] = 3.2
 gene_fold_change["ZT1"]

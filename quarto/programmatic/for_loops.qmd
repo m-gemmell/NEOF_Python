@@ -9,12 +9,16 @@ One of the most important and most common type of **loops** is the **for** **loo
 
 The **for** **loop** runs through a set of **variables** (such as those in our list) and applies a **command** (or series of commands) to each element once. This is the **loop** that you will most often encounter.
 
+## Boiling potatoes
+
 Imagine you have a bag of 10 potatoes that you need to peel and put into a pot.
 
 <center>
 ![](/images/potatoes.jpg){style="width:200px; background: white; border-radius:5px"}
 ![](/images/boiling_pot.webp){style="width:200px; background: white; border-radius:5px"}
 </center>
+
+### Without a loop
 
 Using some pseudocode we can imagine how this script might look:
 
@@ -27,13 +31,17 @@ Using some pseudocode we can imagine how this script might look:
 
 You can see how inefficient this code is, especially if it was a particularly large bag of potatoes!
 
+### With a loop
+
 Instead, we can use a **for** **loop** to recycle the code.
 
 1)  **for** each potato in bag_of_potatoes:
     2)  peel potato
     3)  put potato into pot
 
-This **loop** would run until the bag of potatoes is empty, achieving the job in just three lines of code.
+This **loop** would run until the bag of potatoes is empty, achieving the job in three lines of code.
+
+### For loop structure
 
 This pseudocode is actually very similar to the required Python syntax. The generic format of a **for** **loop** is:
 
