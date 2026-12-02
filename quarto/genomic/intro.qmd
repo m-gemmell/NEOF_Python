@@ -19,3 +19,47 @@ The **SeqIO** tools are the main Sequence Input/Output interface for **Biopython
 ## Setup
 
 Create a new notebook called **"04-Practical_python"**. Use this notebook in this chapter.
+
+## Sections
+
+An overview of the sections in this part are below.
+
+### Reading
+![](/images/fastq.png){style="width:125px; background: white; border-radius:5px" fig-align="center"}
+
+First you'll learn how to read a FASTQ file into Python.
+We will carry this out with the genomic sequences of an Undulate ray.
+
+This will be carried out with the following pages:
+
+- [FASTQ](/genomic/fastq.qmd): The format of a FASTQ file
+- [Read a FASTQ into Python](/genomic/reading_fastq.qmd): Using `SeqIO.parse()` and assigning the contents of a FASTQ file to a **variable**
+- [FASTQ record elements](/genomic/fastq_records.qmd): Using a **for loop** to extract the different record types: id, sequence, and phred quality
+- [Reading and using files](/genomic/reading_and_using.qmd): The use of **variables** from read in data and how a read in variable is removed after it is used
+- [Translate](/genomic/translate.qmd): Using the `.translate()` method to translate DNA to amino acid sequences
+- [Count reads](/genomic/count_reads.qmd): Implementing a counter and a **for loop** to tally the number of reads in a FASTQ file
+
+### Modifying
+![](/images/modify_dna.png){style="width:150px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+Being able to read in a FASTQ file we can then modify it.
+We'll start with the common process of [filtering & trimming DNA data](/genomic/filter_dna.qmd).
+Specifically, we will carry out the below with our Undulate ray data:
+
+- [Length filter](/genomic/filter_length.qmd): Removing sequences with a length less than or equal to 100
+- [Trim PCR primers](/genomic/filter_pcr.qmd): Using the `.startswith()` **method** to remove PCR primer sequences at the start of DNA reads
+
+### Reading and writing
+![](/images/contract.png){style="width:150px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
+
+In this section we will use [data streams](/genomic/data_stream.qmd) to open a file, edit the created **variable**, and then write the modified data to a new file.
+The topics covered are:
+
+- [Open](/genomic/open.qmd):
+- [Read a data file](/genomic/read_data.qmd):
+- [Write data to a file](/genomic/write_data.qmd):
+
+Using the knowledge and skills from this section we will then [write out the filtered and trimmed Undulate ray sequence data](/genomic/filtered_undulate.qmd) from the modifying section.
+
+### Logical operators
+![](/images/logic.png){style="width:125px; background: white; border: white 5px solid; border-radius:5px" fig-align="center"}

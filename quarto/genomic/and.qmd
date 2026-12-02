@@ -17,6 +17,8 @@ num_list = [1,2,3,4,5,6,7,8,9]
 string_list = ["one","two","three","four","five","six","seven","eight","nine"]
 ```
 
+## Number examples
+
 Print numbers between 3 __and__ 7.
 
 ```{python, eval = FALSE}
@@ -38,6 +40,8 @@ for num in num_list:
     #Print number
     print(num)
 ```
+
+## String examples
 
 Print strings that are longer than three characters __and__ have at least one letter __e__.
 

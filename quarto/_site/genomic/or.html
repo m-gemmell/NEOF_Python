@@ -540,6 +540,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
  <span class="menu-text">Amino acid detection</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/logical_reflections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Logical operators reflection</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -552,7 +558,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#or-logical-operator" id="toc-or-logical-operator" class="nav-link active" data-scroll-target="#or-logical-operator">Or logical operator</a></li>
+  <li><a href="#or-logical-operator" id="toc-or-logical-operator" class="nav-link active" data-scroll-target="#or-logical-operator">Or logical operator</a>
+  <ul class="collapse">
+  <li><a href="#number-examples" id="toc-number-examples" class="nav-link" data-scroll-target="#number-examples">Number examples</a></li>
+  <li><a href="#string-examples" id="toc-string-examples" class="nav-link" data-scroll-target="#string-examples">String examples</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -576,6 +586,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>num_list <span class="op">=</span> [<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">3</span>,<span class="dv">4</span>,<span class="dv">5</span>,<span class="dv">6</span>,<span class="dv">7</span>,<span class="dv">8</span>,<span class="dv">9</span>]</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>string_list <span class="op">=</span> [<span class="st">"one"</span>,<span class="st">"two"</span>,<span class="st">"three"</span>,<span class="st">"four"</span>,<span class="st">"five"</span>,<span class="st">"six"</span>,<span class="st">"seven"</span>,<span class="st">"eight"</span>,<span class="st">"nine"</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+<section id="number-examples" class="level2">
+<h2 class="anchored" data-anchor-id="number-examples">Number examples</h2>
 <p>Print numbers greater than 4 <strong>or</strong> if they are odd.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Loop through numbers</span></span>
@@ -594,6 +606,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="co">#Print number</span></span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(num)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+</section>
+<section id="string-examples" class="level2">
+<h2 class="anchored" data-anchor-id="string-examples">String examples</h2>
 <p>Print strings shorter than 4 characters <strong>or</strong> longer than 4 characters.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Loop through strings</span></span>
@@ -614,6 +629,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

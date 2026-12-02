@@ -1,10 +1,10 @@
 ---
 engine: knitr
 ---
-# Remove PCR primers
+# Trim PCR primers
 ![](/images/scissors_2.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
-Often you may want to check your sequence file for PCR primers, and remove them when they are found.
+Often you may want to check your sequence file for PCR primers, and remove/trim them when they are found.
 Using a __for__ __loop__ to move through the sequence file, we can check each DNA sequence read for the presence of a pre-defined primer sequence.
 If it is present, we'll remove it.
 

@@ -437,7 +437,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../genomic/filter_dna.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Filtering DNA Data</span></a>
+ <span class="menu-text">Filtering &amp; trimming DNA Data</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -449,13 +449,101 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../genomic/filter_pcr.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Remove PCR primers</span></a>
+ <span class="menu-text">Trim PCR primers</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../genomic/modify_reflection.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Modifying reflection</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Read and writing</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/data_stream.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Data stream</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/open.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Open</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/read_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Read a data file</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/write_data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Write data to a file</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/filtered_undulate.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Write out the filtered Undulate ray sequence data</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/reading_and_writing_recap.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Reading and writing recap</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Logical operators</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/logical_operators.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">And &amp; or</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/and.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">And logical operator</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/gc_filter.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Filter by GC% range</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/or.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Or logical operator</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/amino_acid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Amino acid detection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../genomic/logical_reflections.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Logical operators reflection</span></a>
   </div>
 </li>
       </ul>
@@ -470,7 +558,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#remove-pcr-primers" id="toc-remove-pcr-primers" class="nav-link active" data-scroll-target="#remove-pcr-primers">Remove PCR primers</a>
+  <li><a href="#trim-pcr-primers" id="toc-trim-pcr-primers" class="nav-link active" data-scroll-target="#trim-pcr-primers">Trim PCR primers</a>
   <ul class="collapse">
   <li><a href="#startswith" id="toc-startswith" class="nav-link" data-scroll-target="#startswith">Startswith</a></li>
   <li><a href="#pcr-removal" id="toc-pcr-removal" class="nav-link" data-scroll-target="#pcr-removal">PCR removal</a>
@@ -489,14 +577,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
-<section id="remove-pcr-primers" class="level1">
-<h1>Remove PCR primers</h1>
+<section id="trim-pcr-primers" class="level1">
+<h1>Trim PCR primers</h1>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../images/scissors_2.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:200px; background: white; border-radius:5px; border: white solid 5px"></p>
 </figure>
 </div>
-<p>Often you may want to check your sequence file for PCR primers, and remove them when they are found. Using a <strong>for</strong> <strong>loop</strong> to move through the sequence file, we can check each DNA sequence read for the presence of a pre-defined primer sequence. If it is present, we’ll remove it.</p>
+<p>Often you may want to check your sequence file for PCR primers, and remove/trim them when they are found. Using a <strong>for</strong> <strong>loop</strong> to move through the sequence file, we can check each DNA sequence read for the presence of a pre-defined primer sequence. If it is present, we’ll remove it.</p>
 <section id="startswith" class="level2">
 <h2 class="anchored" data-anchor-id="startswith">Startswith</h2>
 <p>We are going to check for the presence of the 13 nucleotide PCR primer “ACACTGCTGATCG” at the start of the reads using the <code>.startswith()</code> <strong>method</strong>. This <strong>method</strong> checks whether a <strong>string</strong> starts with a particular sub-string and returns <strong>True</strong> or <strong>False</strong>. It is very useful for checking for primer sequences in our data.</p>

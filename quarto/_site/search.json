@@ -732,7 +732,7 @@
     "href": "genomic/intro.html",
     "title": "Genomic data analysis",
     "section": "",
-    "text": "Biopython is a suite of libraries and tools designed for analysis of biological datasets in Python, largely centred around the processing of DNA sequence data.\nYou can find much more information about Biopython on its website.\nDuring this section on Biopython we are going to be using the SeqIO module.\nThe knowledge and approaches from the previous chapters will now be used to process some genomic DNA sequence data.\n\n\n\n\n\nThe SeqIO tools are the main Sequence Input/Output interface for Biopython. It provides a relatively simple, uniform interface for working with various types of DNA sequence files. The module reads raw sequence files (such as .FASTQ files you will likely receive from your sequencing facility) and converts them to a Python readable format; a SeqRecord class.\n\n\n\nCreate a new notebook called “04-Practical_python”. Use this notebook in this chapter.",
+    "text": "Biopython is a suite of libraries and tools designed for analysis of biological datasets in Python, largely centred around the processing of DNA sequence data.\nYou can find much more information about Biopython on its website.\nDuring this section on Biopython we are going to be using the SeqIO module.\nThe knowledge and approaches from the previous chapters will now be used to process some genomic DNA sequence data.\n\n\n\n\n\nThe SeqIO tools are the main Sequence Input/Output interface for Biopython. It provides a relatively simple, uniform interface for working with various types of DNA sequence files. The module reads raw sequence files (such as .FASTQ files you will likely receive from your sequencing facility) and converts them to a Python readable format; a SeqRecord class.\n\n\n\nCreate a new notebook called “04-Practical_python”. Use this notebook in this chapter.\n\n\n\nAn overview of the sections in this part are below.\n\n\n\n\n\n\n\nFirst you’ll learn how to read a FASTQ file into Python. We will carry this out with the genomic sequences of an Undulate ray.\nThis will be carried out with the following pages:\n\nFASTQ: The format of a FASTQ file\nRead a FASTQ into Python: Using SeqIO.parse() and assigning the contents of a FASTQ file to a variable\nFASTQ record elements: Using a for loop to extract the different record types: id, sequence, and phred quality\nReading and using files: The use of variables from read in data and how a read in variable is removed after it is used\nTranslate: Using the .translate() method to translate DNA to amino acid sequences\nCount reads: Implementing a counter and a for loop to tally the number of reads in a FASTQ file\n\n\n\n\n\n\n\n\n\nBeing able to read in a FASTQ file we can then modify it. We’ll start with the common process of filtering & trimming DNA data. Specifically, we will carry out the below with our Undulate ray data:\n\nLength filter: Removing sequences with a length less than or equal to 100\nTrim PCR primers: Using the .startswith() method to remove PCR primer sequences at the start of DNA reads\n\n\n\n\n\n\n\n\n\nIn this section we will use data streams to open a file, edit the created variable, and then write the modified data to a new file. The topics covered are:\n\nOpen:\nRead a data file:\nWrite data to a file:\n\nUsing the knowledge and skills from this section we will then write out the filtered and trimmed Undulate ray sequence data from the modifying section.",
     "crumbs": [
       "Genomic",
       "Genomic data analysis"
@@ -2047,13 +2047,13 @@
   {
     "objectID": "genomic/filter_dna.html",
     "href": "genomic/filter_dna.html",
-    "title": "Filtering DNA Data",
+    "title": "Filtering & trimming DNA Data",
     "section": "",
-    "text": "Filtering DNA Data\n\n\n\n\n\nSuppose we want to filter raw sequence reads by some parameter. For example, we could:\n\nRemove reads of a certain length.\nRemove sections of a sequence such as PCR primers.\n\nIn this section we will use our knowledge of loops and conditions to perform these tasks. Continue using your “04-Practical_python” notebook.",
+    "text": "Filtering & trimming DNA Data\n\n\n\n\n\nSuppose we want to filter and/or trim raw sequence reads by some parameter. For example, we could:\n\nRemove/filter reads of a certain length.\nRemove/trim sections of a sequence such as PCR primers.\n\nIn this section we will use our knowledge of loops and conditions to perform these tasks. Continue using your “04-Practical_python” notebook.",
     "crumbs": [
       "Genomic",
       "Modifying",
-      "Filtering DNA Data"
+      "Filtering & trimming DNA Data"
     ]
   },
   {
@@ -2071,13 +2071,13 @@
   {
     "objectID": "genomic/filter_pcr.html",
     "href": "genomic/filter_pcr.html",
-    "title": "Remove PCR primers",
+    "title": "Trim PCR primers",
     "section": "",
-    "text": "Often you may want to check your sequence file for PCR primers, and remove them when they are found. Using a for loop to move through the sequence file, we can check each DNA sequence read for the presence of a pre-defined primer sequence. If it is present, we’ll remove it.\n\n\nWe are going to check for the presence of the 13 nucleotide PCR primer “ACACTGCTGATCG” at the start of the reads using the .startswith() method. This method checks whether a string starts with a particular sub-string and returns True or False. It is very useful for checking for primer sequences in our data.\nRun the below code for a few quick examples.\n\nvar1 = \"banana\"\nvar1.startswith(\"ba\")\n\n\nvar1.startswith(\"moo\")\n\nThe function gives True with the full string.\n\nvar1.startswith(\"banana\")\n\nBelow gives False as banana does not start with bananas.\n\nvar1.startswith(\"bananas\")\n\nAs with most, if not all, Python functions and methods startswith() is case sensitive.\n\nvar1.startswith(\"B\")\n\n\n\n\nThe input for this primer removal step will be the ‘wanted_sequences’ variable from the read filtering code (those of &gt;=100bp in length).\nBelow is the primer in triplet bases for ease of reading. Ensure you type it as one string with no spaces.\nACA CTG CTG ATC G\n\n\nFor demonstration purposes we will first run code that will tell us the number of sequences which have the PCR sequence present.\n\n#Assign PCR sequence variable\npcr_seq = \"ACACTGCTGATCG\"\n#Initialise variable to sum number of records with PCR primer present\npcr_records = 0\n\n#Loop through the sequence records\nfor record in wanted_sequences:\n  #Check whether the sequence starts with the primer sequence\n  if record.seq.startswith(pcr_seq):\n    pcr_records = pcr_records + 1\n\nprint(\"Number of sequences with the PCR sequence present: \" + str(pcr_records))\n\nWe have found that there are lots of sequences with the primer sequence present. Now that we have identified their presence, let’s trim them off the start of the reads.\n\n\n\nCreate and run the below code in a new cell. This will create a new variable “trimmed_sequences”. This will contain records that have been:\n\nFiltered to remove sequences shorter than 100bp.\nTrimmed to remove the PCR sequence (“ACACTGCTGATCG”).\n\nNote, we are also keeping the untrimmed sequences that did not contain the PCR sequence.\n\n\n\n#Define a list to hold the trimmed sequences\ntrimmed_sequences = []\n#Assign PCR sequence variable\npcr_seq = \"ACACTGCTGATCG\"\n#Initialise variable to sum number of records with PCR primer present\npcr_records = 0\n\n#Loop through the sequence records\nfor record in wanted_sequences:\n  #Check whether the sequence starts with the primer sequence\n  if record.seq.startswith(pcr_seq):\n    #Subset read from position 14 onwards and add to trimmed_sequences\n    #This will remove the first 13 bases, the PCR sequence\n    trimmed_sequences.append(record[13:])\n    pcr_records = pcr_records + 1\n  else:\n    #Add untrimmed sequence to trimmed_sequences\n    #this is because there is no PCR sequence present to trim off\n    trimmed_sequences.append(record)\n\nprint(\"Number of sequences with the PCR sequence removed: \" + str(pcr_records))\nprint(\"Total number of filtered and trimmed reads: \" + str(len(trimmed_sequences)))",
+    "text": "Often you may want to check your sequence file for PCR primers, and remove/trim them when they are found. Using a for loop to move through the sequence file, we can check each DNA sequence read for the presence of a pre-defined primer sequence. If it is present, we’ll remove it.\n\n\nWe are going to check for the presence of the 13 nucleotide PCR primer “ACACTGCTGATCG” at the start of the reads using the .startswith() method. This method checks whether a string starts with a particular sub-string and returns True or False. It is very useful for checking for primer sequences in our data.\nRun the below code for a few quick examples.\n\nvar1 = \"banana\"\nvar1.startswith(\"ba\")\n\n\nvar1.startswith(\"moo\")\n\nThe function gives True with the full string.\n\nvar1.startswith(\"banana\")\n\nBelow gives False as banana does not start with bananas.\n\nvar1.startswith(\"bananas\")\n\nAs with most, if not all, Python functions and methods startswith() is case sensitive.\n\nvar1.startswith(\"B\")\n\n\n\n\nThe input for this primer removal step will be the ‘wanted_sequences’ variable from the read filtering code (those of &gt;=100bp in length).\nBelow is the primer in triplet bases for ease of reading. Ensure you type it as one string with no spaces.\nACA CTG CTG ATC G\n\n\nFor demonstration purposes we will first run code that will tell us the number of sequences which have the PCR sequence present.\n\n#Assign PCR sequence variable\npcr_seq = \"ACACTGCTGATCG\"\n#Initialise variable to sum number of records with PCR primer present\npcr_records = 0\n\n#Loop through the sequence records\nfor record in wanted_sequences:\n  #Check whether the sequence starts with the primer sequence\n  if record.seq.startswith(pcr_seq):\n    pcr_records = pcr_records + 1\n\nprint(\"Number of sequences with the PCR sequence present: \" + str(pcr_records))\n\nWe have found that there are lots of sequences with the primer sequence present. Now that we have identified their presence, let’s trim them off the start of the reads.\n\n\n\nCreate and run the below code in a new cell. This will create a new variable “trimmed_sequences”. This will contain records that have been:\n\nFiltered to remove sequences shorter than 100bp.\nTrimmed to remove the PCR sequence (“ACACTGCTGATCG”).\n\nNote, we are also keeping the untrimmed sequences that did not contain the PCR sequence.\n\n\n\n#Define a list to hold the trimmed sequences\ntrimmed_sequences = []\n#Assign PCR sequence variable\npcr_seq = \"ACACTGCTGATCG\"\n#Initialise variable to sum number of records with PCR primer present\npcr_records = 0\n\n#Loop through the sequence records\nfor record in wanted_sequences:\n  #Check whether the sequence starts with the primer sequence\n  if record.seq.startswith(pcr_seq):\n    #Subset read from position 14 onwards and add to trimmed_sequences\n    #This will remove the first 13 bases, the PCR sequence\n    trimmed_sequences.append(record[13:])\n    pcr_records = pcr_records + 1\n  else:\n    #Add untrimmed sequence to trimmed_sequences\n    #this is because there is no PCR sequence present to trim off\n    trimmed_sequences.append(record)\n\nprint(\"Number of sequences with the PCR sequence removed: \" + str(pcr_records))\nprint(\"Total number of filtered and trimmed reads: \" + str(len(trimmed_sequences)))",
     "crumbs": [
       "Genomic",
       "Modifying",
-      "Remove PCR primers"
+      "Trim PCR primers"
     ]
   },
   {
@@ -2095,25 +2095,25 @@
   {
     "objectID": "genomic/filter_pcr.html#startswith",
     "href": "genomic/filter_pcr.html#startswith",
-    "title": "Remove PCR primers",
+    "title": "Trim PCR primers",
     "section": "",
     "text": "We are going to check for the presence of the 13 nucleotide PCR primer “ACACTGCTGATCG” at the start of the reads using the .startswith() method. This method checks whether a string starts with a particular sub-string and returns True or False. It is very useful for checking for primer sequences in our data.\nRun the below code for a few quick examples.\n\nvar1 = \"banana\"\nvar1.startswith(\"ba\")\n\n\nvar1.startswith(\"moo\")\n\nThe function gives True with the full string.\n\nvar1.startswith(\"banana\")\n\nBelow gives False as banana does not start with bananas.\n\nvar1.startswith(\"bananas\")\n\nAs with most, if not all, Python functions and methods startswith() is case sensitive.\n\nvar1.startswith(\"B\")",
     "crumbs": [
       "Genomic",
       "Modifying",
-      "Remove PCR primers"
+      "Trim PCR primers"
     ]
   },
   {
     "objectID": "genomic/filter_pcr.html#pcr-removal",
     "href": "genomic/filter_pcr.html#pcr-removal",
-    "title": "Remove PCR primers",
+    "title": "Trim PCR primers",
     "section": "",
     "text": "The input for this primer removal step will be the ‘wanted_sequences’ variable from the read filtering code (those of &gt;=100bp in length).\nBelow is the primer in triplet bases for ease of reading. Ensure you type it as one string with no spaces.\nACA CTG CTG ATC G\n\n\nFor demonstration purposes we will first run code that will tell us the number of sequences which have the PCR sequence present.\n\n#Assign PCR sequence variable\npcr_seq = \"ACACTGCTGATCG\"\n#Initialise variable to sum number of records with PCR primer present\npcr_records = 0\n\n#Loop through the sequence records\nfor record in wanted_sequences:\n  #Check whether the sequence starts with the primer sequence\n  if record.seq.startswith(pcr_seq):\n    pcr_records = pcr_records + 1\n\nprint(\"Number of sequences with the PCR sequence present: \" + str(pcr_records))\n\nWe have found that there are lots of sequences with the primer sequence present. Now that we have identified their presence, let’s trim them off the start of the reads.\n\n\n\nCreate and run the below code in a new cell. This will create a new variable “trimmed_sequences”. This will contain records that have been:\n\nFiltered to remove sequences shorter than 100bp.\nTrimmed to remove the PCR sequence (“ACACTGCTGATCG”).\n\nNote, we are also keeping the untrimmed sequences that did not contain the PCR sequence.\n\n\n\n#Define a list to hold the trimmed sequences\ntrimmed_sequences = []\n#Assign PCR sequence variable\npcr_seq = \"ACACTGCTGATCG\"\n#Initialise variable to sum number of records with PCR primer present\npcr_records = 0\n\n#Loop through the sequence records\nfor record in wanted_sequences:\n  #Check whether the sequence starts with the primer sequence\n  if record.seq.startswith(pcr_seq):\n    #Subset read from position 14 onwards and add to trimmed_sequences\n    #This will remove the first 13 bases, the PCR sequence\n    trimmed_sequences.append(record[13:])\n    pcr_records = pcr_records + 1\n  else:\n    #Add untrimmed sequence to trimmed_sequences\n    #this is because there is no PCR sequence present to trim off\n    trimmed_sequences.append(record)\n\nprint(\"Number of sequences with the PCR sequence removed: \" + str(pcr_records))\nprint(\"Total number of filtered and trimmed reads: \" + str(len(trimmed_sequences)))",
     "crumbs": [
       "Genomic",
       "Modifying",
-      "Remove PCR primers"
+      "Trim PCR primers"
     ]
   },
   {
@@ -2313,7 +2313,7 @@
     "href": "genomic/logical_operators.html",
     "title": "And & or",
     "section": "",
-    "text": "In this chapter you will learn how to use 2 different logical operators:\n\nand\nor\n\nWith these operators you will:\n\nFilter reads by GC% ranges\nDetect the presence of 1 or more amino acids\n\nThis will further solidify your use of loops and conditions.\nUse a new notebook called “06-Logical_operators”. Add the following code to the top of this notebook to load the required library.\n\n\n\n\n\n\nNote\n\n\n\nEnsure wd = is set to your working directory (not nsc201).\n\n\n\nwd = \"/pub14/tea/nsc201/Python_course_data\"\nfrom Bio import SeqIO\n\n\n\n\n\n\n\n\nWe will first look at the and logical operator. This allows us to compare two comparisons. If both are True the conditional statement will return as True. If either/both are False the conditional statement will return as False. Lets show a few examples.\nFirst create a few demonstration variables.\n\nnum_list = [1,2,3,4,5,6,7,8,9]\nstring_list = [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\",\"seven\",\"eight\",\"nine\"]\n\nPrint numbers between 3 and 7.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is greater than 3 and less than 7\n  if num &gt; 3 and num &lt; 7:\n    #Print number\n    print(num)\n\nPrint numbers divisible by 2 that are also greater than 5.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is divisible by 2 and greater than 5\n  if num%2 == 0 and num &gt; 5:\n    #Print number\n    print(num)\n\nPrint strings that are longer than three characters and have at least one letter e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is greater than 3 and the \"e\" count is greater than 0\n  if len(string) &gt; 3 and string.count(\"e\") &gt; 0:\n    #Print the string\n    print(string)\n\nPrint strings shorter or equal to 3 characters and that have no e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or equal to 3 and the \"e\" count is 0\n  if len(string) &lt;= 3 and string.count(\"e\") == 0:\n    #Print the string\n    print(string)\n\nIn the above examples we have only used one and operator. You can use multiple but of course the more you use the more complex your statement becomes.\n\n\n\n\n\n\n\n\nWith the and logical operator we can filter by a GC% range.\nThe next bit of coding will retain reads with a GC% between 40% and 60%. This is not normally something you would do but instead we’ve included it for demonstrative purposes.\n\n#Read in the fastq data\nR_undulata_data = SeqIO.parse(wd + \"/R_undulata_WGS.fastq\", \"fastq\")\n\n#Initialise an empty list to hold the records that we want to keep\ngc_sequences = []\n\n#Variables for choice of min and max gc%\nmin_gc = 40\nmax_gc = 60\n\n#Loop through the fastq records\nfor record in R_undulata_data:\n  #Calculate GC%\n  gc_count = record.seq.upper().count(\"G\") + record.seq.upper().count(\"C\")\n  gc_perc = (gc_count / len(record.seq)) * 100\n  #If GC percent is greater than min and less than max\n  if gc_perc &gt; min_gc and gc_perc &lt; max_gc:\n    #Add the record to the list of records\n    gc_sequences.append(record)\n\n#Print statement to show number of reads retained after length filtering\nprint(\"Found \" + str(len(gc_sequences)) + \" reads with GC% range between \" + \n  str(min_gc) + \"% and \" + str(max_gc) + \"%.\")\n\nEnsure you understand the above code before continuing. Please ask a demonstrator if you are unsure.\n\n\n\n\n\n\n\n\nFor this we will use the or logical operator. This allows us to test two comparisons and if the first or second is True the condition will return the output. Lets go through a few examples.\nWe will use the same variables as our and operator examples.\n\nnum_list = [1,2,3,4,5,6,7,8,9]\nstring_list = [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\",\"seven\",\"eight\",\"nine\"]\n\nPrint numbers greater than 4 or if they are odd.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is greater than 4 or odd\n  if num &gt; 4 or num%2 == 1:\n    #Print number\n    print(num)\n\nPrint numbers less than or equal to 2 or greater than or equal to 8.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is less than or equal to 2 or greater than or equal to 8\n  if num &lt;= 2 or num &gt;= 8:\n    #Print number\n    print(num)\n\nPrint strings shorter than 4 characters or longer than 4 characters.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or greater than 4\n  if len(string) &lt; 4 or len(string) &gt; 4:\n    #Print the string\n    print(string)\n\nPrint strings with an n count of more than 0 or an e count of 0.\n\n#Loop through strings\nfor string in string_list:\n  #If n count is greater than 0 or e count is 0\n  if string.count(\"n\") &gt; 0 or string.count(\"e\") == 0:\n    #Print the string\n    print(string)\n\n\n\n\n\n\n\n\n\nIn this part you will translate part of each sequence with .translate(). Then you will count the number of sequences that have at least one translated Glutamine (Q) or Serine (S). This will be carried out with the or logical operator.\nWhen translating the sequence length needs to be divisible by three to match codon lengths. We will only translate the first 10 codons (30 bases) to check.\n\n#Read in the fastq data\nR_undulata_data = SeqIO.parse(wd + \"/R_undulata_WGS.fastq\", \"fastq\")\n\n#Initialise a variable for the counter\ncounter = 0\n\n#Variables for amino acids\naa_1 = \"S\"\naa_2 = \"Q\"\n\n#Loop through the fastq records\nfor record in R_undulata_data:\n  #If condition so we only analyse reads that are 30bps or longer\n  if len(record.seq) &gt;= 30:\n    #Extract the first 30 bases\n    subset_seq = record.seq[:30]\n    #Translate sequence\n    aa_seq = subset_seq.translate()\n    #Amino acid counts\n    aa_1_count = aa_seq.upper().count(aa_1)\n    aa_2_count = aa_seq.upper().count(aa_2)\n    #If aa_1 is present or aa_2 is present\n    if aa_1_count &gt; 0 or aa_2_count &gt; 0:\n      #Add 1 to counter\n      counter = counter + 1\n\n#Print statement to show number translated sequences with either of the amino acids\nprint(\"Found \" + str(counter) + \" reads with a translated \" + \n  aa_1 + \" or \" + aa_2 + \" in the first 10 codons.\")\n\n\n\n\n\n\n\n\n\nExcellent! You have learnt how to use the and and or logical operators. You now have a good tool kit to carry out a lot of different python coding and be able to learn more yourself.\nWe’ll finish this book with some challenges to give you practice with all you have learnt.",
+    "text": "In this chapter you will learn how to use 2 different logical operators:\n\nand\nor\n\nWith these operators you will:\n\nFilter reads by GC% ranges\nDetect the presence of 1 or more amino acids\n\nThis will further solidify your use of loops and conditions.\n\n\nUse a new notebook called “06-Logical_operators”. Add the following code to the top of this notebook to load the required library.\n\n\n\n\n\n\nNote\n\n\n\nEnsure wd = is set to your working directory (not nsc201).\n\n\n\nwd = \"/pub14/tea/nsc201/Python_course_data\"\nfrom Bio import SeqIO",
     "crumbs": [
       "Genomic",
       "Logical operators",
@@ -2385,7 +2385,7 @@
     "href": "genomic/and.html",
     "title": "And logical operator",
     "section": "",
-    "text": "And logical operator\n\n\n\n\n\nWe will first look at the and logical operator. This allows us to compare two comparisons. If both are True the conditional statement will return as True. If either/both are False the conditional statement will return as False. Lets show a few examples.\nFirst create a few demonstration variables.\n\nnum_list = [1,2,3,4,5,6,7,8,9]\nstring_list = [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\",\"seven\",\"eight\",\"nine\"]\n\nPrint numbers between 3 and 7.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is greater than 3 and less than 7\n  if num &gt; 3 and num &lt; 7:\n    #Print number\n    print(num)\n\nPrint numbers divisible by 2 that are also greater than 5.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is divisible by 2 and greater than 5\n  if num%2 == 0 and num &gt; 5:\n    #Print number\n    print(num)\n\nPrint strings that are longer than three characters and have at least one letter e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is greater than 3 and the \"e\" count is greater than 0\n  if len(string) &gt; 3 and string.count(\"e\") &gt; 0:\n    #Print the string\n    print(string)\n\nPrint strings shorter or equal to 3 characters and that have no e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or equal to 3 and the \"e\" count is 0\n  if len(string) &lt;= 3 and string.count(\"e\") == 0:\n    #Print the string\n    print(string)\n\nIn the above examples we have only used one and operator. You can use multiple but of course the more you use the more complex your statement becomes.",
+    "text": "We will first look at the and logical operator. This allows us to compare two comparisons. If both are True the conditional statement will return as True. If either/both are False the conditional statement will return as False. Lets show a few examples.\nFirst create a few demonstration variables.\n\nnum_list = [1,2,3,4,5,6,7,8,9]\nstring_list = [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\",\"seven\",\"eight\",\"nine\"]\n\n\n\nPrint numbers between 3 and 7.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is greater than 3 and less than 7\n  if num &gt; 3 and num &lt; 7:\n    #Print number\n    print(num)\n\nPrint numbers divisible by 2 that are also greater than 5.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is divisible by 2 and greater than 5\n  if num%2 == 0 and num &gt; 5:\n    #Print number\n    print(num)\n\n\n\n\nPrint strings that are longer than three characters and have at least one letter e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is greater than 3 and the \"e\" count is greater than 0\n  if len(string) &gt; 3 and string.count(\"e\") &gt; 0:\n    #Print the string\n    print(string)\n\nPrint strings shorter or equal to 3 characters and that have no e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or equal to 3 and the \"e\" count is 0\n  if len(string) &lt;= 3 and string.count(\"e\") == 0:\n    #Print the string\n    print(string)\n\nIn the above examples we have only used one and operator. You can use multiple but of course the more you use the more complex your statement becomes.",
     "crumbs": [
       "Genomic",
       "Logical operators",
@@ -2409,7 +2409,7 @@
     "href": "genomic/or.html",
     "title": "Or logical operator",
     "section": "",
-    "text": "Or logical operator\n\n\n\n\n\nFor this we will use the or logical operator. This allows us to test two comparisons and if the first or second is True the condition will return the output. Lets go through a few examples.\nWe will use the same variables as our and operator examples.\n\nnum_list = [1,2,3,4,5,6,7,8,9]\nstring_list = [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\",\"seven\",\"eight\",\"nine\"]\n\nPrint numbers greater than 4 or if they are odd.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is greater than 4 or odd\n  if num &gt; 4 or num%2 == 1:\n    #Print number\n    print(num)\n\nPrint numbers less than or equal to 2 or greater than or equal to 8.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is less than or equal to 2 or greater than or equal to 8\n  if num &lt;= 2 or num &gt;= 8:\n    #Print number\n    print(num)\n\nPrint strings shorter than 4 characters or longer than 4 characters.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or greater than 4\n  if len(string) &lt; 4 or len(string) &gt; 4:\n    #Print the string\n    print(string)\n\nPrint strings with an n count of more than 0 or an e count of 0.\n\n#Loop through strings\nfor string in string_list:\n  #If n count is greater than 0 or e count is 0\n  if string.count(\"n\") &gt; 0 or string.count(\"e\") == 0:\n    #Print the string\n    print(string)",
+    "text": "For this we will use the or logical operator. This allows us to test two comparisons and if the first or second is True the condition will return the output. Lets go through a few examples.\nWe will use the same variables as our and operator examples.\n\nnum_list = [1,2,3,4,5,6,7,8,9]\nstring_list = [\"one\",\"two\",\"three\",\"four\",\"five\",\"six\",\"seven\",\"eight\",\"nine\"]\n\n\n\nPrint numbers greater than 4 or if they are odd.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is greater than 4 or odd\n  if num &gt; 4 or num%2 == 1:\n    #Print number\n    print(num)\n\nPrint numbers less than or equal to 2 or greater than or equal to 8.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is less than or equal to 2 or greater than or equal to 8\n  if num &lt;= 2 or num &gt;= 8:\n    #Print number\n    print(num)\n\n\n\n\nPrint strings shorter than 4 characters or longer than 4 characters.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or greater than 4\n  if len(string) &lt; 4 or len(string) &gt; 4:\n    #Print the string\n    print(string)\n\nPrint strings with an n count of more than 0 or an e count of 0.\n\n#Loop through strings\nfor string in string_list:\n  #If n count is greater than 0 or e count is 0\n  if string.count(\"n\") &gt; 0 or string.count(\"e\") == 0:\n    #Print the string\n    print(string)",
     "crumbs": [
       "Genomic",
       "Logical operators",
@@ -2421,7 +2421,7 @@
     "href": "genomic/amino_acid.html",
     "title": "Amino acid detection",
     "section": "",
-    "text": "Amino acid detection\n\n\n\n\n\nIn this part you will translate part of each sequence with .translate(). Then you will count the number of sequences that have at least one translated Glutamine (Q) or Serine (S). This will be carried out with the or logical operator.\nWhen translating the sequence length needs to be divisible by three to match codon lengths. We will only translate the first 10 codons (30 bases) to check.\n\n#Read in the fastq data\nR_undulata_data = SeqIO.parse(wd + \"/R_undulata_WGS.fastq\", \"fastq\")\n\n#Initialise a variable for the counter\ncounter = 0\n\n#Variables for amino acids\naa_1 = \"S\"\naa_2 = \"Q\"\n\n#Loop through the fastq records\nfor record in R_undulata_data:\n  #If condition so we only analyse reads that are 30bps or longer\n  if len(record.seq) &gt;= 30:\n    #Extract the first 30 bases\n    subset_seq = record.seq[:30]\n    #Translate sequence\n    aa_seq = subset_seq.translate()\n    #Amino acid counts\n    aa_1_count = aa_seq.upper().count(aa_1)\n    aa_2_count = aa_seq.upper().count(aa_2)\n    #If aa_1 is present or aa_2 is present\n    if aa_1_count &gt; 0 or aa_2_count &gt; 0:\n      #Add 1 to counter\n      counter = counter + 1\n\n#Print statement to show number translated sequences with either of the amino acids\nprint(\"Found \" + str(counter) + \" reads with a translated \" + \n  aa_1 + \" or \" + aa_2 + \" in the first 10 codons.\")",
+    "text": "Amino acid detection\n\n\n\n\n\nIn this part you will translate part of each sequence with .translate(). Then you will count the number of sequences that have at least one translated Glutamine (Q) or Serine (S). This will be carried out with the or logical operator.\nWhen translating the sequence length needs to be divisible by three to match codon lengths. We will only translate the first 10 codons (30 bases) to check them.\n\n#Read in the fastq data\nR_undulata_data = SeqIO.parse(wd + \"/R_undulata_WGS.fastq\", \"fastq\")\n\n#Initialise a variable for the counter\ncounter = 0\n\n#Variables for amino acids\naa_1 = \"S\"\naa_2 = \"Q\"\n\n#Loop through the fastq records\nfor record in R_undulata_data:\n  #If condition so we only analyse reads that are 30bps or longer\n  if len(record.seq) &gt;= 30:\n    #Extract the first 30 bases\n    subset_seq = record.seq[:30]\n    #Translate sequence\n    aa_seq = subset_seq.translate()\n    #Amino acid counts\n    aa_1_count = aa_seq.upper().count(aa_1)\n    aa_2_count = aa_seq.upper().count(aa_2)\n    #If aa_1 is present or aa_2 is present\n    if aa_1_count &gt; 0 or aa_2_count &gt; 0:\n      #Add 1 to counter\n      counter = counter + 1\n\n#Print statement to show number translated sequences with either of the amino acids\nprint(\"Found \" + str(counter) + \" reads with a translated \" + \n  aa_1 + \" or \" + aa_2 + \" in the first 10 codons.\")",
     "crumbs": [
       "Genomic",
       "Logical operators",
@@ -2450,6 +2450,89 @@
       "Genomic",
       "Logical operators",
       "Logical operators reflection"
+    ]
+  },
+  {
+    "objectID": "genomic/logical_operators.html#setup",
+    "href": "genomic/logical_operators.html#setup",
+    "title": "And & or",
+    "section": "",
+    "text": "Use a new notebook called “06-Logical_operators”. Add the following code to the top of this notebook to load the required library.\n\n\n\n\n\n\nNote\n\n\n\nEnsure wd = is set to your working directory (not nsc201).\n\n\n\nwd = \"/pub14/tea/nsc201/Python_course_data\"\nfrom Bio import SeqIO",
+    "crumbs": [
+      "Genomic",
+      "Logical operators",
+      "And & or"
+    ]
+  },
+  {
+    "objectID": "genomic/and.html#number-examples",
+    "href": "genomic/and.html#number-examples",
+    "title": "And logical operator",
+    "section": "",
+    "text": "Print numbers between 3 and 7.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is greater than 3 and less than 7\n  if num &gt; 3 and num &lt; 7:\n    #Print number\n    print(num)\n\nPrint numbers divisible by 2 that are also greater than 5.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is divisible by 2 and greater than 5\n  if num%2 == 0 and num &gt; 5:\n    #Print number\n    print(num)",
+    "crumbs": [
+      "Genomic",
+      "Logical operators",
+      "And logical operator"
+    ]
+  },
+  {
+    "objectID": "genomic/and.html#string-length-examples",
+    "href": "genomic/and.html#string-length-examples",
+    "title": "And logical operator",
+    "section": "",
+    "text": "Print strings that are longer than three characters and have at least one letter e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is greater than 3 and the \"e\" count is greater than 0\n  if len(string) &gt; 3 and string.count(\"e\") &gt; 0:\n    #Print the string\n    print(string)\n\nPrint strings shorter or equal to 3 characters and that have no e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or equal to 3 and the \"e\" count is 0\n  if len(string) &lt;= 3 and string.count(\"e\") == 0:\n    #Print the string\n    print(string)\n\nIn the above examples we have only used one and operator. You can use multiple but of course the more you use the more complex your statement becomes.",
+    "crumbs": [
+      "Genomic",
+      "Logical operators",
+      "And logical operator"
+    ]
+  },
+  {
+    "objectID": "genomic/or.html#number-examples",
+    "href": "genomic/or.html#number-examples",
+    "title": "Or logical operator",
+    "section": "",
+    "text": "Print numbers greater than 4 or if they are odd.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is greater than 4 or odd\n  if num &gt; 4 or num%2 == 1:\n    #Print number\n    print(num)\n\nPrint numbers less than or equal to 2 or greater than or equal to 8.\n\n#Loop through numbers\nfor num in num_list:\n  #If number is less than or equal to 2 or greater than or equal to 8\n  if num &lt;= 2 or num &gt;= 8:\n    #Print number\n    print(num)",
+    "crumbs": [
+      "Genomic",
+      "Logical operators",
+      "Or logical operator"
+    ]
+  },
+  {
+    "objectID": "genomic/or.html#string-examples",
+    "href": "genomic/or.html#string-examples",
+    "title": "Or logical operator",
+    "section": "",
+    "text": "Print strings shorter than 4 characters or longer than 4 characters.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or greater than 4\n  if len(string) &lt; 4 or len(string) &gt; 4:\n    #Print the string\n    print(string)\n\nPrint strings with an n count of more than 0 or an e count of 0.\n\n#Loop through strings\nfor string in string_list:\n  #If n count is greater than 0 or e count is 0\n  if string.count(\"n\") &gt; 0 or string.count(\"e\") == 0:\n    #Print the string\n    print(string)",
+    "crumbs": [
+      "Genomic",
+      "Logical operators",
+      "Or logical operator"
+    ]
+  },
+  {
+    "objectID": "genomic/and.html#string-examples",
+    "href": "genomic/and.html#string-examples",
+    "title": "And logical operator",
+    "section": "",
+    "text": "Print strings that are longer than three characters and have at least one letter e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is greater than 3 and the \"e\" count is greater than 0\n  if len(string) &gt; 3 and string.count(\"e\") &gt; 0:\n    #Print the string\n    print(string)\n\nPrint strings shorter or equal to 3 characters and that have no e.\n\n#Loop through strings\nfor string in string_list:\n  #If string length is less than or equal to 3 and the \"e\" count is 0\n  if len(string) &lt;= 3 and string.count(\"e\") == 0:\n    #Print the string\n    print(string)\n\nIn the above examples we have only used one and operator. You can use multiple but of course the more you use the more complex your statement becomes.",
+    "crumbs": [
+      "Genomic",
+      "Logical operators",
+      "And logical operator"
+    ]
+  },
+  {
+    "objectID": "genomic/intro.html#sections",
+    "href": "genomic/intro.html#sections",
+    "title": "Genomic data analysis",
+    "section": "",
+    "text": "An overview of the sections in this part are below.\n\n\n\n\n\n\n\nFirst you’ll learn how to read a FASTQ file into Python. We will carry this out with the genomic sequences of an Undulate ray.\nThis will be carried out with the following pages:\n\nFASTQ: The format of a FASTQ file\nRead a FASTQ into Python: Using SeqIO.parse() and assigning the contents of a FASTQ file to a variable\nFASTQ record elements: Using a for loop to extract the different record types: id, sequence, and phred quality\nReading and using files: The use of variables from read in data and how a read in variable is removed after it is used\nTranslate: Using the .translate() method to translate DNA to amino acid sequences\nCount reads: Implementing a counter and a for loop to tally the number of reads in a FASTQ file\n\n\n\n\n\n\n\n\n\nBeing able to read in a FASTQ file we can then modify it. We’ll start with the common process of filtering & trimming DNA data. Specifically, we will carry out the below with our Undulate ray data:\n\nLength filter: Removing sequences with a length less than or equal to 100\nTrim PCR primers: Using the .startswith() method to remove PCR primer sequences at the start of DNA reads\n\n\n\n\n\n\n\n\n\nIn this section we will use data streams to open a file, edit the created variable, and then write the modified data to a new file. The topics covered are:\n\nOpen:\nRead a data file:\nWrite data to a file:\n\nUsing the knowledge and skills from this section we will then write out the filtered and trimmed Undulate ray sequence data from the modifying section.",
+    "crumbs": [
+      "Genomic",
+      "Genomic data analysis"
     ]
   }
 ]

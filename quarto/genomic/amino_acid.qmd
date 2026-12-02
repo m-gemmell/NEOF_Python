@@ -8,7 +8,7 @@ In this part you will translate part of each sequence with `.translate()`.
 Then you will count the number of sequences that have at least one translated __Glutamine (Q)__ or __Serine (S)__.
 This will be carried out with the  `or` __logical operator__.
 
-When translating the sequence length needs to be divisible by three to match codon lengths. We will only translate the first 10 codons (30 bases) to check.
+When translating the sequence length needs to be divisible by three to match codon lengths. We will only translate the first 10 codons (30 bases) to check them.
 
 ```{python, eval=FALSE}
 #Read in the fastq data

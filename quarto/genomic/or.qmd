@@ -13,6 +13,8 @@ num_list = [1,2,3,4,5,6,7,8,9]
 string_list = ["one","two","three","four","five","six","seven","eight","nine"]
 ```
 
+## Number examples
+
 Print numbers greater than 4 __or__ if they are odd.
 
 ```{python, eval = FALSE}
@@ -34,6 +36,8 @@ for num in num_list:
     #Print number
     print(num)
 ```
+
+## String examples
 
 Print strings shorter than 4 characters __or__ longer than 4 characters.
 
