@@ -152,6 +152,28 @@ website:
       - href: genomic/or.qmd
       - href: genomic/amino_acid.qmd
       - href: genomic/logical_reflections.qmd
+  - id: Exercises
+    title: exercises
+    style: floating
+    align: left
+    contents:
+    - href: exercises/intro.qmd
+    - href: exercises/fundamental_recap_exercise.qmd
+    - href: exercises/national_animals.qmd
+    - href: exercises/fastq.qmd
+  - id: Supplementary
+    title: supplementary
+    style: floating
+    align: left
+    contents:
+    - href: supp/intro.qmd
+    - section: "Pandas"
+      contents:
+      - href: supp/pandas.qmd
+      - href: supp/csv.qmd
+      - href: supp/complex_selection.qmd
+      - href: supp/working_with_pandas.qmd
+    - href: supp\plotting.qmd
   - id: Appendix
     title: appendix
     style: floating

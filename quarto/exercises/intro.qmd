@@ -1,1 +1,20 @@
 # Final exercises
+
+In this last main part you will go through 3 sets of challenges.
+These are difficult and will help reinforce the skills and knowledge you have learnt through the course.
+
+## Fundamental recap
+![](/images/exercise_2.png){style="width:125px; background: white; border-radius:5px; border: white 5px solid" fig-align="center"}
+
+[The fundamental recap exercise](/exercises/fundamental_recap_exercise.qmd) contains five challenges to act as a refresher of [Python fundamentals](/fundamentals/intro.qmd).
+
+## National animals
+![](/images/tiger.png){style="width:200px; border-radius:5px; background:white" fig-align="center"}
+
+[The national animals exercise](/exercises/national_animals.qmd) contains eight challenges using a file of countries and their national animals.
+I consider this the hardest set of challenges utilising [data streams](/genomic/data_stream.qmd), [data structure](/fundamentals/data_structures.qmd), and more.
+
+## FASTQ
+![](/images/Coriobacteriia.png){style="width:150px; background:white; border-radius:5px" fig-align="center"}
+
+[THE FASTQ exercise](/exercises/fastq.qmd) will involve reading in a FASTQ file, filtering and trimming it, and then writing out the modifying data to a new FASTQ file.

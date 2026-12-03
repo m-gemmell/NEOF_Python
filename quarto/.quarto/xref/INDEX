@@ -685,5 +685,29 @@
   },
   "genomic/logical_reflections.qmd": {
     "logical_reflections.html": "b75e29d0"
+  },
+  "exercises/fundamental_recap_exercise.qmd": {
+    "fundamental_recap_exercise.html": "3ed549e4"
+  },
+  "exercises/national_animals.qmd": {
+    "national_animals.html": "49f5e984"
+  },
+  "exercises/fastq.qmd": {
+    "fastq.html": "16ae521a"
+  },
+  "supp/pandas.qmd": {
+    "pandas.html": "8b86145e"
+  },
+  "supp/csv.qmd": {
+    "csv.html": "758b026f"
+  },
+  "supp/complex_selection.qmd": {
+    "complex_selection.html": "a741775e"
+  },
+  "supp/working_with_pandas.qmd": {
+    "working_with_pandas.html": "6ee61a5d"
+  },
+  "supp/plotting.qmd": {
+    "plotting.html": "a940585a"
   }
 }

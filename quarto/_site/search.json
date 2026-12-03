@@ -481,9 +481,13 @@
   {
     "objectID": "supp/intro.html",
     "href": "supp/intro.html",
-    "title": "Intro",
+    "title": "Supplementary",
     "section": "",
-    "text": "Intro\n(Supplementary part)"
+    "text": "Supplementary\n\n\n\n\n\nThis supplementary part is focused on working with other types of data and generating plots with Python. We will work with comma delimited data tables and create a bar chart and scatter plot.\nThese material serves as an introduction to two very powerful Python libraries:\n\n\n\n\n\n[__`Pandas`__](#pandas)\n[__`Matplotlib`__](#matplotlib)\n\n\n[![](figures/pandas_icon.jpg){style=\"height:150px; border-radius:15px; background:white\"}](#pandas)\n[![](figures/matplotlib.webp){style=\"height:150px; border-radius:15px; background:white\"}](#matplotlib)\n\n\n\n\n\nThis part will also expand on the use of loops, reading and writing files, subsetting data, and applying functions that you have already practiced.",
+    "crumbs": [
+      "Supp",
+      "Supplementary"
+    ]
   },
   {
     "objectID": "setup/jupyter.html",
@@ -732,7 +736,7 @@
     "href": "genomic/intro.html",
     "title": "Genomic data analysis",
     "section": "",
-    "text": "Biopython is a suite of libraries and tools designed for analysis of biological datasets in Python, largely centred around the processing of DNA sequence data.\nYou can find much more information about Biopython on its website.\nDuring this section on Biopython we are going to be using the SeqIO module.\nThe knowledge and approaches from the previous chapters will now be used to process some genomic DNA sequence data.\n\n\n\n\n\nThe SeqIO tools are the main Sequence Input/Output interface for Biopython. It provides a relatively simple, uniform interface for working with various types of DNA sequence files. The module reads raw sequence files (such as .FASTQ files you will likely receive from your sequencing facility) and converts them to a Python readable format; a SeqRecord class.\n\n\n\nCreate a new notebook called “04-Practical_python”. Use this notebook in this chapter.\n\n\n\nAn overview of the sections in this part are below.\n\n\n\n\n\n\n\nFirst you’ll learn how to read a FASTQ file into Python. We will carry this out with the genomic sequences of an Undulate ray.\nThis will be carried out with the following pages:\n\nFASTQ: The format of a FASTQ file\nRead a FASTQ into Python: Using SeqIO.parse() and assigning the contents of a FASTQ file to a variable\nFASTQ record elements: Using a for loop to extract the different record types: id, sequence, and phred quality\nReading and using files: The use of variables from read in data and how a read in variable is removed after it is used\nTranslate: Using the .translate() method to translate DNA to amino acid sequences\nCount reads: Implementing a counter and a for loop to tally the number of reads in a FASTQ file\n\n\n\n\n\n\n\n\n\nBeing able to read in a FASTQ file we can then modify it. We’ll start with the common process of filtering & trimming DNA data. Specifically, we will carry out the below with our Undulate ray data:\n\nLength filter: Removing sequences with a length less than or equal to 100\nTrim PCR primers: Using the .startswith() method to remove PCR primer sequences at the start of DNA reads\n\n\n\n\n\n\n\n\n\nIn this section we will use data streams to open a file, edit the created variable, and then write the modified data to a new file. The topics covered are:\n\nOpen:\nRead a data file:\nWrite data to a file:\n\nUsing the knowledge and skills from this section we will then write out the filtered and trimmed Undulate ray sequence data from the modifying section.",
+    "text": "Biopython is a suite of libraries and tools designed for analysis of biological datasets in Python, largely centred around the processing of DNA sequence data.\nYou can find much more information about Biopython on its website.\nDuring this section on Biopython we are going to be using the SeqIO module.\nThe knowledge and approaches from the previous chapters will now be used to process some genomic DNA sequence data.\n\n\n\n\n\n\n\nThe SeqIO tools are the main Sequence Input/Output interface for Biopython. It provides a relatively simple, uniform interface for working with various types of DNA sequence files. The module reads raw sequence files (such as .FASTQ files you will likely receive from your sequencing facility) and converts them to a Python readable format; a SeqRecord class.\n\n\n\nCreate a new notebook called “04-Practical_python”. Use this notebook in this chapter.\n\n\n\nAn overview of the sections in this part are below.\n\n\n\n\n\n\n\nFirst you’ll learn how to read a FASTQ file into Python. We will carry this out with the genomic sequences of an Undulate ray.\nThis will be carried out with the following pages:\n\nFASTQ: The format of a FASTQ file\nRead a FASTQ into Python: Using SeqIO.parse() and assigning the contents of a FASTQ file to a variable\nFASTQ record elements: Using a for loop to extract the different record types: id, sequence, and phred quality\nReading and using files: The use of variables from read in data and how a read in variable is removed after it is used\nTranslate: Using the .translate() method to translate DNA to amino acid sequences\nCount reads: Implementing a counter and a for loop to tally the number of reads in a FASTQ file\n\n\n\n\n\n\n\n\n\nBeing able to read in a FASTQ file we can then modify it. We’ll start with the common process of filtering & trimming DNA data. Specifically, we will carry out the below with our Undulate ray data:\n\nLength filter: Removing sequences with a length less than or equal to 100\nTrim PCR primers: Using the .startswith() method to remove PCR primer sequences at the start of DNA reads\n\n\n\n\n\n\n\n\n\nIn this section we will use data streams to open a file, edit the created variable, and then write the modified data to a new file. The topics covered are:\n\nOpen: Use of the open() function to open a data stream with the contents of a file\n\nopen() can be used to write, read, or append to a file\n\nRead a data file: Using with and as to create out data stream with our opened file\nWrite data to a file: Adding a second data stream to our code to write out our modified data\n\nUsing the knowledge and skills from this section we will then write out the filtered and trimmed Undulate ray sequence data from the modifying section.\n\n\n\n\n\n\n\n\nThere are 3 logical operators in Python that allow us to use multiple conditions. We will cover 2.\nWith the and logical operator both conditions have to be True to produce True. I.e. A and B need to be True. We will see this in practice by Filtering sequences by GC% range.\nWith the or logical operator only one of the two conditions needs to be True to produce True. I.e. A or B needs to be True. We will carry out Amino acid detection for demonstration.",
     "crumbs": [
       "Genomic",
       "Genomic data analysis"
@@ -776,7 +780,7 @@
     "href": "appendix/resources.html",
     "title": "Further resources",
     "section": "",
-    "text": "Further resources\n\n\n\n\n\n\nA Byte of Python\nThe Hitchhiker’s Guide to Python!\nPython documentation\nBiopython: Set of tools for biological computation written in python.\n\nBiopython tutorial\nSeqIO website: Interface for input and output of sequence files in python.",
+    "text": "A Byte of Python\nThe Hitchhiker’s Guide to Python!\nPython documentation\nBiopython: Set of tools for biological computation written in python.\n\nBiopython tutorial\nSeqIO website: Interface for input and output of sequence files in python.\n\nThe Python Data Science Handbook\nLearn Python the right way\n\n\n\nThere are plenty of online resources to help you with your analyses and programming.\nThe Biopython website has an extensive set of tutorials and “recipes” for lots of DNA sequence data focused tasks.\nPandas also supply many tutorials and demo data sets on which you can try your skills\nThere is a lot more information on Matplotlib, including a great number of tutorials on the website.",
     "crumbs": [
       "Appendix",
       "Further resources"
@@ -842,7 +846,11 @@
     "href": "exercises/intro.html",
     "title": "Final exercises",
     "section": "",
-    "text": "Final exercises"
+    "text": "In this last main part you will go through 3 sets of challenges. These are difficult and will help reinforce the skills and knowledge you have learnt through the course.\n\n\n\n\n\n\n\nThe fundamental recap exercise contains five challenges to act as a refresher of Python fundamentals.\n\n\n\n\n\n\n\n\nThe national animals exercise contains eight challenges using a file of countries and their national animals. I consider this the hardest set of challenges utilising data streams, data structure, and more.\n\n\n\n\n\n\n\n\nTHE FASTQ exercise will involve reading in a FASTQ file, filtering and trimming it, and then writing out the modifying data to a new FASTQ file.",
+    "crumbs": [
+      "Exercises",
+      "Final exercises"
+    ]
   },
   {
     "objectID": "programmatic/if_else.html",
@@ -2529,10 +2537,527 @@
     "href": "genomic/intro.html#sections",
     "title": "Genomic data analysis",
     "section": "",
-    "text": "An overview of the sections in this part are below.\n\n\n\n\n\n\n\nFirst you’ll learn how to read a FASTQ file into Python. We will carry this out with the genomic sequences of an Undulate ray.\nThis will be carried out with the following pages:\n\nFASTQ: The format of a FASTQ file\nRead a FASTQ into Python: Using SeqIO.parse() and assigning the contents of a FASTQ file to a variable\nFASTQ record elements: Using a for loop to extract the different record types: id, sequence, and phred quality\nReading and using files: The use of variables from read in data and how a read in variable is removed after it is used\nTranslate: Using the .translate() method to translate DNA to amino acid sequences\nCount reads: Implementing a counter and a for loop to tally the number of reads in a FASTQ file\n\n\n\n\n\n\n\n\n\nBeing able to read in a FASTQ file we can then modify it. We’ll start with the common process of filtering & trimming DNA data. Specifically, we will carry out the below with our Undulate ray data:\n\nLength filter: Removing sequences with a length less than or equal to 100\nTrim PCR primers: Using the .startswith() method to remove PCR primer sequences at the start of DNA reads\n\n\n\n\n\n\n\n\n\nIn this section we will use data streams to open a file, edit the created variable, and then write the modified data to a new file. The topics covered are:\n\nOpen:\nRead a data file:\nWrite data to a file:\n\nUsing the knowledge and skills from this section we will then write out the filtered and trimmed Undulate ray sequence data from the modifying section.",
+    "text": "An overview of the sections in this part are below.\n\n\n\n\n\n\n\nFirst you’ll learn how to read a FASTQ file into Python. We will carry this out with the genomic sequences of an Undulate ray.\nThis will be carried out with the following pages:\n\nFASTQ: The format of a FASTQ file\nRead a FASTQ into Python: Using SeqIO.parse() and assigning the contents of a FASTQ file to a variable\nFASTQ record elements: Using a for loop to extract the different record types: id, sequence, and phred quality\nReading and using files: The use of variables from read in data and how a read in variable is removed after it is used\nTranslate: Using the .translate() method to translate DNA to amino acid sequences\nCount reads: Implementing a counter and a for loop to tally the number of reads in a FASTQ file\n\n\n\n\n\n\n\n\n\nBeing able to read in a FASTQ file we can then modify it. We’ll start with the common process of filtering & trimming DNA data. Specifically, we will carry out the below with our Undulate ray data:\n\nLength filter: Removing sequences with a length less than or equal to 100\nTrim PCR primers: Using the .startswith() method to remove PCR primer sequences at the start of DNA reads\n\n\n\n\n\n\n\n\n\nIn this section we will use data streams to open a file, edit the created variable, and then write the modified data to a new file. The topics covered are:\n\nOpen: Use of the open() function to open a data stream with the contents of a file\n\nopen() can be used to write, read, or append to a file\n\nRead a data file: Using with and as to create out data stream with our opened file\nWrite data to a file: Adding a second data stream to our code to write out our modified data\n\nUsing the knowledge and skills from this section we will then write out the filtered and trimmed Undulate ray sequence data from the modifying section.\n\n\n\n\n\n\n\n\nThere are 3 logical operators in Python that allow us to use multiple conditions. We will cover 2.\nWith the and logical operator both conditions have to be True to produce True. I.e. A and B need to be True. We will see this in practice by Filtering sequences by GC% range.\nWith the or logical operator only one of the two conditions needs to be True to produce True. I.e. A or B needs to be True. We will carry out Amino acid detection for demonstration.",
     "crumbs": [
       "Genomic",
       "Genomic data analysis"
+    ]
+  },
+  {
+    "objectID": "exercises/fundamental_recap_exercise.html",
+    "href": "exercises/fundamental_recap_exercise.html",
+    "title": "Fundamental recap exercise",
+    "section": "",
+    "text": "In this section you’ll be going through multiple exercises. These will try to bring in everything you have learnt throughout the course.\nSolutions are in the expandable boxes. Try your best to solve the challenge but use the solutions for help if you would like. Even if your method works it can be good to check the book solution as there are many ways to do the same thing in python.\nThis exercise will primarily focus on the fundamentals you learnt in chapters 5 to 9.\nCreate a new notebook called “07-Fundamental_recap_exercise” to carry out the below challenges.\n\n\n\n\n\n\nTip\n\n\n\nThe Appendix will be useful for quick lookup of various python functions, methods, etc..\n\n\n\n\n\n\n\n\n\nCreate a markdown cell with the 1st level header “Fundamental recap exercise”.\n\n\n\n\n\n\nNoteFREC1 solution\n\n\n\n\n\n\n# Fundamental recap exercise\n\n\n\n\n\n\n\n\n\n\n\n\nCarry out the following calculations with python. Ensure each answer is displayed on your notebook.\n\nAdd 1 and 17.\nDivide 17 by 6.\nSubtract 9 from 5.\nMultiply 0.1 by 60.\nFind the remainder when dividing 7 by 0.6.\n\n\n\n\n\n\n\nNoteFREC2 solution\n\n\n\n\n\n\n#FREC2.1\n1+17\n\n\n#FREC2.2\n17/6\n\n\n#FREC2.3\n5-9\n\n\n#FREC2.4\n0.1*60\n\n\n#FREC2.5\n7%0.6\n\n\n\n\n\n\n\n\n\n\n\n\nWrite and run the below code to create some variables\n\n#Variables\nfruit = \"apples\"\nvegetable = \"potatoes\"\nmoney = \"POUNDS\"\nseven_int = 7\neight_string = \"8\"\n\nUsing these variables print out the below sentences. Ensure the bold words are made with one or more of the above variables.\n\n\n\n\n\n\nNote\n\n\n\nEnsure you are matching the case (upper/lower) of the sentences.\n\n\n\n“I have 7 apples in a bushel”.\n“You have 8 POTATOES in a sack”.\n“We have 56 pounds in a wallet”.\n\n\n\n\n\n\n\nTip\n\n\n\n8 * 7 = 56\n\n\n\n\n\n\n\n\nNoteFREC3 solution\n\n\n\n\n\n\n#FREC3.1\nprint(\"I have \" + str(seven_int) + \" \" + fruit + \" in a bushel\")\n\n\n#FREC3.2\nprint(\"You have \" + eight_string + \" \" + vegetable.upper() + \" in a sack\")\n\n\n#FREC3.3\nprint(\"We have \" + str(seven_int * int(eight_string)) + \" \" + money.lower() + \" in a wallet\")\n\n\n\n\n\n\n\n\n\n\n\n\nWrite and run the below code to create a dictionary variable.\n\n#Dictionary\n#This shows how many metres are in various units of length measurement\nlength_dict = {\n  \"metre\" : 1,\n  \"inch\" : 0.0254,\n  \"mile\" : 1609.34,\n  \"yard\" : 0.9144,\n  \"foot\" : 0.3048,\n  \"league\" : 4800,\n  \"nautical mile\" : 1852,\n  \"fathom\" : 1.8288\n}\n#Print the dictionary to check it\nprint(length_dict)\n\nUsing python coding carry out the following tasks:\n\nAdd a new entry to the dictionary with the key of “furlong” and the value of 201.168. Then print the dictionary to check it.\nCheck if a mile is equal to a nautical mile.\nCheck if a furlong is less than a league.\nCheck if an inch is greater than or equal to a 36th of a yard (yard/36).\nCheck if a foot is not equal to a fathom.\n\n\n\n\n\n\n\nTip\n\n\n\nThis will require the retrieval of values from the dictionary (dict[“key”]) and the use of logical operators (&gt;, &lt;, etc.)\n\n\n\n\n\n\n\n\nNoteFREC4 solution\n\n\n\n\n\n\n#FREC4.1\nlength_dict[\"furlong\"] = 201.168\nprint(length_dict)\n\n\n#FREC4.2\nlength_dict[\"mile\"] == length_dict[\"nautical mile\"]\n\n\n#FREC4.3\nlength_dict[\"furlong\"] &lt; length_dict[\"league\"]\n\n\n#FREC4.4\nlength_dict[\"inch\"] &gt;= (length_dict[\"yard\"] / 36)\n\n\n#FREC4.5\nlength_dict[\"foot\"] != length_dict[\"fathom\"]\n\n\n\n\n\n\n\n\n\n\n\n\nIn this challenge you will create 3 lists related to time. The variable names and contents of these lists are:\n\nhours: Numbers 1 to 9.\nminutes: Number of minutes in 1 hour to 9 hours.\nseconds: Number of seconds in 1 hour to 9 hours.\n\nOnce created print all these lists.\n\n\n\n\n\n\nNote\n\n\n\nUtilise a for loop to create minutes and seconds using the hours list.\n\n\n\n\n\n\n\n\nNoteFREC5 solution\n\n\n\n\n\n\n#FREc5\nhours = [1,2,3,4,5,6,7,8,9]\nminutes = []\nseconds = []\nfor hour in hours:\n  minute = hour * 60\n  minutes.append(minute)\n  seconds.append(minute * 60)\nprint(hours)\nprint(minutes)\nprint(seconds)\n\n\n\n\n\n\n\n\n\n\n\n\nGreat going! You can save, then close and halt your notebook.\nThrough the challenges you got more practice of:\n\nJupyter-notebook headers.\nArithmetic operators.\nPrinting multiple strings together.\nConversion of variables to different classes and cases.\nLogical comparisons.\nRetrieval of values from a dictionary using their key.\nCreating lists and using a for loop with it.\n\nThe next chapter will have some harder challenges.",
+    "crumbs": [
+      "Exercises",
+      "Fundamental recap exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fundamental_recap_exercise.html#fre-challenge-1",
+    "href": "exercises/fundamental_recap_exercise.html#fre-challenge-1",
+    "title": "Fundamental recap exercise",
+    "section": "",
+    "text": "Create a markdown cell with the 1st level header “Fundamental recap exercise”.\n\n\n\n\n\n\nNoteFREC1 solution\n\n\n\n\n\n\n# Fundamental recap exercise",
+    "crumbs": [
+      "Exercises",
+      "Fundamental recap exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fundamental_recap_exercise.html#fre-challenge-2",
+    "href": "exercises/fundamental_recap_exercise.html#fre-challenge-2",
+    "title": "Fundamental recap exercise",
+    "section": "",
+    "text": "Carry out the following calculations with python. Ensure each answer is displayed on your notebook.\n\nAdd 1 and 17.\nDivide 17 by 6.\nSubtract 9 from 5.\nMultiply 0.1 by 60.\nFind the remainder when dividing 7 by 0.6.\n\n\n\n\n\n\n\nNoteFREC2 solution\n\n\n\n\n\n\n#FREC2.1\n1+17\n\n\n#FREC2.2\n17/6\n\n\n#FREC2.3\n5-9\n\n\n#FREC2.4\n0.1*60\n\n\n#FREC2.5\n7%0.6",
+    "crumbs": [
+      "Exercises",
+      "Fundamental recap exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fundamental_recap_exercise.html#fre-challenge-3",
+    "href": "exercises/fundamental_recap_exercise.html#fre-challenge-3",
+    "title": "Fundamental recap exercise",
+    "section": "",
+    "text": "Write and run the below code to create some variables\n\n#Variables\nfruit = \"apples\"\nvegetable = \"potatoes\"\nmoney = \"POUNDS\"\nseven_int = 7\neight_string = \"8\"\n\nUsing these variables print out the below sentences. Ensure the bold words are made with one or more of the above variables.\n\n\n\n\n\n\nNote\n\n\n\nEnsure you are matching the case (upper/lower) of the sentences.\n\n\n\n“I have 7 apples in a bushel”.\n“You have 8 POTATOES in a sack”.\n“We have 56 pounds in a wallet”.\n\n\n\n\n\n\n\nTip\n\n\n\n8 * 7 = 56\n\n\n\n\n\n\n\n\nNoteFREC3 solution\n\n\n\n\n\n\n#FREC3.1\nprint(\"I have \" + str(seven_int) + \" \" + fruit + \" in a bushel\")\n\n\n#FREC3.2\nprint(\"You have \" + eight_string + \" \" + vegetable.upper() + \" in a sack\")\n\n\n#FREC3.3\nprint(\"We have \" + str(seven_int * int(eight_string)) + \" \" + money.lower() + \" in a wallet\")",
+    "crumbs": [
+      "Exercises",
+      "Fundamental recap exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fundamental_recap_exercise.html#fre-challenge-4",
+    "href": "exercises/fundamental_recap_exercise.html#fre-challenge-4",
+    "title": "Fundamental recap exercise",
+    "section": "",
+    "text": "Write and run the below code to create a dictionary variable.\n\n#Dictionary\n#This shows how many metres are in various units of length measurement\nlength_dict = {\n  \"metre\" : 1,\n  \"inch\" : 0.0254,\n  \"mile\" : 1609.34,\n  \"yard\" : 0.9144,\n  \"foot\" : 0.3048,\n  \"league\" : 4800,\n  \"nautical mile\" : 1852,\n  \"fathom\" : 1.8288\n}\n#Print the dictionary to check it\nprint(length_dict)\n\nUsing python coding carry out the following tasks:\n\nAdd a new entry to the dictionary with the key of “furlong” and the value of 201.168. Then print the dictionary to check it.\nCheck if a mile is equal to a nautical mile.\nCheck if a furlong is less than a league.\nCheck if an inch is greater than or equal to a 36th of a yard (yard/36).\nCheck if a foot is not equal to a fathom.\n\n\n\n\n\n\n\nTip\n\n\n\nThis will require the retrieval of values from the dictionary (dict[“key”]) and the use of logical operators (&gt;, &lt;, etc.)\n\n\n\n\n\n\n\n\nNoteFREC4 solution\n\n\n\n\n\n\n#FREC4.1\nlength_dict[\"furlong\"] = 201.168\nprint(length_dict)\n\n\n#FREC4.2\nlength_dict[\"mile\"] == length_dict[\"nautical mile\"]\n\n\n#FREC4.3\nlength_dict[\"furlong\"] &lt; length_dict[\"league\"]\n\n\n#FREC4.4\nlength_dict[\"inch\"] &gt;= (length_dict[\"yard\"] / 36)\n\n\n#FREC4.5\nlength_dict[\"foot\"] != length_dict[\"fathom\"]",
+    "crumbs": [
+      "Exercises",
+      "Fundamental recap exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fundamental_recap_exercise.html#fre-challenge-5",
+    "href": "exercises/fundamental_recap_exercise.html#fre-challenge-5",
+    "title": "Fundamental recap exercise",
+    "section": "",
+    "text": "In this challenge you will create 3 lists related to time. The variable names and contents of these lists are:\n\nhours: Numbers 1 to 9.\nminutes: Number of minutes in 1 hour to 9 hours.\nseconds: Number of seconds in 1 hour to 9 hours.\n\nOnce created print all these lists.\n\n\n\n\n\n\nNote\n\n\n\nUtilise a for loop to create minutes and seconds using the hours list.\n\n\n\n\n\n\n\n\nNoteFREC5 solution\n\n\n\n\n\n\n#FREc5\nhours = [1,2,3,4,5,6,7,8,9]\nminutes = []\nseconds = []\nfor hour in hours:\n  minute = hour * 60\n  minutes.append(minute)\n  seconds.append(minute * 60)\nprint(hours)\nprint(minutes)\nprint(seconds)",
+    "crumbs": [
+      "Exercises",
+      "Fundamental recap exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fundamental_recap_exercise.html#fre-exercise-conclusion",
+    "href": "exercises/fundamental_recap_exercise.html#fre-exercise-conclusion",
+    "title": "Fundamental recap exercise",
+    "section": "",
+    "text": "Great going! You can save, then close and halt your notebook.\nThrough the challenges you got more practice of:\n\nJupyter-notebook headers.\nArithmetic operators.\nPrinting multiple strings together.\nConversion of variables to different classes and cases.\nLogical comparisons.\nRetrieval of values from a dictionary using their key.\nCreating lists and using a for loop with it.\n\nThe next chapter will have some harder challenges.",
+    "crumbs": [
+      "Exercises",
+      "Fundamental recap exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html",
+    "href": "exercises/national_animals.html",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "In this chapter you’ll be going through a set of challenges which involves a file containing information on the national animals of different countries. It contains two columns; Country and National Animal. This dataset was found in kaggle.\nAlong with using the skills and knowledge you have gained you will also learn a few new things.\nSome of the challenges have hidden tips (expandable boxes). For these exercises use the tip first before looking at the solution if you are having difficulty.\nPlease check the solution in the box even if your solution works. There are many ways to do the same thing in python and its good to see many different methods.\nCreate a new jupyter-notebook called “08-National_animals_challenges” to attempt the challenges.\n\n\n\n\n\n\n\nRead in the file “national-animals.csv” in your “Python_course_data” directory. Then print the line “The national animal of &lt;country&gt; is the &lt;animal&gt;” for each line in the file.\n\n\n\n\n\n\nNoteNational animals 1 solution\n\n\n\n\n\n\n#NAC1\n#Read in the file using with statement\n#If your jupyter notebook is in the same directory as the file you only need to provide the file name\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.split(\",\")[1]\n    #Print function\n    print(\"The national animal of \" + country + \" is the \" + animal)\n\n\n\n\n\n\nYou will notice that there are spaces between the lines. This is because there is a newline character (\\n) at the end of each line in the file. You can remove these with the method .strip(). It removes any leading (start of sentence) and trailing (end of sentence) white spaces (including \\n). It’s very useful to quickly clean the input from files.\n\n\n\n\n\n\nNote\n\n\n\nThe .strip() method works on strings, not data from files. See the below solution for an example on how to use it.\n\n\n\n\n\n\n\n\nNoteNational animals 1 solution with .strip()\n\n\n\n\n\n\n#NAC1 fixed\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  #Can't strip input_file as it's a file object\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    #Can strip the row variable as it is a string variable extracted from the file object\n    animal = row.strip().split(\",\")[1]\n    #Print function\n    print(\"The national animal of \" + country + \" is the \" + animal)\n\n\n\n\nEnsure you also use .strip() in the next to remove the \\n characters.\n\n\n\n\n\n\n\n\n\nRead in the file “national-animals.csv”. Then convert the data into a dictionary called “national_animals”. Ensure the key is the country and the value is the animal.\nOnce created print the dictionary’s contents.\n\n\n\n\n\n\nTip\n\n\n\nYou may be able to copy and edit the loop you made in the first challenge.\n\n\n\n\n\n\n\n\nNoteNational animals 2 solution\n\n\n\n\n\n\n#NAC2\n#Create empty dictionary\nnational_animals = {}\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.strip().split(\",\")[1]\n    #Set key and value\n    national_animals[country] = animal\n#Print dictionary\nprint(national_animals)\n\n\n\n\n\n\nYou may have noticed that the first pair is 'Country': 'National Animal'. This is the header of the file and we do not want to keep it.\nThere are various ways to not include the header when reading in a file. One straightforward method is to create your data and then remove the header. This can be carried out in different ways for different data structures:\n\nList: Subset to only include all the values except the first one\n\nE.g list = list[1:].\n\nDictionary: Use the del keyword to delete a pair.\n\nE.g: del dictionary[key].\n\n\nTry this yourself or see the edited solution below.\n\n\n\n\n\n\nNoteNational animals 2 solution with del\n\n\n\n\n\n\n#NAC2 with del\n#Create empty dictionary\nnational_animals = {}\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.strip().split(\",\")[1]\n    #Set key and value\n    national_animals[country] = animal\n#Remove the pair from the header\ndel national_animals[\"Country\"]\n#Print dictionary\nprint(national_animals)\n\n\n\n\n\n\n\nWhat if you what to automate this so you don’t have to manually enter the key from the first pair?\nYou can extract the first line of a file with the method .readline(). You can then get the string of the first column of the first line with:\n\nfstring = open(\"national-animals.csv\", 'r').readline().strip().split(\",\")[0]\n\nThis can then be used with del. I encourage you to attempt this before looking at the below solution.\n\n\n\n\n\n\nNoteNational animals 2 solution with del automated\n\n\n\n\n\n\n#NAC2 with automated del\n#Create empty dictionary\nnational_animals = {}\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.strip().split(\",\")[1]\n    #Set key and value\n    national_animals[country] = animal\n#Get key from first line\nfstring = open(\"national-animals.csv\", 'r').readline().strip().split(\",\")[0]\n#Remove the pair from the header\ndel national_animals[fstring]\n#Print dictionary\nprint(national_animals)\n\n\n\n\nThere are many other ways to do this, but I will let you discover these yourself in your future python coding. You could also remove the header line with a text editor or bash before reading it in.\nEnsure your dictionary “national_animals” does not have the header information before continuing.\n\n\n\n\n\n\n\n\n\nPrint out the national animals of the following countries:\n\nBangladesh\nNicaragua\nMarshall Islands\nNiger\n\nUse the dictionary “national_animals” and carry out this challenge in one coding cell.\n\n\n\n\n\n\nNoteNational animals 3 solution\n\n\n\n\n\n\n#NAC3\nprint(national_animals[\"Bangladesh\"])\nprint(national_animals[\"Nicaragua\"])\nprint(national_animals[\"Marshall Islands\"])\nprint(national_animals[\"Niger\"])\n\n\n\n\n\n\n\n\n\n\n\n\nCreate a list of the animals using the values from the dictionary “national_animals”. Call the list “animals_list”. Then print the list.\nAdditionally, create and print a set of the animals called “animals_set”.\n\n\n\n\n\n\nTip\n\n\n\nLooping through a dictionary will provide the key as the loop variable. This can be used to extract the value from the dictionary. You can try the example code below.\n\n#Loop dictionary and print values\nfor key in national_animals:\n  value = national_animals[key]\n  print(value)\n\n\n\n\n\n\n\n\n\nNoteNational animals 4 solution\n\n\n\n\n\n\n#NAC4.1\n#Create empty list\nanimals_list = []\n#Loop through keys\nfor key in national_animals:\n  animals_list.append(national_animals[key])\n#Print list\nprint(animals_list)\n\n\n#NAC4.2\n#Create set from list\nanimals_set = set(animals_list)\n#Print\nprint(animals_set)\n\n\n\n\n\n\n\n\n\n\n\n\nCarry out the below tasks with python coding.\n\nPrint out the 5th to 7th animals in animals_list.\nPrint out the first 3 animals in animals_list.\nPrint out the last 5 animals in animals_list.\nPrint out all the animals except the first 190 in animals_list.\nPrint out all the animals except the last 180 in animals_list.\nHow many more countries are there compared to the number of unique national animals?\n\n\n\n\n\n\n\nNoteNational animals 5 solution\n\n\n\n\n\n\n#NAC5\n#5 to 7\nprint(animals_list[4:7])\n#First 3\nprint(animals_list[:3])\n#Last 5\nprint(animals_list[-5:])\n#All except first 190\nprint(animals_list[190:])\n#All except last 180\nprint(animals_list[:-180])\n#How many more countries compared to unique national animals\nprint(len(national_animals) - len(animals_set))\n\n\n\n\n\n\n\n\n\n\n\n\nCreate a dictionary where the key is the animal and the value is the number of countries it is a national animal for. Call it “animal_popularity”.\nPrint “animal_popularity”.\n\n\n\n\n\n\nTipNational animals 6 tip\n\n\n\n\n\nYou can count the number of times a string appears as value in a list with .count(). Try out the below code.\n\n#Will give zero as there is no value that is just an \"a\"\nprint(animals_list.count(\"a\"))\n#Will give 19 as there are 19 countries with the Eagle as the national animal\nprint(animals_list.count(\"Eagle\"))\n\n\n\n\n\n\n\n\n\n\nNoteNational animals 6 solution\n\n\n\n\n\n\n#NAC6\n#Create empty dictionary\nanimal_popularity = {}\n#Loop through animal set made in NAC4\nfor animal in animals_set:\n  #Count the number of times the animal appears in the animal list made in NAC4\n  animal_count = animals_list.count(animal)\n  #Add animal and count to animal_popularity dictionary\n  animal_popularity[animal] = animal_count\n#Print\nprint(animal_popularity)\n\n\n\n\n\n\n\n\n\n\n\n\nThis challenge is difficult. Please, try your best to make a solution before looking at my solution. You can solve this with the fuctions, methods, etc. that you have learnt in this course. Optionally, I encourage you to search online for help, this is what normal day to day bioinformatics involves.\nUsing the “animal_popularity” dictionary answer the question “What animal represents the most countries as their national animal?”\nWith this information print the statement “The most popular animal is the &lt;animal&gt; which represents &lt;country count&gt; countries as their national animal.”\nDo not simply look through the dictionary “animal_popularity”. Create code that could be reused for any dictionary containing integer values.\n\n\n\n\n\n\nTipNational animals 7 tip\n\n\n\n\n\nFirst create 2 variables to then be used in a for loop. Use an if statement in your for loop.\n\nhighest_count = 0\nmost_popular_animal = \"\"\n\n\n\n\n\n\n\n\n\n\nNoteNational animals 7 solution\n\n\n\n\n\n\n#NAC7\n#Set variable of highest count and most popular animal\nhighest_count = 0\nmost_popular_animal = \"\"\n#Loop through animal set made in NAC4\nfor animal in animals_set:\n  #If statement checking if animal count is greater than highest_count\n  if animal_popularity[animal] &gt; highest_count:\n    #Set highest_count and most_popular_animal to current info in loop\n    highest_count = animal_popularity[animal]\n    most_popular_animal = animal\n#Print statement\nprint(\"The most popular animal is the \" + most_popular_animal + \" which represents \" +\n      str(highest_count) + \" countries as their national animal.\")\n\n\n\n\nIf you looked for help online you may have found the solution in the below box.\n\n\n\n\n\n\nNoteNational animals 7 solution with online help\n\n\n\n\n\n\n#NAC7 with online help\n#Max value\nmax_value = max(animal_popularity.values())\n#Max key\nmax_key = max(animal_popularity, key=animal_popularity.get)\n#Print statement\nprint(\"The most popular animal is the \" + max_key + \" which represents \" +\n      str(max_value) + \" countries as their national animal.\")\n\n\n\n\n\n\n\n\n\n\n\n\nFor the last challenge use the dictionary “animal_popularity” to write to a new file called “popular_national_animals.csv”.\nMake sure this file has the following features:\n\nThe fields/columns are comma separated (,).\nThe first line is the header with the following text: “Animal,popularity_count”\nThere is a line for each animal with a count of 2 or more.\n\nAn example line would be: “Pelican,2”\n\n\n\n\n\n\n\n\nTipNational animals 8 tip\n\n\n\n\n\nAdd \\n to the end of your file lines so each entry is on a new line.\n\n\n\n\n\n\n\n\n\nNoteNational animals 8 solution\n\n\n\n\n\n\n#NAC8\n#Create file, open for writing, and put into data stream\nwith open(\"popular_national_animals.csv\", 'w') as output_file:\n  #Write header\n  output_file.write(\"Animal,popularity_count\\n\")\n  #Loop through animal set made in NAC4\n  for animal in animals_set:\n    #Determine if animal count is greater than 1\n    if animal_popularity[animal] &gt; 1:\n      #Write line to file\n      output_file.write(animal + \",\" + str(animal_popularity[animal]) + \"\\n\")\n\n\n\n\n\n\n\n\n\n\n\n\nSuperlative! That is the end of the national animals exercise. Throughout it you have:\n\nRead in a file and created a dictionary with the data.\nExtracted values using the keys of a dictionary.\nCreated a list from the values of a dictionary.\nCreated a set from a list.\nExtracted values from a list.\nCreated a dictionary with integer values.\nDiscovered what is the most popular animal.\nCreated a new file with the most popular animals.\n\nOne last set of exercises awaits you.",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#na-challenge-1",
+    "href": "exercises/national_animals.html#na-challenge-1",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "Read in the file “national-animals.csv” in your “Python_course_data” directory. Then print the line “The national animal of &lt;country&gt; is the &lt;animal&gt;” for each line in the file.\n\n\n\n\n\n\nNoteNational animals 1 solution\n\n\n\n\n\n\n#NAC1\n#Read in the file using with statement\n#If your jupyter notebook is in the same directory as the file you only need to provide the file name\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.split(\",\")[1]\n    #Print function\n    print(\"The national animal of \" + country + \" is the \" + animal)\n\n\n\n\n\n\nYou will notice that there are spaces between the lines. This is because there is a newline character (\\n) at the end of each line in the file. You can remove these with the method .strip(). It removes any leading (start of sentence) and trailing (end of sentence) white spaces (including \\n). It’s very useful to quickly clean the input from files.\n\n\n\n\n\n\nNote\n\n\n\nThe .strip() method works on strings, not data from files. See the below solution for an example on how to use it.\n\n\n\n\n\n\n\n\nNoteNational animals 1 solution with .strip()\n\n\n\n\n\n\n#NAC1 fixed\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  #Can't strip input_file as it's a file object\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    #Can strip the row variable as it is a string variable extracted from the file object\n    animal = row.strip().split(\",\")[1]\n    #Print function\n    print(\"The national animal of \" + country + \" is the \" + animal)\n\n\n\n\nEnsure you also use .strip() in the next to remove the \\n characters.",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#na-challenge-2",
+    "href": "exercises/national_animals.html#na-challenge-2",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "Read in the file “national-animals.csv”. Then convert the data into a dictionary called “national_animals”. Ensure the key is the country and the value is the animal.\nOnce created print the dictionary’s contents.\n\n\n\n\n\n\nTip\n\n\n\nYou may be able to copy and edit the loop you made in the first challenge.\n\n\n\n\n\n\n\n\nNoteNational animals 2 solution\n\n\n\n\n\n\n#NAC2\n#Create empty dictionary\nnational_animals = {}\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.strip().split(\",\")[1]\n    #Set key and value\n    national_animals[country] = animal\n#Print dictionary\nprint(national_animals)\n\n\n\n\n\n\nYou may have noticed that the first pair is 'Country': 'National Animal'. This is the header of the file and we do not want to keep it.\nThere are various ways to not include the header when reading in a file. One straightforward method is to create your data and then remove the header. This can be carried out in different ways for different data structures:\n\nList: Subset to only include all the values except the first one\n\nE.g list = list[1:].\n\nDictionary: Use the del keyword to delete a pair.\n\nE.g: del dictionary[key].\n\n\nTry this yourself or see the edited solution below.\n\n\n\n\n\n\nNoteNational animals 2 solution with del\n\n\n\n\n\n\n#NAC2 with del\n#Create empty dictionary\nnational_animals = {}\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.strip().split(\",\")[1]\n    #Set key and value\n    national_animals[country] = animal\n#Remove the pair from the header\ndel national_animals[\"Country\"]\n#Print dictionary\nprint(national_animals)\n\n\n\n\n\n\n\nWhat if you what to automate this so you don’t have to manually enter the key from the first pair?\nYou can extract the first line of a file with the method .readline(). You can then get the string of the first column of the first line with:\n\nfstring = open(\"national-animals.csv\", 'r').readline().strip().split(\",\")[0]\n\nThis can then be used with del. I encourage you to attempt this before looking at the below solution.\n\n\n\n\n\n\nNoteNational animals 2 solution with del automated\n\n\n\n\n\n\n#NAC2 with automated del\n#Create empty dictionary\nnational_animals = {}\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.strip().split(\",\")[1]\n    #Set key and value\n    national_animals[country] = animal\n#Get key from first line\nfstring = open(\"national-animals.csv\", 'r').readline().strip().split(\",\")[0]\n#Remove the pair from the header\ndel national_animals[fstring]\n#Print dictionary\nprint(national_animals)\n\n\n\n\nThere are many other ways to do this, but I will let you discover these yourself in your future python coding. You could also remove the header line with a text editor or bash before reading it in.\nEnsure your dictionary “national_animals” does not have the header information before continuing.",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#na-challenge-3",
+    "href": "exercises/national_animals.html#na-challenge-3",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "Print out the national animals of the following countries:\n\nBangladesh\nNicaragua\nMarshall Islands\nNiger\n\nUse the dictionary “national_animals” and carry out this challenge in one coding cell.\n\n\n\n\n\n\nNoteNational animals 3 solution\n\n\n\n\n\n\n#NAC3\nprint(national_animals[\"Bangladesh\"])\nprint(national_animals[\"Nicaragua\"])\nprint(national_animals[\"Marshall Islands\"])\nprint(national_animals[\"Niger\"])",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#na-challenge-4",
+    "href": "exercises/national_animals.html#na-challenge-4",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "Create a list of the animals using the values from the dictionary “national_animals”. Call the list “animals_list”. Then print the list.\nAdditionally, create and print a set of the animals called “animals_set”.\n\n\n\n\n\n\nTip\n\n\n\nLooping through a dictionary will provide the key as the loop variable. This can be used to extract the value from the dictionary. You can try the example code below.\n\n#Loop dictionary and print values\nfor key in national_animals:\n  value = national_animals[key]\n  print(value)\n\n\n\n\n\n\n\n\n\nNoteNational animals 4 solution\n\n\n\n\n\n\n#NAC4.1\n#Create empty list\nanimals_list = []\n#Loop through keys\nfor key in national_animals:\n  animals_list.append(national_animals[key])\n#Print list\nprint(animals_list)\n\n\n#NAC4.2\n#Create set from list\nanimals_set = set(animals_list)\n#Print\nprint(animals_set)",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#na-challenge-5",
+    "href": "exercises/national_animals.html#na-challenge-5",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "Carry out the below tasks with python coding.\n\nPrint out the 5th to 7th animals in animals_list.\nPrint out the first 3 animals in animals_list.\nPrint out the last 5 animals in animals_list.\nPrint out all the animals except the first 190 in animals_list.\nPrint out all the animals except the last 180 in animals_list.\nHow many more countries are there compared to the number of unique national animals?\n\n\n\n\n\n\n\nNoteNational animals 5 solution\n\n\n\n\n\n\n#NAC5\n#5 to 7\nprint(animals_list[4:7])\n#First 3\nprint(animals_list[:3])\n#Last 5\nprint(animals_list[-5:])\n#All except first 190\nprint(animals_list[190:])\n#All except last 180\nprint(animals_list[:-180])\n#How many more countries compared to unique national animals\nprint(len(national_animals) - len(animals_set))",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#na-challenge-6",
+    "href": "exercises/national_animals.html#na-challenge-6",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "Create a dictionary where the key is the animal and the value is the number of countries it is a national animal for. Call it “animal_popularity”.\nPrint “animal_popularity”.\n\n\n\n\n\n\nTipNational animals 6 tip\n\n\n\n\n\nYou can count the number of times a string appears as value in a list with .count(). Try out the below code.\n\n#Will give zero as there is no value that is just an \"a\"\nprint(animals_list.count(\"a\"))\n#Will give 19 as there are 19 countries with the Eagle as the national animal\nprint(animals_list.count(\"Eagle\"))\n\n\n\n\n\n\n\n\n\n\nNoteNational animals 6 solution\n\n\n\n\n\n\n#NAC6\n#Create empty dictionary\nanimal_popularity = {}\n#Loop through animal set made in NAC4\nfor animal in animals_set:\n  #Count the number of times the animal appears in the animal list made in NAC4\n  animal_count = animals_list.count(animal)\n  #Add animal and count to animal_popularity dictionary\n  animal_popularity[animal] = animal_count\n#Print\nprint(animal_popularity)",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#na-challenge-7",
+    "href": "exercises/national_animals.html#na-challenge-7",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "This challenge is difficult. Please, try your best to make a solution before looking at my solution. You can solve this with the fuctions, methods, etc. that you have learnt in this course. Optionally, I encourage you to search online for help, this is what normal day to day bioinformatics involves.\nUsing the “animal_popularity” dictionary answer the question “What animal represents the most countries as their national animal?”\nWith this information print the statement “The most popular animal is the &lt;animal&gt; which represents &lt;country count&gt; countries as their national animal.”\nDo not simply look through the dictionary “animal_popularity”. Create code that could be reused for any dictionary containing integer values.\n\n\n\n\n\n\nTipNational animals 7 tip\n\n\n\n\n\nFirst create 2 variables to then be used in a for loop. Use an if statement in your for loop.\n\nhighest_count = 0\nmost_popular_animal = \"\"\n\n\n\n\n\n\n\n\n\n\nNoteNational animals 7 solution\n\n\n\n\n\n\n#NAC7\n#Set variable of highest count and most popular animal\nhighest_count = 0\nmost_popular_animal = \"\"\n#Loop through animal set made in NAC4\nfor animal in animals_set:\n  #If statement checking if animal count is greater than highest_count\n  if animal_popularity[animal] &gt; highest_count:\n    #Set highest_count and most_popular_animal to current info in loop\n    highest_count = animal_popularity[animal]\n    most_popular_animal = animal\n#Print statement\nprint(\"The most popular animal is the \" + most_popular_animal + \" which represents \" +\n      str(highest_count) + \" countries as their national animal.\")\n\n\n\n\nIf you looked for help online you may have found the solution in the below box.\n\n\n\n\n\n\nNoteNational animals 7 solution with online help\n\n\n\n\n\n\n#NAC7 with online help\n#Max value\nmax_value = max(animal_popularity.values())\n#Max key\nmax_key = max(animal_popularity, key=animal_popularity.get)\n#Print statement\nprint(\"The most popular animal is the \" + max_key + \" which represents \" +\n      str(max_value) + \" countries as their national animal.\")",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#na-challenge-8",
+    "href": "exercises/national_animals.html#na-challenge-8",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "For the last challenge use the dictionary “animal_popularity” to write to a new file called “popular_national_animals.csv”.\nMake sure this file has the following features:\n\nThe fields/columns are comma separated (,).\nThe first line is the header with the following text: “Animal,popularity_count”\nThere is a line for each animal with a count of 2 or more.\n\nAn example line would be: “Pelican,2”\n\n\n\n\n\n\n\n\nTipNational animals 8 tip\n\n\n\n\n\nAdd \\n to the end of your file lines so each entry is on a new line.\n\n\n\n\n\n\n\n\n\nNoteNational animals 8 solution\n\n\n\n\n\n\n#NAC8\n#Create file, open for writing, and put into data stream\nwith open(\"popular_national_animals.csv\", 'w') as output_file:\n  #Write header\n  output_file.write(\"Animal,popularity_count\\n\")\n  #Loop through animal set made in NAC4\n  for animal in animals_set:\n    #Determine if animal count is greater than 1\n    if animal_popularity[animal] &gt; 1:\n      #Write line to file\n      output_file.write(animal + \",\" + str(animal_popularity[animal]) + \"\\n\")",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#national-animals-conclusion",
+    "href": "exercises/national_animals.html#national-animals-conclusion",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "Superlative! That is the end of the national animals exercise. Throughout it you have:\n\nRead in a file and created a dictionary with the data.\nExtracted values using the keys of a dictionary.\nCreated a list from the values of a dictionary.\nCreated a set from a list.\nExtracted values from a list.\nCreated a dictionary with integer values.\nDiscovered what is the most popular animal.\nCreated a new file with the most popular animals.\n\nOne last set of exercises awaits you.",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fastq.html",
+    "href": "exercises/fastq.html",
+    "title": "FASTQ exercise",
+    "section": "",
+    "text": "In this exercise you will read in a FASTQ file, carry out some filtering, and then write the filtered data to a new FASTQ file.\nThe data comes from the paper: “Identification of plastic-associated species in the Mediterranean Sea using DNA metabarcoding with Nanopore MinION”.\nThey had a lot of different samples but our sample (SRR11554953) contains 16S sequences from a polyethylene food bag that has been in the Mediterranean sea for a month. The researchers carried this out as they were interested in the organisms present in the “plastisphere biota”.\nThe researchers used MinION sequencing to target the full 1.5 kb-long 16S rRNA gene for bacterial profiling.\nTo have a smaller dataset the FASTQ file you will be using only contains the first 10,000 sequences from the sample. The file is called “SRR11554953.10k.FASTQ”.\nFor this exercise create and use a new notebook called “09-Fastq_exercise”.\n\n\n\n\n\n\n\nFor your first challenge, read in the FASTQ file (“SRR11554953.10k.fastq”) and count the number of sequences there are. Print this number.\n\n\n\n\n\n\nTip\n\n\n\nRemember to load the module and library for reading/parsing the FASTQ file into python.\n\n\n\n\n\n\n\n\nNoteFASTQ 1 solution\n\n\n\n\n\n\n#FC1\n#Read in data\nseq_data = SeqIO.parse(\"SRR11554953.10k.fastq\", \"fastq\")\n#Set count to zero\ncount=0\n#Loop through records\nfor record in seq_data:\n  count = count + 1\n#Print final count\nprint(count)\n\n\n\n\n\n\n\n\n\n\n\n\nIn the paper they remove reads with an average/mean quality that is less than 10. Therefore you will do the same.\nCarry out the following steps:\n\nRead in the FASTQ file (“SRR11554953.10k.fastq”) as a variable called “seq_data”.\nUse a minimum average phred quality of 10 to filter reads. I.e. retain reads with an average quality that is equal to or greater than 10.\nCreate a variable called “q10_filtered_records” to contain the reads that passed the filter.\nAt the end of the code print the statement:\n\n“The number of retained sequences after filtering reads with a mean quality less than 10 is: &lt;number&gt;”.\n\nEnsure you can easily change the minimum quality.\n\n\n\n\n\n\n\nTip\n\n\n\nYou can extract the quality scores from a record as a list with:\n\nfor record in seq_data:\n  phred_score_list = record.letter_annotations[\"phred_quality\"]\n\n\n\n\n\n\n\n\n\nNoteFASTQ 2 solution\n\n\n\n\n\n\n#FC2\n#Read in data\nseq_data = SeqIO.parse(\"SRR11554953.10k.fastq\", \"fastq\")\n\n#Set minimum mean quality threshold\nmin_qual = 10\n#List for filtered sequences\nq10_filtered_records = []\n\n#Loop through records\nfor record in seq_data:\n  #Set phred score list\n  phred_score_list = record.letter_annotations[\"phred_quality\"]\n  #Calculate average/mean phred\n  mean_phred = sum(phred_score_list)/len(phred_score_list)\n  #If to determine if quality higher or equal to 10\n  if mean_phred &gt;= min_qual:\n    #Add threshold passing record to filtered list\n    q10_filtered_records.append(record)\n#Print\nprint(\"The number of retained sequences after filtering reads with a mean quality less than \" +\n      str(min_qual) + \" is: \" + str(len(q10_filtered_records)))\n\n\n\n\nIn this case none of the reads were removed as they were all high quality.\n\n\n\n\n\n\n\n\nOur previous filtering step didn’t remove any reads so prior to length filtering we will check the lengths of the reads.\nCarry out the following tasks:\n\nWith your variable “q10_filtered_records” create a list called “seq_lengths” which contains the lengths of all the sequences.\nPrint the length of the shortest read and longest read.\n\nTip: The functions min() and max() can be used on an integer list.\n\nCalculate the number of sequences with length ranges of: 1150-1199, 1200-1249, 1250-1299, 1300-1349, 1350-1399, 1400-1449, & 1500-1549.\n\nSave these values in a list called “range_counts”.\nCreating the following list may prove useful: range_starts = [1150,1200,1250,1300,1350,1400,1450,1500]\nPrint the “range_counts”.\n\n\n\n\n\n\n\n\nNoteFASTQ 3 solution\n\n\n\n\n\n\n#FC3.1\n#Create empty list of seq lengths\nseq_lengths = []\n#Loop through records\nfor record in q10_filtered_records:\n  #Add seqeunce length to list\n  length = len(record.seq)\n  seq_lengths.append(length)\n#Print\nprint(seq_lengths)\n\n\n#FC3.2\n#Discover min and max lengths\nprint(min(seq_lengths))\nprint(max(seq_lengths))\n\n\n#FC3.3\n#Create list of range starts\nrange_starts = [1150,1200,1250,1300,1350,1400,1450,1500]\n#Create empty list for counts\nrange_counts = []\n#Loop through range starts\nfor start in range_starts:\n  #Create count variable\n  count = 0\n  #Loop through list of lengths\n  for length in seq_lengths:\n    #If length in range add to current count\n    if length &gt;=start and length &lt; (start + 50):\n      count = count + 1\n  #Add count to count list\n  range_counts.append(count)\n#Print\nprint(range_starts)\nprint(range_counts)\n\n\n\n\nYou’ll notice that the majority of reads are in the length range of 1350-1449. However, there is a range of lengths.\n\n\n\n\n\n\n\n\nIts time to filter the sequences (“q10_filtered_records”) by lengths. Use a minimum length of 1250 and a maximum length of 1450 (these lengths are chosen arbitrarily for this example). Create a variable called “q10_length_filtered_records” to contain the length filtered reads.\nThen print the statement: “The number of retained sequences after filtering reads shorter than 1250bps and longer than 1450bps is: &lt;number&gt;”\n\n\n\n\n\n\nNoteFASTQ 4 solution\n\n\n\n\n\n\n#FC4\n#Set min and max length thresholds\nmin_length = 1250\nmax_length = 1450\n#List for retained sequences\nq10_length_filtered_records = []\n\n#Loop through records\nfor record in q10_filtered_records:\n  #If condition for length thresholds\n  if len(record.seq) &gt;= min_length and len(record.seq) &lt;= max_length:\n    #Add record to retained records\n    q10_length_filtered_records.append(record)\n#Print\nprint(\"The number of retained sequences after filtering reads shorter than \" +\n      str(min_length) + \"bps and longer than \" + str(max_length) +\n      \"bps is: \" + str(len(q10_length_filtered_records)))\n\n\n\n\n\n\n\n\n\n\n\n\nFor the last challenge, write the data in “q10_length_filtered_records” to a FASTQ file called “SRR11554953.10k.filtered.fastq”.\n\n\n\n\n\n\nNoteFASTQ 5 solution\n\n\n\n\n\n\n#FC5\n#Open file\nwith open(\"SRR11554953.10k.filtered\", 'w') as output_file:\n  #Write fastq file\n  SeqIO.write(q10_length_filtered_records, output_file, \"fastq\")\n\n\n\n\n\n\n\n\n\n\n\n\nStupendous! You have finished the last exercise of this workshop.\nIn these challenges you learnt how to read in a FASTQ file, interrogate the lengths of the sequences, carry out some filtering, and finally write the filtered data to a new file.\nThanks for your hard work. You have learnt a lot throughout this course but there is always more python to learn. There is the appendix in this book which points to more resources and there is also a supplementary book with some more things you can learn. I hope this book has given you a good foundation for this language.",
+    "crumbs": [
+      "Exercises",
+      "FASTQ exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fastq.html#fastq-challenge-1",
+    "href": "exercises/fastq.html#fastq-challenge-1",
+    "title": "FASTQ exercise",
+    "section": "",
+    "text": "For your first challenge, read in the FASTQ file (“SRR11554953.10k.fastq”) and count the number of sequences there are. Print this number.\n\n\n\n\n\n\nTip\n\n\n\nRemember to load the module and library for reading/parsing the FASTQ file into python.\n\n\n\n\n\n\n\n\nNoteFASTQ 1 solution\n\n\n\n\n\n\n#FC1\n#Read in data\nseq_data = SeqIO.parse(\"SRR11554953.10k.fastq\", \"fastq\")\n#Set count to zero\ncount=0\n#Loop through records\nfor record in seq_data:\n  count = count + 1\n#Print final count\nprint(count)",
+    "crumbs": [
+      "Exercises",
+      "FASTQ exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fastq.html#fastq-challenge-2",
+    "href": "exercises/fastq.html#fastq-challenge-2",
+    "title": "FASTQ exercise",
+    "section": "",
+    "text": "In the paper they remove reads with an average/mean quality that is less than 10. Therefore you will do the same.\nCarry out the following steps:\n\nRead in the FASTQ file (“SRR11554953.10k.fastq”) as a variable called “seq_data”.\nUse a minimum average phred quality of 10 to filter reads. I.e. retain reads with an average quality that is equal to or greater than 10.\nCreate a variable called “q10_filtered_records” to contain the reads that passed the filter.\nAt the end of the code print the statement:\n\n“The number of retained sequences after filtering reads with a mean quality less than 10 is: &lt;number&gt;”.\n\nEnsure you can easily change the minimum quality.\n\n\n\n\n\n\n\nTip\n\n\n\nYou can extract the quality scores from a record as a list with:\n\nfor record in seq_data:\n  phred_score_list = record.letter_annotations[\"phred_quality\"]\n\n\n\n\n\n\n\n\n\nNoteFASTQ 2 solution\n\n\n\n\n\n\n#FC2\n#Read in data\nseq_data = SeqIO.parse(\"SRR11554953.10k.fastq\", \"fastq\")\n\n#Set minimum mean quality threshold\nmin_qual = 10\n#List for filtered sequences\nq10_filtered_records = []\n\n#Loop through records\nfor record in seq_data:\n  #Set phred score list\n  phred_score_list = record.letter_annotations[\"phred_quality\"]\n  #Calculate average/mean phred\n  mean_phred = sum(phred_score_list)/len(phred_score_list)\n  #If to determine if quality higher or equal to 10\n  if mean_phred &gt;= min_qual:\n    #Add threshold passing record to filtered list\n    q10_filtered_records.append(record)\n#Print\nprint(\"The number of retained sequences after filtering reads with a mean quality less than \" +\n      str(min_qual) + \" is: \" + str(len(q10_filtered_records)))\n\n\n\n\nIn this case none of the reads were removed as they were all high quality.",
+    "crumbs": [
+      "Exercises",
+      "FASTQ exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fastq.html#fastq-challenge-3",
+    "href": "exercises/fastq.html#fastq-challenge-3",
+    "title": "FASTQ exercise",
+    "section": "",
+    "text": "Our previous filtering step didn’t remove any reads so prior to length filtering we will check the lengths of the reads.\nCarry out the following tasks:\n\nWith your variable “q10_filtered_records” create a list called “seq_lengths” which contains the lengths of all the sequences.\nPrint the length of the shortest read and longest read.\n\nTip: The functions min() and max() can be used on an integer list.\n\nCalculate the number of sequences with length ranges of: 1150-1199, 1200-1249, 1250-1299, 1300-1349, 1350-1399, 1400-1449, & 1500-1549.\n\nSave these values in a list called “range_counts”.\nCreating the following list may prove useful: range_starts = [1150,1200,1250,1300,1350,1400,1450,1500]\nPrint the “range_counts”.\n\n\n\n\n\n\n\n\nNoteFASTQ 3 solution\n\n\n\n\n\n\n#FC3.1\n#Create empty list of seq lengths\nseq_lengths = []\n#Loop through records\nfor record in q10_filtered_records:\n  #Add seqeunce length to list\n  length = len(record.seq)\n  seq_lengths.append(length)\n#Print\nprint(seq_lengths)\n\n\n#FC3.2\n#Discover min and max lengths\nprint(min(seq_lengths))\nprint(max(seq_lengths))\n\n\n#FC3.3\n#Create list of range starts\nrange_starts = [1150,1200,1250,1300,1350,1400,1450,1500]\n#Create empty list for counts\nrange_counts = []\n#Loop through range starts\nfor start in range_starts:\n  #Create count variable\n  count = 0\n  #Loop through list of lengths\n  for length in seq_lengths:\n    #If length in range add to current count\n    if length &gt;=start and length &lt; (start + 50):\n      count = count + 1\n  #Add count to count list\n  range_counts.append(count)\n#Print\nprint(range_starts)\nprint(range_counts)\n\n\n\n\nYou’ll notice that the majority of reads are in the length range of 1350-1449. However, there is a range of lengths.",
+    "crumbs": [
+      "Exercises",
+      "FASTQ exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fastq.html#fastq-challenge-4",
+    "href": "exercises/fastq.html#fastq-challenge-4",
+    "title": "FASTQ exercise",
+    "section": "",
+    "text": "Its time to filter the sequences (“q10_filtered_records”) by lengths. Use a minimum length of 1250 and a maximum length of 1450 (these lengths are chosen arbitrarily for this example). Create a variable called “q10_length_filtered_records” to contain the length filtered reads.\nThen print the statement: “The number of retained sequences after filtering reads shorter than 1250bps and longer than 1450bps is: &lt;number&gt;”\n\n\n\n\n\n\nNoteFASTQ 4 solution\n\n\n\n\n\n\n#FC4\n#Set min and max length thresholds\nmin_length = 1250\nmax_length = 1450\n#List for retained sequences\nq10_length_filtered_records = []\n\n#Loop through records\nfor record in q10_filtered_records:\n  #If condition for length thresholds\n  if len(record.seq) &gt;= min_length and len(record.seq) &lt;= max_length:\n    #Add record to retained records\n    q10_length_filtered_records.append(record)\n#Print\nprint(\"The number of retained sequences after filtering reads shorter than \" +\n      str(min_length) + \"bps and longer than \" + str(max_length) +\n      \"bps is: \" + str(len(q10_length_filtered_records)))",
+    "crumbs": [
+      "Exercises",
+      "FASTQ exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fastq.html#fastq-challenge-5",
+    "href": "exercises/fastq.html#fastq-challenge-5",
+    "title": "FASTQ exercise",
+    "section": "",
+    "text": "For the last challenge, write the data in “q10_length_filtered_records” to a FASTQ file called “SRR11554953.10k.filtered.fastq”.\n\n\n\n\n\n\nNoteFASTQ 5 solution\n\n\n\n\n\n\n#FC5\n#Open file\nwith open(\"SRR11554953.10k.filtered\", 'w') as output_file:\n  #Write fastq file\n  SeqIO.write(q10_length_filtered_records, output_file, \"fastq\")",
+    "crumbs": [
+      "Exercises",
+      "FASTQ exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/fastq.html#fastq-exercise-conclusion",
+    "href": "exercises/fastq.html#fastq-exercise-conclusion",
+    "title": "FASTQ exercise",
+    "section": "",
+    "text": "Stupendous! You have finished the last exercise of this workshop.\nIn these challenges you learnt how to read in a FASTQ file, interrogate the lengths of the sequences, carry out some filtering, and finally write the filtered data to a new file.\nThanks for your hard work. You have learnt a lot throughout this course but there is always more python to learn. There is the appendix in this book which points to more resources and there is also a supplementary book with some more things you can learn. I hope this book has given you a good foundation for this language.",
+    "crumbs": [
+      "Exercises",
+      "FASTQ exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#header-removal",
+    "href": "exercises/national_animals.html#header-removal",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "You may have noticed that the first pair is 'Country': 'National Animal'. This is the header of the file and we do not want to keep it.\nThere are various ways to not include the header when reading in a file. One straightforward method is to create your data and then remove the header. This can be carried out in different ways for different data structures:\n\nList: Subset to only include all the values except the first one\n\nE.g list = list[1:].\n\nDictionary: Use the del keyword to delete a pair.\n\nE.g: del dictionary[key].\n\n\nTry this yourself or see the edited solution below.\n\n\n\n\n\n\nNoteNational animals 2 solution with del\n\n\n\n\n\n\n#NAC2 with del\n#Create empty dictionary\nnational_animals = {}\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.strip().split(\",\")[1]\n    #Set key and value\n    national_animals[country] = animal\n#Remove the pair from the header\ndel national_animals[\"Country\"]\n#Print dictionary\nprint(national_animals)\n\n\n\n\nWhat if you what to automate this so you don’t have to manually enter the key from the first pair?\nYou can extract the first line of a file with the method .readline(). You can then get the string of the first column of the first line with:\n\nfstring = open(\"national-animals.csv\", 'r').readline().strip().split(\",\")[0]\n\nThis can then be used with del. I encourage you to attempt this before looking at the below solution.\n\n\nNational animals 2 solution with del automated\n\n\n#NAC2 with automated del\n#Create empty dictionary\nnational_animals = {}\n#Read in the file using with statement\nwith open(\"national-animals.csv\", 'r') as input_file:\n  #Loop through the lines of input_file\n  for row in input_file:\n    #Set country and animal to variables using .split() method\n    country = row.split(\",\")[0]\n    animal = row.strip().split(\",\")[1]\n    #Set key and value\n    national_animals[country] = animal\n#Get key from first line\nfstring = open(\"national-animals.csv\", 'r').readline().strip().split(\",\")[0]\n#Remove the pair from the header\ndel national_animals[fstring]\n#Print dictionary\nprint(national_animals)\n\n\nThere are many other ways to do this, but I will let you discover these yourself in your future python coding. You could also remove the header line with a text editor or bash before reading it in.\nEnsure your dictionary “national_animals” does not have the header information before continuing.",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/national_animals.html#section",
+    "href": "exercises/national_animals.html#section",
+    "title": "National animals exercise",
+    "section": "",
+    "text": "NoteNational animals 7 solution\n\n\n\n\n\n\n#NAC7\n#Set variable of highest count and most popular animal\nhighest_count = 0\nmost_popular_animal = \"\"\n#Loop through animal set made in NAC4\nfor animal in animals_set:\n  #If statement checking if animal count is greater than highest_count\n  if animal_popularity[animal] &gt; highest_count:\n    #Set highest_count and most_popular_animal to current info in loop\n    highest_count = animal_popularity[animal]\n    most_popular_animal = animal\n#Print statement\nprint(\"The most popular animal is the \" + most_popular_animal + \" which represents \" +\n      str(highest_count) + \" countries as their national animal.\")\n\n\n\n\nIf you looked for help online you may have found the solution in the below box.\n\n\n\n\n\n\nNoteNational animals 7 solution with online help\n\n\n\n\n\n\n#NAC7 with online help\n#Max value\nmax_value = max(animal_popularity.values())\n#Max key\nmax_key = max(animal_popularity, key=animal_popularity.get)\n#Print statement\nprint(\"The most popular animal is the \" + max_key + \" which represents \" +\n      str(max_value) + \" countries as their national animal.\")",
+    "crumbs": [
+      "Exercises",
+      "National animals exercise"
+    ]
+  },
+  {
+    "objectID": "exercises/intro.html#fundamental-recap",
+    "href": "exercises/intro.html#fundamental-recap",
+    "title": "Final exercises",
+    "section": "",
+    "text": "The fundamental recap exercise contains five challenges to act as a refresher of Python fundamentals.",
+    "crumbs": [
+      "Exercises",
+      "Final exercises"
+    ]
+  },
+  {
+    "objectID": "exercises/intro.html#national-animals",
+    "href": "exercises/intro.html#national-animals",
+    "title": "Final exercises",
+    "section": "",
+    "text": "The national animals exercise contains eight challenges using a file of countries and their national animals. I consider this the hardest set of challenges utilising data streams, data structure, and more.",
+    "crumbs": [
+      "Exercises",
+      "Final exercises"
+    ]
+  },
+  {
+    "objectID": "exercises/intro.html#fastq",
+    "href": "exercises/intro.html#fastq",
+    "title": "Final exercises",
+    "section": "",
+    "text": "THE FASTQ exercise will involve reading in a FASTQ file, filtering and trimming it, and then writing out the modifying data to a new FASTQ file.",
+    "crumbs": [
+      "Exercises",
+      "Final exercises"
+    ]
+  },
+  {
+    "objectID": "supp/pandas.html",
+    "href": "supp/pandas.html",
+    "title": "Tabular data",
+    "section": "",
+    "text": "Often scientists store tabular data in delimited text files. These are typically separated by commas or tabs. We can read these into Python, loop through them and manipulate their values. We will do this using similar/identical approaches that we used with our sequence data previously.\nIn this section we are going to load a new example dataset; a table of comma delimited data. We will then use the Python module pandas to filter and manipulate the data.\nCreate a new notebook called “10-Pandas” for this chapter.\n\n\n\n\n\n\n\nThe example data we are working with is a subset of the Atlas1006 dataset, which itself is example data provided with the R package microbiome.\nIt contains information on 1006 westerners with no reported health complications. The westerners had their gut microbiome profiled and several other characteristics recorded.\nThe data we will be looking at contains the following variables:\n\nSampleID\nAge\nGender\nNationality\nDiversity of gut microbiome\nA BMI category",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "Tabular data"
+    ]
+  },
+  {
+    "objectID": "supp/pandas.html#background-info-on-the-example-data",
+    "href": "supp/pandas.html#background-info-on-the-example-data",
+    "title": "Tabular data",
+    "section": "",
+    "text": "The example data we are working with is a subset of the Atlas1006 dataset, which itself is example data provided with the R package microbiome.\nIt contains information on 1006 westerners with no reported health complications. The westerners had their gut microbiome profiled and several other characteristics recorded.\nThe data we will be looking at contains the following variables:\n\nSampleID\nAge\nGender\nNationality\nDiversity of gut microbiome\nA BMI category",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "Tabular data"
+    ]
+  },
+  {
+    "objectID": "supp/csv.html",
+    "href": "supp/csv.html",
+    "title": "CSV files",
+    "section": "",
+    "text": "The Python library pandas is specifically designed for reading delimited text files. It pre-processes text data files and makes them easier to process and use in analysis.\nPandas allows us to access certain elements within each row. For example, the gender of each patient.\nWith pandas let us read in the file “patients_gut_data.csv”.\n\n\nFirst we need to load the pandas module.\n\n#load pandas\nimport pandas\n\n\n\n\nNext we will read in the data with the pandas function read_csv().\n\n#Read in csv file\npatients = pandas.read_csv(\"patients_gut_data.csv\")\n\nWe have read in a DataFrame. Look at the top of this DataFrame with the .head() method.\n\npatients.head()\n\nOne very useful feature of pandas is that the object created when reading in the file will not dissappear when it is used. This means you can read in the file once and do many tasks with the resulting object.\n\n\n\nNext, we can take a look at how pandas has stored the data by looking at the “.dtypes” (data types).\n\nprint(patients.dtypes)\n\nPandas has automatically used the column headers as the variable names, and assigned each variable a type based on the data:\n\nint64: An integer.\nfloat64: A floating point number.\nobject: A catch all term for string types\n\n\n\n\nWe can access a single column of data by it’s variable name assigned by pandas. For example, to access the ‘diversity’ column:\n\nprint(patients.diversity)\n\nTo access individual records, we need to first tell pandas which column contains the index, or sample names.\nWe can set the index column when reading in the file with the option index_col. In the case of the “patients_gut_data.csv” data file, the identifiers are in the first column, which Python counts as column zero.\n\n#Read in file and use 1st column as index\npatients = pandas.read_csv(\"patients_gut_data.csv\", index_col=0)\n#Print nationality information for Sample-21\nprint(patients.nationality[\"Sample-21\"])",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "CSV files"
+    ]
+  },
+  {
+    "objectID": "supp/csv.html#import-module",
+    "href": "supp/csv.html#import-module",
+    "title": "CSV files",
+    "section": "",
+    "text": "First we need to load the pandas module.\n\n#load pandas\nimport pandas",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "CSV files"
+    ]
+  },
+  {
+    "objectID": "supp/csv.html#read-data",
+    "href": "supp/csv.html#read-data",
+    "title": "CSV files",
+    "section": "",
+    "text": "Next we will read in the data with the pandas function read_csv().\n\n#Read in csv file\npatients = pandas.read_csv(\"patients_gut_data.csv\")\n\nWe have read in a DataFrame. Look at the top of this DataFrame with the .head() method.\n\npatients.head()\n\nOne very useful feature of pandas is that the object created when reading in the file will not dissappear when it is used. This means you can read in the file once and do many tasks with the resulting object.",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "CSV files"
+    ]
+  },
+  {
+    "objectID": "supp/csv.html#data-types",
+    "href": "supp/csv.html#data-types",
+    "title": "CSV files",
+    "section": "",
+    "text": "Next, we can take a look at how pandas has stored the data by looking at the “.dtypes” (data types).\n\nprint(patients.dtypes)\n\nPandas has automatically used the column headers as the variable names, and assigned each variable a type based on the data:\n\nint64: An integer.\nfloat64: A floating point number.\nobject: A catch all term for string types",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "CSV files"
+    ]
+  },
+  {
+    "objectID": "supp/csv.html#columns-and-index",
+    "href": "supp/csv.html#columns-and-index",
+    "title": "CSV files",
+    "section": "",
+    "text": "We can access a single column of data by it’s variable name assigned by pandas. For example, to access the ‘diversity’ column:\n\nprint(patients.diversity)\n\nTo access individual records, we need to first tell pandas which column contains the index, or sample names.\nWe can set the index column when reading in the file with the option index_col. In the case of the “patients_gut_data.csv” data file, the identifiers are in the first column, which Python counts as column zero.\n\n#Read in file and use 1st column as index\npatients = pandas.read_csv(\"patients_gut_data.csv\", index_col=0)\n#Print nationality information for Sample-21\nprint(patients.nationality[\"Sample-21\"])",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "CSV files"
+    ]
+  },
+  {
+    "objectID": "supp/complex_selection.html",
+    "href": "supp/complex_selection.html",
+    "title": "Complex selections",
+    "section": "",
+    "text": "Pandas is very powerful for selecting columns and records from the data by any conditions we want.\n\n\nLet’s select the data relating to the age, gut microbiome diversity, and bmi_group and save it as a separate variable.\nNOTE the double square brackets containing the variable names: [[]]. This is used because:\n\nWe are choosing columns from the patients data frame by indexing, carried out by the outer square brackets ([[]]).\nWe’re using a list of the column names to select columns to index. This is carried out by the inner square brackets ([[]]).\n\n\n#Subset patients info\nage_div_bmi = patients[[\"age\", \"diversity\", \"bmi_group\"]]\n#Print\nprint(age_div_bmi)\nprint(type(age_div_bmi))\n\nThe below code carries out the same task but demonstrates the usage of the inner square brackets.\n\n#List of column names to extract\ncolumn_names = [\"age\", \"diversity\", \"bmi_group\"]\n#Subset patients info\nage_div_bmi = patients[column_names]\n#Print\nprint(age_div_bmi)\nprint(type(age_div_bmi))\n\nWe can see our new dataframe contains just the columns we selected. By checking it with the type() function, we know this new dataframe is in the pandas format.\n\n\n\n\n\n\n\n\nLet’s choose records which fit certain criteria.\nFirst we’ll choose records from the patients data in which the patient is aged 25 years or more AND are overweight. The two statements are linked together by the AND operator (&).\n\n#Select 25 or older and overweight\noverweight_over25 = patients[(patients[\"age\"] &gt;= 25) & (patients[\"bmi_group\"] == \"overweight\")]\n#print\nprint(overweight_over25)\n\nWe can also do something similar but using the OR operator (|).\n\n#Select entries who are overweight or severeobese\nobese_or_severeobese = patients[(patients[\"bmi_group\"] == \"obese\") | (patients[\"bmi_group\"] == \"severeobese\")]\n#print\nprint(obese_or_severeobese)",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "Complex selections"
+    ]
+  },
+  {
+    "objectID": "supp/complex_selection.html#select-columns-by-name",
+    "href": "supp/complex_selection.html#select-columns-by-name",
+    "title": "Complex selections",
+    "section": "",
+    "text": "Let’s select the data relating to the age, gut microbiome diversity, and bmi_group and save it as a separate variable.\nNOTE the double square brackets containing the variable names: [[]]. This is used because:\n\nWe are choosing columns from the patients data frame by indexing, carried out by the outer square brackets ([[]]).\nWe’re using a list of the column names to select columns to index. This is carried out by the inner square brackets ([[]]).\n\n\n#Subset patients info\nage_div_bmi = patients[[\"age\", \"diversity\", \"bmi_group\"]]\n#Print\nprint(age_div_bmi)\nprint(type(age_div_bmi))\n\nThe below code carries out the same task but demonstrates the usage of the inner square brackets.\n\n#List of column names to extract\ncolumn_names = [\"age\", \"diversity\", \"bmi_group\"]\n#Subset patients info\nage_div_bmi = patients[column_names]\n#Print\nprint(age_div_bmi)\nprint(type(age_div_bmi))\n\nWe can see our new dataframe contains just the columns we selected. By checking it with the type() function, we know this new dataframe is in the pandas format.",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "Complex selections"
+    ]
+  },
+  {
+    "objectID": "supp/complex_selection.html#select-records-by-their-properties",
+    "href": "supp/complex_selection.html#select-records-by-their-properties",
+    "title": "Complex selections",
+    "section": "",
+    "text": "Let’s choose records which fit certain criteria.\nFirst we’ll choose records from the patients data in which the patient is aged 25 years or more AND are overweight. The two statements are linked together by the AND operator (&).\n\n#Select 25 or older and overweight\noverweight_over25 = patients[(patients[\"age\"] &gt;= 25) & (patients[\"bmi_group\"] == \"overweight\")]\n#print\nprint(overweight_over25)\n\nWe can also do something similar but using the OR operator (|).\n\n#Select entries who are overweight or severeobese\nobese_or_severeobese = patients[(patients[\"bmi_group\"] == \"obese\") | (patients[\"bmi_group\"] == \"severeobese\")]\n#print\nprint(obese_or_severeobese)",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "Complex selections"
+    ]
+  },
+  {
+    "objectID": "supp/working_with_pandas.html",
+    "href": "supp/working_with_pandas.html",
+    "title": "Working with pandas objects",
+    "section": "",
+    "text": "Working with pandas objects\n\n\n\n\n\nPandas provides useful methods for working with data tables, as we have seen. All of the previous approaches that we used in the main book still apply to data which has been processed using pandas.\nFor example, we can use pandas to select the age column, and convert the number of years to months:\n\nprint(patients.age*12)\n\nWe can also pass pandas data to functions, as before.\nOr, we could define a new function and use that with pandas data.\nThe below code calculates the average diversity.\n\n#Set variable for total diversity\ndiv_total = 0\n#Loop through diversity values in patients\nfor div in patients.diversity:\n  #Add value to div_total\n  div_total = div_total + div\n#Print average diversity\nprint(div_total / len(patients.diversity))",
+    "crumbs": [
+      "Supp",
+      "Pandas",
+      "Working with pandas objects"
+    ]
+  },
+  {
+    "objectID": "supp/plotting.html",
+    "href": "supp/plotting.html",
+    "title": "Matplotlib",
+    "section": "",
+    "text": "We can also use Python to produce plots of our data. Matplotlib is a library of powerful plotting tools.\n\n\nAdd a new line to the top of your notebook (“10-Pandas”). We need to import a new library: matplotlib, and specifically the pyplot suite of functions.\n\nimport matplotlib.pyplot as plt\n\n\n\n\nAgain, considering the “patients.csv” dataset, let’s see which is the most common bmi group and generate a bar chart.\nAt the bottom of the notebook, add and run the following. We are using the .value_counts() method to count how many individuals are in each group.\n\n#Calculate number in each bmi group\nbmi_counts = (patients['bmi_group'].value_counts())\nprint(bmi_counts)\n\nWe can then use Matplotlib to plot this data in order to visualise these groups. To our bmi_counts data we apply the .plot() method, and specify that we would like a bar chart (kind='bar').\n\n#Generate the plot\nbmi_counts.plot(kind='bar')\n#Automatically adjust borders to fit axis ticks\nplt.tight_layout()\n\nWe can also save the plot as a PNG file.\n\n#Generate the plot\nbmi_counts.plot(kind='bar')\n#Automatically adjust borders to fit axis ticks\nplt.tight_layout()\n#Save the plot to a png file\nplt.savefig('bmi_groups.png')\n#Close the plotting device\nplt.close()\n\nYou can then open the file in your jupyter-notebook explorer tab.\n\n\n\n\n\n\n\n\nWe can also look for relationships between a pair of variables. Consider the age and diversity of gut microbiome of the first 100 patients (for clarity).\n\n#Generate the scatter plot of the first 100 rows\nplt.scatter(patients.age[0:99], patients.diversity[0:99])\n#Write the plot to the disk\nplt.savefig('age_diversity_plot.png')\n#Close the plotting device\nplt.close()\n\nView the plot file and you should see the below.\n\n\n\n\n\n\n\n\nMatplotlib is a library of very powerful tools to produce plots directly from Python. We have barely scratched the surface of what Matplotlib can do but you have seen a couple of examples of how we can produce plots to explore our data.",
+    "crumbs": [
+      "Supp",
+      "Matplotlib"
+    ]
+  },
+  {
+    "objectID": "supp/plotting.html#import-matplotlib",
+    "href": "supp/plotting.html#import-matplotlib",
+    "title": "Matplotlib",
+    "section": "",
+    "text": "Add a new line to the top of your notebook (“10-Pandas”). We need to import a new library: matplotlib, and specifically the pyplot suite of functions.\n\nimport matplotlib.pyplot as plt",
+    "crumbs": [
+      "Supp",
+      "Matplotlib"
+    ]
+  },
+  {
+    "objectID": "supp/plotting.html#bar-chart",
+    "href": "supp/plotting.html#bar-chart",
+    "title": "Matplotlib",
+    "section": "",
+    "text": "Again, considering the “patients.csv” dataset, let’s see which is the most common bmi group and generate a bar chart.\nAt the bottom of the notebook, add and run the following. We are using the .value_counts() method to count how many individuals are in each group.\n\n#Calculate number in each bmi group\nbmi_counts = (patients['bmi_group'].value_counts())\nprint(bmi_counts)\n\nWe can then use Matplotlib to plot this data in order to visualise these groups. To our bmi_counts data we apply the .plot() method, and specify that we would like a bar chart (kind='bar').\n\n#Generate the plot\nbmi_counts.plot(kind='bar')\n#Automatically adjust borders to fit axis ticks\nplt.tight_layout()\n\nWe can also save the plot as a PNG file.\n\n#Generate the plot\nbmi_counts.plot(kind='bar')\n#Automatically adjust borders to fit axis ticks\nplt.tight_layout()\n#Save the plot to a png file\nplt.savefig('bmi_groups.png')\n#Close the plotting device\nplt.close()\n\nYou can then open the file in your jupyter-notebook explorer tab.",
+    "crumbs": [
+      "Supp",
+      "Matplotlib"
+    ]
+  },
+  {
+    "objectID": "supp/plotting.html#scatter-plot",
+    "href": "supp/plotting.html#scatter-plot",
+    "title": "Matplotlib",
+    "section": "",
+    "text": "We can also look for relationships between a pair of variables. Consider the age and diversity of gut microbiome of the first 100 patients (for clarity).\n\n#Generate the scatter plot of the first 100 rows\nplt.scatter(patients.age[0:99], patients.diversity[0:99])\n#Write the plot to the disk\nplt.savefig('age_diversity_plot.png')\n#Close the plotting device\nplt.close()\n\nView the plot file and you should see the below.",
+    "crumbs": [
+      "Supp",
+      "Matplotlib"
+    ]
+  },
+  {
+    "objectID": "supp/plotting.html#recap",
+    "href": "supp/plotting.html#recap",
+    "title": "Matplotlib",
+    "section": "",
+    "text": "Matplotlib is a library of very powerful tools to produce plots directly from Python. We have barely scratched the surface of what Matplotlib can do but you have seen a couple of examples of how we can produce plots to explore our data.",
+    "crumbs": [
+      "Supp",
+      "Matplotlib"
+    ]
+  },
+  {
+    "objectID": "appendix/resources.html#websites-of-the-various-packages-used-in-the-workshop",
+    "href": "appendix/resources.html#websites-of-the-various-packages-used-in-the-workshop",
+    "title": "Further resources",
+    "section": "",
+    "text": "There are plenty of online resources to help you with your analyses and programming.\nThe Biopython website has an extensive set of tutorials and “recipes” for lots of DNA sequence data focused tasks.\nPandas also supply many tutorials and demo data sets on which you can try your skills\nThere is a lot more information on Matplotlib, including a great number of tutorials on the website.",
+    "crumbs": [
+      "Appendix",
+      "Further resources"
     ]
   }
 ]

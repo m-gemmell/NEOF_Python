@@ -1,3 +1,32 @@
-# Intro
+# Supplementary
 
-(Supplementary part)
+![](/images/python_supplement.png){height="200px" fig-align="center"}
+
+This supplementary part is focused on working with other types of data and generating plots with Python. 
+We will work with comma delimited data tables and create a bar chart and scatter plot.
+
+These material serves as an introduction to two very powerful Python libraries:
+
+
+```{r, echo=FALSE, align="centre"}
+#Create 2 coilumn dataframe
+column_1 <- c(
+ '[__`Pandas`__](#pandas)',
+ '[![](figures/pandas_icon.jpg){style="height:150px; border-radius:15px; background:white"}](#pandas)'
+)
+column_2 <- c(
+  '[__`Matplotlib`__](#matplotlib)',
+ '[![](figures/matplotlib.webp){style="height:150px; border-radius:15px; background:white"}](#matplotlib)'
+)
+table_df <- data.frame(column_1, column_2)
+#Kable and kableextra libraries
+library(knitr)
+library(kableExtra)
+#Create table
+#ALign both column in centre (align = "cc")
+table_df %>%
+  kbl(align= "cc", col.names = NULL) %>%
+  kable_styling(position = "center")
+```
+
+This part will also expand on the use of loops, reading and writing files, subsetting data, and applying functions that you have already practiced.

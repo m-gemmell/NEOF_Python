@@ -7,3 +7,17 @@
 -   [Biopython](https://biopython.org/): Set of tools for biological computation written in python.
     -   [Biopython tutorial](http://biopython.org/DIST/docs/tutorial/Tutorial.html)
     -   [SeqIO website](https://biopython.org/wiki/SeqIO): Interface for input and output of sequence files in python.
+-   [The Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
+-   [Learn Python the right way](https://learnpythontherightway.com/)
+
+## Websites of the various packages used in the workshop
+There are plenty of online resources to help you with your analyses and programming.
+
+The [Biopython website](http://biopython.org/DIST/docs/tutorial/Tutorial.html)
+has an extensive set of tutorials and "recipes" for lots of DNA sequence data focused tasks.
+
+[Pandas](https://pandas.pydata.org/docs/getting_started/tutorials.html) also supply many tutorials and demo data sets on which you can try your skills
+
+There is a lot more information on [Matplotlib](https://matplotlib.org/stable/tutorials/index.html), including a great number of tutorials on the website.
+
+

@@ -10,9 +10,7 @@ During this section on **Biopython** we are going to be using the **SeqIO** **mo
 The knowledge and approaches from the previous chapters will now be used to process some genomic DNA sequence data.
 
 ## SeqIO
-<center>
-![](/images/seqio.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px"}
-</center>
+![](/images/seqio.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 The **SeqIO** tools are the main Sequence Input/Output interface for **Biopython**. It provides a relatively simple, uniform interface for working with various types of DNA sequence files. The **module** reads raw sequence files (such as .FASTQ files you will likely receive from your sequencing facility) and converts them to a Python readable format; a [SeqRecord](https://biopython.org/wiki/SeqRecord) **class**.
 
@@ -55,11 +53,23 @@ Specifically, we will carry out the below with our Undulate ray data:
 In this section we will use [data streams](/genomic/data_stream.qmd) to open a file, edit the created **variable**, and then write the modified data to a new file.
 The topics covered are:
 
-- [Open](/genomic/open.qmd):
-- [Read a data file](/genomic/read_data.qmd):
-- [Write data to a file](/genomic/write_data.qmd):
+- [Open](/genomic/open.qmd): Use of the `open()` function to open a **data stream** with the contents of a file
+  - `open()` can be used to write, read, or append to a file
+- [Read a data file](/genomic/read_data.qmd): Using `with` and `as` to create out data stream with our opened file
+- [Write data to a file](/genomic/write_data.qmd): Adding a second **data stream** to our code to write out our modified data
 
 Using the knowledge and skills from this section we will then [write out the filtered and trimmed Undulate ray sequence data](/genomic/filtered_undulate.qmd) from the modifying section.
 
 ### Logical operators
 ![](/images/logic.png){style="width:125px; background: white; border: white 5px solid; border-radius:5px" fig-align="center"}
+
+There are 3 **logical operators** in Python that allow us to use multiple conditions.
+We will cover 2.
+
+With the [and logical operator](/genomic/and.qmd) both conditions have to be `True` to produce `True`.
+I.e. A and B need to be `True`.
+We will see this in practice by [Filtering sequences by GC% range](/genomic/gc_filter.qmd).
+
+With the [or logical operator](/genomic/) only one of the two conditions needs to be `True` to produce `True`.
+I.e. A or B needs to be `True`.
+We will carry out [Amino acid detection](/genomic/amino_acid.qmd) for demonstration.
