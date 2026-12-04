@@ -1,0 +1,53 @@
+# Resources
+
+## Intro & Foundations
+
+<div class="container">
+<iframe src="https://www.youtube.com/embed/YthRD3MQ3a4" 
+frameborder="0" allowfullscreen class="video"></iframe>
+</div>
+
+[__Slides__](https://docs.google.com/presentation/d/1PG3lOB1dVOERibdAOz5Gtmb_jHFeSfgajr_2eJWwCP0/edit?usp=drive_link)
+
+## Programmatic coding
+
+<div class="container">
+<iframe src="https://www.youtube.com/embed/INf4F9t-Hpo" 
+frameborder="0" allowfullscreen class="video"></iframe>
+</div>
+
+[__Slides__](https://docs.google.com/presentation/d/1iVnPRW1wkQvKLM78_AejAPDt9D_8wB_DzvOKiXwr9ro/edit?usp=drive_link)
+
+## Practical python
+
+<div class="container">
+<iframe src="https://www.youtube.com/embed/4kf9cEM-snw" 
+frameborder="0" allowfullscreen class="video"></iframe>
+</div>
+
+[__Slides__](https://docs.google.com/presentation/d/1xmg8_cpTmGGR1mlbOwF4GplfeRfo5UKXgX-BOpxLMoI/edit?usp=drive_link)
+
+## Exercises
+
+<div class="container">
+<iframe src="https://www.youtube.com/embed/3tpJkavGCvI" 
+frameborder="0" allowfullscreen class="video"></iframe>
+</div>
+
+[__Slides__](https://docs.google.com/presentation/d/1IdWdkFv_k8zct2_C5bXmhq7XACitrTP8SSDADWEkGKQ/edit?usp=drive_link)
+
+## Workshop files
+
+The below compressed directory is provided so you may attempt the workshop materials on a computer/cluster available to you.
+
+Note:
+
+- The file locations will not match
+
+[__Download files__](https://neof-workshops.github.io/Python_m4zqwb/resources/Files/Python_course_data.zip)
+
+## Jupyter notebooks
+
+Pre-made Jupyter notebooks containing the course code with annotations.
+
+[__Download zipped directory__](https://neof-workshops.github.io/Python_m4zqwb/resources/Files/Python_course_data_with_jupyter_notebooks.zip)

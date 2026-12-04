@@ -74,10 +74,6 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<script src="../site_libs/kePrint-0.0.1/kePrint.js"></script>
-
-<link href="../site_libs/lightable-0.0.1/lightable.css" rel="stylesheet">
-
 
 
 <link rel="stylesheet" href="../include/webex.css">
@@ -251,7 +247,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">NEOF R primer</span>
+    <span class="navbar-title">NEOF Python for bfx</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -385,7 +381,11 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#supplementary" id="toc-supplementary" class="nav-link active" data-scroll-target="#supplementary">Supplementary</a></li>
+  <li><a href="#supplementary" id="toc-supplementary" class="nav-link active" data-scroll-target="#supplementary">Supplementary</a>
+  <ul class="collapse">
+  <li><a href="#pandas" id="toc-pandas" class="nav-link" data-scroll-target="#pandas">Pandas</a></li>
+  <li><a href="#matplotlib" id="toc-matplotlib" class="nav-link" data-scroll-target="#matplotlib">Matplotlib</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -400,30 +400,36 @@ ul.task-list li input[type="checkbox"] {
 <h1>Supplementary</h1>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="..\images/python_supplement.png" class="quarto-figure quarto-figure-center figure-img" height="200"></p>
+<p><img src="..\images/python_supplement.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:200px; background:white; border-radius:5px; border: white solid 5px"></p>
 </figure>
 </div>
-<p>This supplementary part is focused on working with other types of data and generating plots with Python. We will work with comma delimited data tables and create a bar chart and scatter plot.</p>
-<p>These material serves as an introduction to two very powerful Python libraries:</p>
-<div class="cell" data-align="centre">
-<div class="cell-output-display">
-<table class="table caption-top table-sm table-striped small">
-<tbody>
-<tr class="odd">
-<td style="text-align: center;">[__`Pandas`__](#pandas)</td>
-<td style="text-align: center;">[__`Matplotlib`__](#matplotlib)</td>
-</tr>
-<tr class="even">
-<td style="text-align: center;">[![](figures/pandas_icon.jpg){style="height:150px; border-radius:15px; background:white"}](#pandas)</td>
-<td style="text-align: center;">[![](figures/matplotlib.webp){style="height:150px; border-radius:15px; background:white"}](#matplotlib)</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
+<p>These supplementary material serves as a brief introduction to two very powerful Python libraries: pandas, and matplotlib.</p>
 <p>This part will also expand on the use of loops, reading and writing files, subsetting data, and applying functions that you have already practiced.</p>
+<section id="pandas" class="level2">
+<h2 class="anchored" data-anchor-id="pandas">Pandas</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="..\images/pandas.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:250px; border-radius:5px; background: white"></p>
+</figure>
+</div>
+<p>Pandas is an excellent library that allows you to work with <a href="../supp/pandas.html">tabular data</a> in Python. You will learn how to:</p>
+<ul>
+<li>Read in a <a href="../supp/csv.html">csv file</a></li>
+<li>Carry out <a href="../supp/complex_selection.html">complex selections</a> (i.e.&nbsp;subset the tabular data)</li>
+<li>Use a <strong>for loop</strong> to <a href="../supp/working_with_pandas.html">work with pandas object</a></li>
+</ul>
+</section>
+<section id="matplotlib" class="level2">
+<h2 class="anchored" data-anchor-id="matplotlib">Matplotlib</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="..\images/matplotlib.webp" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:400px; background:white; border-radius:5px"></p>
+</figure>
+</div>
+<p><a href="../supp/plotting.html">Matplotlib</a> is an excellent library to create plots in Python. In this brief page you’ll create a bar chart and scatter plot.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

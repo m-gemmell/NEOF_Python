@@ -2,7 +2,7 @@
 engine: knitr
 ---
 # CSV files
-![](/images/pandas_icon.jpg){style="width:200px; border-radius: 5px" fig-align="center"}
+![](/images/csv.png){style="width:200px; border-radius: 5px; background: white; border: white solid 5px" fig-align="center"}
 
 The Python **library** [pandas](https://pandas.pydata.org/) is
 specifically designed for reading delimited text files. It pre-processes
@@ -57,8 +57,8 @@ print(patients.dtypes)
 Pandas has automatically used the column headers as the variable names,
 and assigned each variable a type based on the data:
 
--   **int64**: An integer.
--   **float64**: A floating point number.
+-   **int64**: An integer
+-   **float64**: A floating point number
 -   **object**: A catch all term for string types
 
 ## Columns and index

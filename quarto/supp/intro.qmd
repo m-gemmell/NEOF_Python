@@ -1,32 +1,23 @@
 # Supplementary
 
-![](/images/python_supplement.png){height="200px" fig-align="center"}
+![](/images/python_supplement.png){style="width:200px; background:white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
-This supplementary part is focused on working with other types of data and generating plots with Python. 
-We will work with comma delimited data tables and create a bar chart and scatter plot.
-
-These material serves as an introduction to two very powerful Python libraries:
-
-
-```{r, echo=FALSE, align="centre"}
-#Create 2 coilumn dataframe
-column_1 <- c(
- '[__`Pandas`__](#pandas)',
- '[![](figures/pandas_icon.jpg){style="height:150px; border-radius:15px; background:white"}](#pandas)'
-)
-column_2 <- c(
-  '[__`Matplotlib`__](#matplotlib)',
- '[![](figures/matplotlib.webp){style="height:150px; border-radius:15px; background:white"}](#matplotlib)'
-)
-table_df <- data.frame(column_1, column_2)
-#Kable and kableextra libraries
-library(knitr)
-library(kableExtra)
-#Create table
-#ALign both column in centre (align = "cc")
-table_df %>%
-  kbl(align= "cc", col.names = NULL) %>%
-  kable_styling(position = "center")
-```
+These supplementary material serves as a brief introduction to two very powerful Python libraries: pandas, and matplotlib.
 
 This part will also expand on the use of loops, reading and writing files, subsetting data, and applying functions that you have already practiced.
+
+## Pandas
+![](/images/pandas.png){style="width:250px; border-radius:5px; background: white" fig-align="center"}
+
+Pandas is an excellent library that allows you to work with [tabular data](/supp/pandas.qmd) in Python.
+You will learn how to:
+
+- Read in a [csv file](/supp/csv.qmd)
+- Carry out [complex selections](/supp/complex_selection.qmd) (i.e. subset the tabular data)
+- Use a **for loop** to [work with pandas object](/supp/working_with_pandas.qmd)
+
+## Matplotlib
+![](/images/matplotlib.webp){style="width:400px; background:white; border-radius:5px" fig-align="center"}
+
+[Matplotlib](/supp/plotting.qmd) is an excellent library to create plots in Python.
+In this brief page you'll create a bar chart and scatter plot.

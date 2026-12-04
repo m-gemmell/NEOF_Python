@@ -709,5 +709,8 @@
   },
   "supp/plotting.qmd": {
     "plotting.html": "a940585a"
+  },
+  "resources.qmd": {
+    "resources.html": "70b911a4"
   }
 }

@@ -1,5 +1,5 @@
 # Tabular data
-![](/images/pandas_icon.jpg){style="width:200px; border-radius:5px" fig-align="center"}
+![](/images/pandas.png){style="width:250px; border-radius:5px; background: white" fig-align="center"}
 
 Often scientists store tabular data in delimited text files. 
 These are typically separated by commas or tabs. 
@@ -14,14 +14,10 @@ Create a new notebook called **"10-Pandas"** for this chapter.
 ## Background info on the example data
 ![](/images/microbiome_icon.webp){style="width:200px; border-radius:5px" fig-align="center"}
 
-The example data we are working with is a subset of the
-[Atlas1006](https://microbiome.github.io/tutorials/Atlas.html)
-dataset, which itself is example data provided with the R package
-[microbiome](https://microbiome.github.io/tutorials/).
+The example data we are working with is a subset of the [Atlas1006](https://microbiome.github.io/tutorials/Atlas.html) dataset, which itself is example data provided with the R package [microbiome](https://microbiome.github.io/tutorials/).
 
-It contains information on 1006 westerners with no reported health
-complications. The westerners had their gut microbiome profiled and several
-other characteristics recorded.
+It contains information on 1006 westerners with no reported health complications. 
+The westerners had their gut microbiome profiled and several other characteristics recorded.
 
 The data we will be looking at contains the following variables:
 

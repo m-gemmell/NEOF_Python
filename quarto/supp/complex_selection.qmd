@@ -12,8 +12,7 @@ by any conditions we want.
 Let's select the data relating to the age, gut microbiome diversity, and
 bmi_group and save it as a separate variable.
 
-<b>*NOTE* the double square brackets containing the variable names: [[
-]]</b>. This is used because:
+<b>*NOTE* the double square brackets containing the variable names: [[]]</b>. This is used because:
 
 -   We are choosing columns from the **patients data frame** by indexing, carried out
     by the outer square brackets (<b>[</b>[]<b>]</b>).

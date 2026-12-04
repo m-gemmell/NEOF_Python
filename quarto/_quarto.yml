@@ -9,7 +9,7 @@ website:
   title: NEOF Python for bioinformatics
   description: NEOF Python for bioinformatics course by NEOF
   navbar:
-    title: NEOF R primer
+    title: NEOF Python for bfx
     collapse-below: lg
     left:
     - text: Intro
