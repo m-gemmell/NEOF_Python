@@ -23,6 +23,7 @@ This material's [cheatsheet](/appendix/cheatsheet.qmd) contains a quick referenc
 :::
 
 ## Len
+![](/images/measuring_tape_2.png){style="width:150px; background:white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 Imagine that we need to find the length of a __<u id='string'>string</u>__ of nucleotides (i.e. how many bases are in a piece of DNA).
 In this instance, we can use the built-in `len()` __<u id='function'>function</u>__ on the __<u id='string'>string</u>__.
@@ -48,6 +49,7 @@ len(DNA2)
 ```
 
 ## Combining strings
+![](/images/two_string_knot.png){style="width:150px; background:white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 You can use the `+` __<u id='operator'>operator</u>__ to paste 2 or more __<u id='string'>strings</u>__ together which is useful.
 
@@ -61,6 +63,7 @@ len(DNA3)
 ```
 
 ## Making a sentence from numbers
+![](/images/maths_book.png){style="width:150px; background:white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 The below code incorporates previously made __<u id='variable'>variables</u>__ and used __<u id='function'>functions</u>__ to create a sentence.
 Make a good attempt to understand it.

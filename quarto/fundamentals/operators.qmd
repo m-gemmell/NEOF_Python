@@ -27,8 +27,9 @@ Within it create a new __Markdown__ cell with the following headers:
 ### Operators
 ```
 
-
 ## Using operators
+![](/images/calculator_3.png){style="width:125px; background:white; border-radius:5px; border: 5px solid white" fig-align="center"}
+
 
 For each code block below create a __code cell__, enter the code, and run it.
 This will demonstrate the code output and give you some practice.

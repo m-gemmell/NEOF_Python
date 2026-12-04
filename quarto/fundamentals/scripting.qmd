@@ -2,7 +2,7 @@
 engine: knitr
 ---
 # Scripting in Python
-![](/images/scripting_icon.png){style="height:150px; border-radius:5px; border:5px solid white; background:white" fig-align="center"}
+![](/images/py_script.png){style="height:150px; border-radius:5px; border:5px solid white; background:white" fig-align="center"}
 
 ## Introduction to commands and scripts
 There are two important components to programming in __Python__; the commands that are committed by the user, and the interpreter which receives and implements the commands.
@@ -93,7 +93,7 @@ Do not enter the below, this is just an illustration of how three levels of tab 
 ```
 
 ## Scripting recap MCQs
-![](/images/question_bubble_black.png){style="width:200px; background:white; border-radius:5px; border: 5px solid white" fig-align="center"}
+![](/images/question_bubble_black.png){style="width:150px; background:white; border-radius:5px; border: 5px solid white" fig-align="center"}
 
 Wonderful! That is the end of the scripting page. Now time for some reinforcement.
 

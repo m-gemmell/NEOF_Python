@@ -186,6 +186,7 @@ When you are back in the file explorer page you may not yet see the new file you
 ![](/images/jupyter_notebook_refresh.png){style="width:1000px" fig-align="center"}
 
 ## Next step
+![](/images/python_fundamentals.png){style="width:125px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 With that quick tutorial of `jupyter-notebook` we can start python scripting in the next part: [Python fundamentals](/fundamentals/intro.qmd).
 

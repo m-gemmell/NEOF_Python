@@ -24,6 +24,7 @@ sequencers = "illumina,oxford_nanopore,pac-bio"
 ```
 
 ## Upper
+![](/images/a_to_A.png){style="width:150px; background:white; border-radius:5px" fig-align="center"}
 
 The `upper()` __<u id='method'>method</u>__ converts __<u id='string'>string</u> <u id='variable'>variables</u>__ to upper-case.
 
@@ -32,6 +33,7 @@ sequencers.upper()
 ```
 
 ## Split
+![](/images/split.png){style="width:150px; background:white; border-radius:5px" fig-align="center"}
 
 The `split()` __<u id='method'>method</u>__ chops a <u id='string'>string</u> up wherever the specified sub-string occurs (comma in this case).
 
@@ -40,6 +42,7 @@ sequencers.split(",")
 ```
 
 ## Multiple methods
+![](/images/multiple_methods.png){style="width:150px; background:white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 Multiple __<u id='method'>methods</u>__ can be used in one line. 
 This is the main advantage of the __<u id='method'>method</u>__ syntax.
@@ -49,6 +52,7 @@ sequencers.upper().split(",")
 ```
 
 ## Count
+![](/images/abacus_3.png){style="width:150px; background:white; border-radius:5px" fig-align="center"}
 
 We can also use built-in __<u id='method'>methods</u>__ for some simple analysis using the "DNA1" __<u id='string'>string</u>__ generated earlier.
 Use the `count()` __<u id='method'>method</u>__ to count the number of each nucleotide in the <u id='string'>string</u>.
@@ -75,6 +79,7 @@ Examples include:
 - `"I am a pattern"`
 
 ## GC content
+![](/images/gcpercent.png){style="width:250px; background:white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 By using the `len()` __<u id='function'>function</u>__ and the `count()` __<u id='method'>method</u>__, we can calculate the GC content of the DNA1 sequence.
 
