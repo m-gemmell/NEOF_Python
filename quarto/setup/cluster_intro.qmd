@@ -26,6 +26,21 @@ In our case the terminal window looks like the picture below. We are using the t
 
 You're now ready to start the workshop!
 
+## Inputting Commands
+
+Commands are in the following font and colour and should be run in the VNC window following the link provided to you by the course coordinators. (Do not try to run the following, however.)
+
+```{python, eval=FALSE}
+This is an example of a command.
+```
+
+## Pseudocode
+![](/images/noun-cherry-cake-5973.png){style="width:200px; border-radius:5px; border:5px solid white; background:white" fig-align="center"}
+
+Sometimes to illustrate how a concept works, we will illustrate it with some <b>pseudocode</b>. This is a way of representing a concept in simple terms that can be understood without knowing the correct programming terminology or syntax.
+
+Do not try to run the pseudocode as Python will not understand it.
+
 ## Load workshop data
 Before we get started, we need to copy across some data files to analyse later in the workshop.
 

@@ -1,4 +1,5 @@
 # Final exercises
+![](/images/challenge_2.png){style="width:200px; background: white; border-radius:5px; border: white 5px solid" fig-align="center"}
 
 In this last main part you will go through 3 sets of challenges.
 These are difficult and will help reinforce the skills and knowledge you have learnt through the course.
