@@ -13,5 +13,6 @@ We won't cover these in this tutorial as they are much less common.
 You can find good resources covering __Python control statements__ [online](https://www.tutorialspoint.com/python/python_loop_control.htm).
 
 ## Next step
+![](/images/biopython_logo.png){style="width:150px; background: white; border-radius:5px" fig-align="center"}
 
 The next part to cover is [Genomic data analysis with Python](/genomic/intro.qmd)

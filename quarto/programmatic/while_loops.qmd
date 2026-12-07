@@ -26,6 +26,7 @@ while <condition> :
 ```
 
 ## Examples
+![](/images/iterative_loops.png){style="width:200px; background: white; border-radius:5px; border: white 5px solid" fig-align="center"}
 
 Below are a few examples of __while loops__ you can create and run.
 Ensure you understand why the code is giving you the output.

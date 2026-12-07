@@ -2,7 +2,7 @@
 engine: knitr
 ---
 # Subsetting lists
-![](/images/noun-list-5537185.png){style="width:150px; background:white; border-radius:5px" fig-align="center"}
+![](/images/noun-list-5537185.png){style="width:150px; background:white; border-radius:5px; border: 5px solid white" fig-align="center"}
 
 A value from a __<u id='list'>list</u>__ can be retrieved by the **position** it occupies in the <u id='list'>list</u>.
 This selection can be carried out using square braces (`[]`).
@@ -15,12 +15,13 @@ Create your own informative __markdown cells__.
 :::
 
 ## Start from 0
+![](/images/zero_timer.png){style="width:150px; background:white; border-radius:5px; border:white solid 5px" fig-align="center"}
 
 One of the most vital aspects to grasp for Python is that data structures start at position __zero__.
 This can be confusing but is a common feature of many programming languages.
 
 ## Single values
-![](/images/one_hand.png){style="width:200px; background:white; border-radius:5px; border:white solid 5px" fig-align="center"}
+![](/images/one_hand.png){style="width:150px; background:white; border-radius:5px; border:white solid 5px" fig-align="center"}
 
 To select the first entry in a __<u id='list'>list</u>__ we use position "0" in the square braces.
 
@@ -49,7 +50,7 @@ gene_fold_change[-1]
 ```
 
 ## Multiple values
-![](/images/four_hand.png){style="width:200px; background:white; border-radius:5px; border:white 5px solid" fig-align="center"}
+![](/images/four_hand.png){style="width:150px; background:white; border-radius:5px; border:white 5px solid" fig-align="center"}
 
 The same technique also works to select a range of values from the __<u id='list'>list</u>__. 
 The upper and lower positions of the range are selected. 

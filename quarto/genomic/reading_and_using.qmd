@@ -7,6 +7,7 @@ engine: knitr
 A peculiarity of **Python** is that when a file has been read and then used it is removed from memory.
 
 ## In and out
+![](/images/in_one_ear_out_the_other.png){style="width:300px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 To demonstrate, create and run the three below **code cells**:
 
@@ -30,6 +31,7 @@ for record in R_undulata_data:
 Running them from top to bottom you will find that only the second **code cell** gives you output. The data in the variable **R_undulata_data** was used by the **for loop** in the 2nd code cell. Because it is a **python variable** created by __reading__ a file the information is then removed. Once you have __read__ information and used it once you need to __reread__ the information to use it again.
 
 ## ID only
+![](/images/id.png){style="width:150px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 Try running the code from the 3 **code cells** in 1 **code cell**.
 
@@ -47,6 +49,7 @@ for record in R_undulata_data:
 Again, you will only get the **ID** information.
 
 ## Rereading
+![](/images/dejavu.png){style="width:600px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 However, if you read the file again after using the **ID** information you can get both.
 

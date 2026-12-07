@@ -19,6 +19,8 @@ In this section we'll cover:
 - <u id='set_tooltip'>Sets</u>
 - <u id='dictionary_tooltip'>Dictionaries</u>
 
+## Setup
+
 Use the same notebook (__"01-Fundamentals"__) and add the following __markdown cell__:
 
 ```{python, eval=FALSE}

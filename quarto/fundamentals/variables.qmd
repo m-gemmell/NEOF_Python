@@ -28,6 +28,8 @@ __<u id='variable'>Variable</u> name rules__:
 Python supports several <u id='class'>classes</u> (or types) of __<u id='variable'>variables</u>__ including __<u id='string'>strings</u>__, __<u id='integer'>integers</u>__, __<u id='float'>floats</u>__, and __<u id='boolean'>booleans</u>__.
 We'll cover each of these in the next 3 pages.
 
+## Setup
+
 In a new __Markdown cell__ add the following:
 
 ```{python, eval=FALSE}

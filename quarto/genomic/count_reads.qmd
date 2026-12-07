@@ -2,7 +2,7 @@
 engine: knitr
 ---
 # Count reads
-![](/images/count.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+![](/images/count.png){style="width:200px; background: white; border-radius:5px; border: white 5px solid" fig-align="center"}
 
 We can implement a counter to tally the total number of reads in the file.
 

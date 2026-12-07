@@ -9,6 +9,7 @@ Using a __for__ __loop__ to move through the sequence file, we can check each DN
 If it is present, we'll remove it.
 
 ## Startswith
+![](/images/alpha.png){style="width:150px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 We are going to check for the presence of the 13 nucleotide PCR primer "ACACTGCTGATCG" at the start of the reads using the `.startswith()` __method__.
 This __method__ checks whether a __string__ starts with a particular sub-string and returns __True__ or __False__. 
@@ -44,6 +45,7 @@ var1.startswith("B")
 ```
 
 ## PCR removal
+![](/images/tweezer.png){style="width:150px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 The input for this primer removal step will be the 'wanted_sequences' __variable__ from the read filtering code (those of >=100bp in length).
 

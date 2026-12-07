@@ -11,6 +11,7 @@ For example, say we want to store the gene identifiers alongside our fold-change
 In this case the gene identifier would be the __key__ and the fold-change the __value__ of each pair. 
 
 ## Dictionary assignment
+![](/images/dictionary_assign.png){style="width:300px; background:white; border-radius:5px" fig-align="center"}
 
 __<u id='dictionary_tooltip'>Dictionaries</u>__ are defined using the curly braces (like <u id='set_tooltip'>sets</u>) with a pair of values given each time, separated by a colon (`{key:value}`).
 
@@ -35,6 +36,8 @@ gene_fold_change
 ```
 
 ## Dictionary indexing
+![](/images/dictionary_index.png){style="width:150px; background:white; border-radius:5px; border: 5px solid white
+" fig-align="center"}
 
 __<u id='dictionary_tooltip'>Dictionaries</u>__ are **indexed** meaning that individual records can be retrieved 
 very quickly (important if you are working with very large dictionaries).

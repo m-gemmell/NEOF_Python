@@ -9,6 +9,7 @@ A __<u id='set_tooltip'>set</u>__ is similar to a __<u id='list'>list</u>__ exce
 A __<u id='set_tooltip'>set</u>__ also differs from a __<u id='list'>list</u>__ in that they do not retain the order of the elements (unordered).
 
 ## Set assignment
+![](/images/curly_braces.png){style="width:125px; background:white; border-radius:5px" fig-align="center"}
 
 __<u id='set_tooltip'>Sets</u>__ are defined using the curly braces (`{}`). Define a __<u id='set_tooltip'>set</u>__ containing the plants found on the one pound coin. 
 
@@ -18,6 +19,7 @@ plants_set
 ```
 
 ## Add
+![](/images/thistle.png){style="width:125px; background:white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 We forgot the Scottish thistle! 
 We can add a new element to our __<u id='set_tooltip'>set</u>__ using the `.add()` __<u id='method'>method</u>__.

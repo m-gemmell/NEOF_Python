@@ -36,6 +36,7 @@ else:
 ```
 
 ## Case sensitivity
+![](/images/case_senistive_dna.png){style="width:400px; background: white; border-radius: 5px" fig-align="center"}
 
 You will notice both pieces of code say the compared sequences don't have the same amounts of As.
 However `b` & `c` both have 2 As.

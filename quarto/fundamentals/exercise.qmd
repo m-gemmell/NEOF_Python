@@ -14,7 +14,7 @@ Try your best to solve each challenge but use the solutions for help if you woul
 Even if your method works it can be good to check the solution as there are many ways to do the same thing in python.
 
 ## Fundamental exercise notebook
-![](/images/notebook.png){style="width:100px" fig-align="center"}
+![](/images/notebook.png){style="width:100px; background: white; border-radius: 5px; border: white solid 5px" fig-align="center"}
 
 Create a new notebook called "02-Fundamental_exercises". Use this notebook to carry out the challenges.
 

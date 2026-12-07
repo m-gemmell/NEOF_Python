@@ -21,6 +21,7 @@ Create a new __markdown cell__ with the following:
 ```
 
 ## Type
+![](/images/tag_type.png){style="width:125px; background:white; border-radius:5px; border: 5px white solid" fig-align="center"}
 
 You can check the __<u id='class'>class</u>__ of a __<u id='variable'>variable</u>__ by passing it to the `type()` __<u id='function'>function</u>__.
 

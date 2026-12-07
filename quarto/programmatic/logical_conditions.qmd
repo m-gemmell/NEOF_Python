@@ -2,7 +2,7 @@
 engine: knitr
 ---
 # Logical conditions
-![](/images/logical.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
+![](/images/logical.png){style="width:200px; background: white; border-radius:5px; border: 5px white solid" fig-align="center"}
 
 A powerful feature of most programming languages is the ability to compare values/**variables** and to make decisions based upon the outcome.
 This type of behaviour is achieved using __logical conditions__.
@@ -11,6 +11,7 @@ The __conditions__ allowed depends on the type of data you are comparing.
 You cannot use greater than (`>`) or less than (`<`) on **string variables** directly (although you could compare their lengths).
 
 ## Python logical conditions
+![](/images/yes_no.png){style="width:125px; background: white; border-radius:5px; border: 5px white solid" fig-align="center"}
 
 **Python supports the following logical conditions:**
 

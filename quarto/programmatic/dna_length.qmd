@@ -24,6 +24,7 @@ else:
 ```
 
 ## Statement variables
+![](/images/reuse_bag.png){style="width:125px; background: white; border-radius: 5px" fig-align="center"}
 
 You may have noticed that we created the **variables** `dna1` and `dna2` to contain `a` and `b`.
 The **variables** `dna1` and `dna2` are then used in the **if else statement**.

@@ -11,6 +11,7 @@ Additional items can be added to the __<u id='list'>list</u>__ and by default wi
 Finally, __<u id='list'>lists</u>__ are indexed meaning that we can easily retrieve the 1st, 2nd....nth item from the __<u id='list'>list</u>__.
 
 ## List assignment
+![](/images/square_brackets.png){style="width:125px; background:white; border-radius:5px" fig-align="center"}
 
 We define a __<u id='list'>list</u>__ like any other __<u id='variable'>variable</u>__. 
 To add multiple values to the __<u id='list'>list</u>__ we enclose them in square braces (`[]`) and include a comma between each value.
@@ -24,6 +25,7 @@ gene_fold_change
 ```
 
 ## Append
+![](/images/paper_clip.png){style="width:125px; background:white; border-radius:5px" fig-align="center"}
 
 To add an additional value to the **end** of the __<u id='list'>list</u>__, we can use the `.append()` __<u id='method'>method</u>__.
 
@@ -38,6 +40,7 @@ Each unique __<u id='method'>method</u>__ can only be used on one type of data. 
 :::
 
 ## Classes in lists
+![](/images/class_2.png){style="width:125px; background:white; border-radius:5px" fig-align="center"}
 
 You can create __<u id='list'>lists</u>__ containing <u id='string'>strings</u>.
 

@@ -10,6 +10,8 @@ This may be a task that you need to run repeatedly on your data.
 By storing these instructions in a single __<u id='function'>function</u>/<u id='method'>method</u>__, you only need to enter the code once and simply re-use it each time. 
 A __<u id='function'>function</u>/<u id='method'>method</u>__ returns a value after it has performed the specific task.
 
+## Setup
+
 Use the same notebook (__"01-Fundamentals"__) and add the following __markdown cell__:
 
 ```{python, eval=FALSE}
