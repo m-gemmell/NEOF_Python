@@ -1620,44 +1620,28 @@
     "href": "exercises/intro.html",
     "title": "Final exercises",
     "section": "",
-    "text": "In this last main part you will go through 3 sets of challenges. These are difficult and will help reinforce the skills and knowledge you have learnt through the course.\n\n\n\n\n\n\n\nThe fundamental recap exercise contains five challenges to act as a refresher of Python fundamentals.\n\n\n\n\n\n\n\n\nThe national animals exercise contains eight challenges using a file of countries and their national animals. I consider this the hardest set of challenges utilising data streams, data structure, and more.\n\n\n\n\n\n\n\n\nTHE FASTQ exercise will involve reading in a FASTQ file, filtering and trimming it, and then writing out the modifying data to a new FASTQ file.",
-    "crumbs": [
-      "Exercises",
-      "Final exercises"
-    ]
+    "text": "In this last main part you will go through 3 sets of challenges. These are difficult and will help reinforce the skills and knowledge you have learnt through the course.\n\n\n\n\n\n\n\nThe fundamental recap exercise contains five challenges to act as a refresher of Python fundamentals.\n\n\n\n\n\n\n\n\nThe national animals exercise contains eight challenges using a file of countries and their national animals. I consider this the hardest set of challenges utilising data streams, data structure, and more.\n\n\n\n\n\n\n\n\nTHE FASTQ exercise will involve reading in a FASTQ file, filtering and trimming it, and then writing out the modifying data to a new FASTQ file."
   },
   {
     "objectID": "exercises/intro.html#fundamental-recap",
     "href": "exercises/intro.html#fundamental-recap",
     "title": "Final exercises",
     "section": "",
-    "text": "The fundamental recap exercise contains five challenges to act as a refresher of Python fundamentals.",
-    "crumbs": [
-      "Exercises",
-      "Final exercises"
-    ]
+    "text": "The fundamental recap exercise contains five challenges to act as a refresher of Python fundamentals."
   },
   {
     "objectID": "exercises/intro.html#national-animals",
     "href": "exercises/intro.html#national-animals",
     "title": "Final exercises",
     "section": "",
-    "text": "The national animals exercise contains eight challenges using a file of countries and their national animals. I consider this the hardest set of challenges utilising data streams, data structure, and more.",
-    "crumbs": [
-      "Exercises",
-      "Final exercises"
-    ]
+    "text": "The national animals exercise contains eight challenges using a file of countries and their national animals. I consider this the hardest set of challenges utilising data streams, data structure, and more."
   },
   {
     "objectID": "exercises/intro.html#fastq",
     "href": "exercises/intro.html#fastq",
     "title": "Final exercises",
     "section": "",
-    "text": "THE FASTQ exercise will involve reading in a FASTQ file, filtering and trimming it, and then writing out the modifying data to a new FASTQ file.",
-    "crumbs": [
-      "Exercises",
-      "Final exercises"
-    ]
+    "text": "THE FASTQ exercise will involve reading in a FASTQ file, filtering and trimming it, and then writing out the modifying data to a new FASTQ file."
   },
   {
     "objectID": "fundamentals/annotations.html",
@@ -2689,33 +2673,21 @@
     "href": "supp/intro.html",
     "title": "Supplementary",
     "section": "",
-    "text": "These supplementary material serves as a brief introduction to two very powerful Python libraries: pandas, and matplotlib.\nThis part will also expand on the use of loops, reading and writing files, subsetting data, and applying functions that you have already practiced.\n\n\n\n\n\n\n\nPandas is an excellent library that allows you to work with tabular data in Python. You will learn how to:\n\nRead in a csv file\nCarry out complex selections (i.e. subset the tabular data)\nUse a for loop to work with pandas object\n\n\n\n\n\n\n\n\n\nMatplotlib is an excellent library to create plots in Python. In this brief page you’ll create a bar chart and scatter plot.",
-    "crumbs": [
-      "Supp",
-      "Supplementary"
-    ]
+    "text": "These supplementary material serves as a brief introduction to two very powerful Python libraries: pandas, and matplotlib.\nThis part will also expand on the use of loops, reading and writing files, subsetting data, and applying functions that you have already practiced.\n\n\n\n\n\n\n\nPandas is an excellent library that allows you to work with tabular data in Python. You will learn how to:\n\nRead in a csv file\nCarry out complex selections (i.e. subset the tabular data)\nUse a for loop to work with pandas object\n\n\n\n\n\n\n\n\n\nMatplotlib is an excellent library to create plots in Python. In this brief page you’ll create a bar chart and scatter plot."
   },
   {
     "objectID": "supp/intro.html#pandas",
     "href": "supp/intro.html#pandas",
     "title": "Supplementary",
     "section": "",
-    "text": "Pandas is an excellent library that allows you to work with tabular data in Python. You will learn how to:\n\nRead in a csv file\nCarry out complex selections (i.e. subset the tabular data)\nUse a for loop to work with pandas object",
-    "crumbs": [
-      "Supp",
-      "Supplementary"
-    ]
+    "text": "Pandas is an excellent library that allows you to work with tabular data in Python. You will learn how to:\n\nRead in a csv file\nCarry out complex selections (i.e. subset the tabular data)\nUse a for loop to work with pandas object"
   },
   {
     "objectID": "supp/intro.html#matplotlib",
     "href": "supp/intro.html#matplotlib",
     "title": "Supplementary",
     "section": "",
-    "text": "Matplotlib is an excellent library to create plots in Python. In this brief page you’ll create a bar chart and scatter plot.",
-    "crumbs": [
-      "Supp",
-      "Supplementary"
-    ]
+    "text": "Matplotlib is an excellent library to create plots in Python. In this brief page you’ll create a bar chart and scatter plot."
   },
   {
     "objectID": "supp/plotting.html",

@@ -1,0 +1,88 @@
+---
+engine: knitr
+---
+# CSV files
+![](/images/csv.png){style="width:200px; border-radius: 5px; background: white; border: white solid 5px" fig-align="center"}
+
+The Python **library** [pandas](https://pandas.pydata.org/) is
+specifically designed for reading delimited text files. It pre-processes
+text data files and makes them easier to process and use in analysis.
+
+[Pandas](https://pandas.pydata.org/) allows us to access certain
+elements within each row. For example, the gender of each patient.
+
+With [pandas](https://pandas.pydata.org/) let us **read** in the file
+**"patients_gut_data.csv"**.
+
+## Import module
+
+First we need to load the [pandas](https://pandas.pydata.org/)
+**module**.
+
+```{python, eval=FALSE}
+#load pandas
+import pandas
+```
+
+## Read data
+
+Next we will **read** in the data with the
+[pandas](https://pandas.pydata.org/) **function** `read_csv()`.
+
+```{python, eval=FALSE}
+#Read in csv file
+patients = pandas.read_csv("patients_gut_data.csv")
+```
+
+We have read in a __[DataFrame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html)__.
+Look at the top of this __DataFrame__ with the `.head()` __method__.
+
+```{python, eval=FALSE}
+patients.head()
+```
+
+One very useful feature of [pandas](https://pandas.pydata.org/) is that
+the **object** created when **reading** in the file will not dissappear
+when it is used. This means you can **read** in the file once and do
+many tasks with the resulting **object**.
+
+## Data types
+
+Next, we can take a look at how [pandas](https://pandas.pydata.org/) has stored the data by looking at the **".dtypes"** (data types).
+
+```{python, eval=FALSE}
+print(patients.dtypes)
+```
+
+Pandas has automatically used the column headers as the variable names,
+and assigned each variable a type based on the data:
+
+-   **int64**: An integer
+-   **float64**: A floating point number
+-   **object**: A catch all term for string types
+
+## Columns and index
+
+We can access a single column of data by it's variable name assigned by
+[pandas](https://pandas.pydata.org/). For example, to access the
+'diversity' column:
+
+```{python, eval=FALSE}
+print(patients.diversity)
+```
+
+To access individual records, we need to first tell
+[pandas](https://pandas.pydata.org/) which column contains the index, or
+sample names.
+
+We can set the **index** column when **reading** in the file with the
+option `index_col`. In the case of the **"patients_gut_data.csv"** data
+file, the identifiers are in the first column, which Python counts as
+column zero.
+
+```{python, eval=FALSE}
+#Read in file and use 1st column as index
+patients = pandas.read_csv("patients_gut_data.csv", index_col=0)
+#Print nationality information for Sample-21
+print(patients.nationality["Sample-21"])
+```
