@@ -3,7 +3,7 @@
 ## Intro & Foundations
 
 <div class="container">
-<iframe src="https://www.youtube.com/embed/YthRD3MQ3a4" 
+<iframe src="https://www.youtube.com/embed/AweDnhIozXc" 
 frameborder="0" allowfullscreen class="video"></iframe>
 </div>
 
@@ -12,7 +12,7 @@ frameborder="0" allowfullscreen class="video"></iframe>
 ## Programmatic coding
 
 <div class="container">
-<iframe src="https://www.youtube.com/embed/INf4F9t-Hpo" 
+<iframe src="https://www.youtube.com/embed/XJUt9VOM1h0" 
 frameborder="0" allowfullscreen class="video"></iframe>
 </div>
 
