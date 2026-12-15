@@ -61,12 +61,12 @@ website:
     align: left
     contents:
     - href: fundamentals/intro.qmd
-    - section: "Scripts"
+    - section: "F2 Scripts"
       contents:
       - href: fundamentals\scripting.qmd
       - href: fundamentals\operators.qmd
       - href: fundamentals\annotations.qmd
-    - section: "Variables"
+    - section: "F3 Variables"
       contents:
       - href: fundamentals\variables.qmd
       - href: fundamentals\strings.qmd
@@ -76,13 +76,13 @@ website:
       - href: fundamentals\transform.qmd
     - href: fundamentals\code_cells.qmd
     - href: fundamentals\fundamental_mcqs.qmd
-    - section: "Functions & methods"
+    - section: "F6 Functions & methods"
       contents:
       - href: fundamentals\functions_and_methods.qmd
       - href: fundamentals\functions.qmd
       - href: fundamentals\methods.qmd
       - href: fundamentals\function_method_mcq.qmd
-    - section: "Data structures"
+    - section: "F7 Data structures"
       contents:
       - href: fundamentals\data_structures.qmd
       - href: fundamentals\lists.qmd
@@ -97,7 +97,7 @@ website:
     align: left
     contents:
     - href: programmatic/intro.qmd
-    - section: "Conditions"
+    - section: "P2 Conditions"
       contents:
       - href: programmatic/logical_conditions.qmd
       - href: programmatic/if.qmd
@@ -105,7 +105,7 @@ website:
       - href: programmatic/dna_length.qmd
       - href: programmatic/nt_count.qmd
       - href: programmatic\conditions_reflection.qmd
-    - section: "Loops"
+    - section: "P3 Loops"
       contents:
       - href: programmatic/loops.qmd
       - href: programmatic/for_loops.qmd
@@ -121,7 +121,7 @@ website:
     align: left
     contents:
     - href: genomic/intro.qmd
-    - section: "Reading"
+    - section: "G2 Reading"
       contents:
       - href: genomic/fastq.qmd
       - href: genomic/reading_fastq.qmd
@@ -130,13 +130,13 @@ website:
       - href: genomic/translate.qmd
       - href: genomic/count_reads.qmd
       - href: genomic/read_mcqs.qmd
-    - section: "Modifying"
+    - section: "G3 Modifying"
       contents:
       - href: genomic/filter_dna.qmd
       - href: genomic/filter_length.qmd
       - href: genomic/filter_pcr.qmd
       - href: genomic/modify_reflection.qmd
-    - section: "Read and writing"
+    - section: "G4 Read and writing"
       contents:
       - href: genomic/data_stream.qmd
       - href: genomic/open.qmd
@@ -144,7 +144,7 @@ website:
       - href: genomic/write_data.qmd
       - href: genomic/filtered_undulate.qmd
       - href: genomic/reading_and_writing_recap.qmd
-    - section: "Logical operators"
+    - section: "G5 Logical operators"
       contents:
       - href: genomic/logical_operators.qmd
       - href: genomic/and.qmd
@@ -167,7 +167,7 @@ website:
     align: left
     contents:
     - href: supp/intro.qmd
-    - section: "Pandas"
+    - section: "S2 Pandas"
       contents:
       - href: supp/pandas.qmd
       - href: supp/csv.qmd

@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# For Loops
+# P3.2 For Loops
 ![](/images/assembly_line_robot.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 One of the most important and most common type of **loops** is the **for** **loop**.

@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Structuring data
+# F7.1 Structuring data
 ![](/images/python_data_structure.png){style="width:200px; background:white; border-radius:5px" fig-align="center"}
 
 We now know the different types of data points that Python can hold, whether

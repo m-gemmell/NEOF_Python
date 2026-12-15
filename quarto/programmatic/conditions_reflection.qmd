@@ -1,4 +1,4 @@
-# Conditions reflection
+# P2.6 Conditions reflection
 ![](/images/reflection.png){style="width:200px; background: white; border-radius:100px; border: white solid 5px" fig-align="center"}
 
 Marvellous! **If** and **else statements** can be used to make decisions in our programs by comparing values.

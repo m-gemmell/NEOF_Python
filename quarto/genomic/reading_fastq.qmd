@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Read a FASTQ into Python
+# G2.2 Read a FASTQ into Python
 ![](/images/Leucoraja erinacea.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 **Scenario:** You have just received some FASTQ formatted data back from your sequencing facility. The data was generated using a  whole-genome sequencing approach to sequence the genome of the undulate ray, *Raja undulata*.

@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Matplotlib
+# S3 Matplotlib
 ![](/images/matplotlib.webp){style="width:400px; background:white; border-radius:5px" fig-align="center"}
 
 We can also use Python to produce plots of our data.

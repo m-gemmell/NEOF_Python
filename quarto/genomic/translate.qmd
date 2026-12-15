@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Translate
+# G2.5 Translate
 ![](/images/DNA_translation.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 We can perform various operations on each of the record elements.

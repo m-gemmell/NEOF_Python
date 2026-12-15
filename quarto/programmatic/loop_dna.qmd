@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Loop through DNA nucleotides
+# P3.3 Loop through DNA nucleotides
 ![](/images/loop_thru_dna.png){style="width:200px; background: white; border-radius:5px; border: 5px solid white" fig-align="center"}
 
 **For loops** are extremely useful when we have a lot of values (for example, in a **list**) and we need to apply some commands to all of them.

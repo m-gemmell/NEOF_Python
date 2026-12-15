@@ -1,4 +1,4 @@
-# Repeating instructions
+# P3.1 Repeating instructions
 ![](/images/loopdeloo.png){style="width:200px; background: white; border-radius: 5px; border: white solid 5px" fig-align="center"}
 
 You have knowledge of Python data structures (**lists**, **sets**, and **dictionaries**), what type of data they hold, and how we can access the elements within them.

@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Strings
+# F3.2 Strings
 ![](/images/string_bubble.png){style="width:200px; background: white; border-radius:5px; border: 5px white solid" fig-align="center"}
 
 __<u id='string'>Strings</u>__ are used to store alphanumeric text. A __<u id='string'>string</u>__ is defined by enclosing the text with either single quotes (`'text'`) or double quotes (`"text"`).

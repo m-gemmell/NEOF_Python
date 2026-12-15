@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Subsetting lists
+# F7.3 Subsetting lists
 ![](/images/noun-list-5537185.png){style="width:150px; background:white; border-radius:5px; border: 5px solid white" fig-align="center"}
 
 A value from a __<u id='list'>list</u>__ can be retrieved by the **position** it occupies in the <u id='list'>list</u>.

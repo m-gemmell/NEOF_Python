@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# And & or
+# G5.1 And & or
 ![](/images/logic.png){style="width:150px; background: white; border: white 5px solid; border-radius:5px" fig-align="center"}
 
 In this chapter you will learn how to use 2 different __logical operators__:

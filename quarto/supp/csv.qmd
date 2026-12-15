@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# CSV files
+# S2.2 CSV files
 ![](/images/csv.png){style="width:200px; border-radius: 5px; background: white; border: white solid 5px" fig-align="center"}
 
 The Python **library** [pandas](https://pandas.pydata.org/) is

@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Filter by GC% range
+# G5.3 Filter by GC% range
 ![](/images/40_60_range.png){style="width:400px; background: white; border-radius:5px" fig-align="center"}
 
 With the `and` __logical operator__ we can filter by a GC% range.

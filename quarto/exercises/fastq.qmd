@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# FASTQ exercise
+# E4 FASTQ exercise
 ![](/images/Coriobacteriia.png){style="width:200px; background:white; border-radius:5px" fig-align="center"}
 
 In this exercise you will read in a FASTQ file, carry out some filtering, and then write the filtered data to a new FASTQ file.

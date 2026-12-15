@@ -1,4 +1,4 @@
-# Filtering & trimming DNA Data
+# G3.1 Filtering & trimming DNA Data
 ![](/images/modify_dna.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 Suppose we want to filter  and/or trim raw sequence reads by some parameter.

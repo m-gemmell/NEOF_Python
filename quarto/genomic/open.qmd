@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Open
+# G4.2 Open
 ![](/images/open_file.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 The `open` __function__ asks the Python interpreter to make a link to the specified file and __open__ a data stream.

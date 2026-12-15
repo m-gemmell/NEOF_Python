@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# DNA length comparison
+# P2.4 DNA length comparison
 ![](/images/measuring_tape.png){style="width:200px; background: white; border-radius: 5px" fig-align="center"}
 
 For our first **if else statement** we'll compare the lengths of the DNA **variables** we created in the last page.

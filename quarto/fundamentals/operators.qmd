@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Operators
+# F2.2 Operators
 ![](/images/bodmas_ribbon.png){style="width:650px; background:white; border-radius:5px" fig-align="center"}
 
 Python allows the use of the usual arithmetic __<u id='operator'>operators</u>__ and follows the traditional rules of mathematical precedence (BODMAS). 

@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Methods
+# F6.3 Methods
 ![](/images/percent.png){style="width:200px; background: white; border-radius: 5px; border: white solid 5px" fig-align="center"}
 
 __<u id='method'>Methods</u>__ are very similar to __<u id='function'>functions</u>__ in that they process an input in some manner.

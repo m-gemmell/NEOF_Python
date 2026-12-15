@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Python instructions
+# F6.1 Python instructions
 ![](/images/function.png){style="width:200px; background:white; border-radius:5px" fig-align="center"}
 
 __<u id='function'>Functions</u> __ and __<u id='method'>methods</u>__ are groups of instructions that perform specific tasks. 

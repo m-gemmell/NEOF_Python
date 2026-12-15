@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# National animals exercise
+# E3 National animals exercise
 ![](/images/tiger.png){style="width:250px; border-radius:5px; background:white" fig-align="center"}
 
 In this chapter you'll be going through a set of challenges which involves a file containing information on the national animals of different countries. It contains two columns; __Country__ and __National Animal__. This dataset was found in [kaggle](https://www.kaggle.com/datasets/rambomind/countries-and-their-national-animals).

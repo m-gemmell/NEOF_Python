@@ -1,4 +1,4 @@
-# Tabular data
+# S2.1 Tabular data
 ![](/images/pandas.png){style="width:250px; border-radius:5px; background: white" fig-align="center"}
 
 Often scientists store tabular data in delimited text files. 

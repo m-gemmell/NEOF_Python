@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Read a data file
+# G4.3 Read a data file
 ![](/images/reading_glasses.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 Create your first coding __cell__ in your __"05-Reading_and_writing"__ notebook. Add the location of your working directory and load the __SeqIO library__.

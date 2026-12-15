@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Length filtering
+# G3.2 Length filtering
 ![](/images/filter_2.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 Using what we know, we will create code to remove/filter reads shorter than a specified read-length threshold from a FastQ file.

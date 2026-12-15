@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Fundamental recap exercise
+# E2 Fundamental recap exercise
 ![](/images/exercise_2.png){style="width:175px; background: white; border-radius:5px; border: white 5px solid" fig-align="center"}
 
 In this section you'll be going through multiple exercises.

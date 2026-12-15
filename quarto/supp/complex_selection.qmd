@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Complex selections
+# S2.3 Complex selections
 ![](/images/filter_icon.png){style="width:200px; border-radius:5px" fig-align="center"}
 
 Pandas is very powerful for selecting columns and records from the data

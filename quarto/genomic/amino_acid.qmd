@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Amino acid detection
+# G5.5 Amino acid detection
 ![](/images/amino_acid.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 In this part you will translate part of each sequence with `.translate()`.

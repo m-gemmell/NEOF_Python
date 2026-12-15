@@ -1,4 +1,4 @@
-# Reading recap
+# G2.7 Reading recap
 ![](/images/question_bubble_orange.png){style="width:150px; background: white; border-radius:5px; border: 5px solid white" fig-align="center"}
 
 Superb! That is the end of this section. Ensure you are saving your **notebook** regularly.

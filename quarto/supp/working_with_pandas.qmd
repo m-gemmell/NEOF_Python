@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Working with pandas objects
+# S2.4 Working with pandas objects
 ![](/images/function.jpg){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 [Pandas](https://pandas.pydata.org/) provides useful methods for working

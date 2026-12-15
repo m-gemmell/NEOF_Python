@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Complement a DNA sequence
+# P3.4 Complement a DNA sequence
 ![](/images/complement.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 Next, let's use this **loop** functionality to do something useful to each base such as converting each nucleotide to the appropriate complement base.

@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Write out the filtered Undulate ray sequence data
+# G4.5 Write out the filtered Undulate ray sequence data
 ![](/images/Leucoraja erinacea.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 Returning to our example data relating to the undulate ray, we have a list of sequence records (trimmed_sequences).

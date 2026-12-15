@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Transforming variables
+# F3.6 Transforming variables
 ![](/images/transform.png){style="width:200px; background:white; border-radius:100px" fig-align="center"}
 
 __<u id='variable'>Variables</u>__ can be transformed from one __<u id='class'>class</u>__ to another provided the value can be coerced into the new data type (I.e. you could not transform a  __<u id='string'>string</u>__ of text to a __<u id='float'>floating point numbers</u>__). 

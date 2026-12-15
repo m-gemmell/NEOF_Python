@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Reverse-complement a DNA sequence
+# P3.5 Reverse-complement a DNA sequence
 ![](/images/reverse_complement.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 To generate the reverse complement we can use Python's built in `reversed()` **function** to reverse the __string__.

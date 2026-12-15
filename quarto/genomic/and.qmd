@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# And logical operator
+# G5.2 And logical operator
 ![](/images/and.png){style="width:150px; background: white; border: white 5px solid; border-radius:5px" fig-align="center"}
 
 We will first look at the `and` __logical operator__. 

@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Lists
+# F7.2 Lists
 ![](/images/shopping_list.png){style="width:200px; background:white; border-radius:5px" fig-align="center"}
 
 __<u id='list'>Lists</u>__ are used to store multiple items within a single __<u id='variable'>variable</u>__. 

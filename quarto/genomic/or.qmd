@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Or logical operator
+# G5.4 Or logical operator
 ![](/images/oar.png){style="width:150px; background: white; border-radius:5px" fig-align="center"}
 
 For this we will use the `or` __logical operator__. This allows us to test two comparisons and __if__ the first __or__ second is `True` the __condition__ will return the output. Lets go through a few examples.

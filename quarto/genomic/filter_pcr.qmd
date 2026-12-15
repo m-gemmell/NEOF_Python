@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Trim PCR primers
+# G3.3 Trim PCR primers
 ![](/images/scissors_2.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 Often you may want to check your sequence file for PCR primers, and remove/trim them when they are found.

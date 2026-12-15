@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# If statements
+# P2.2 If statements
 ![](/images/switch.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 By testing whether certain comparisons evaluate as either **True** or **False**, we can change the flow of our programs.

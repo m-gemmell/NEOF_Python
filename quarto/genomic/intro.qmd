@@ -1,4 +1,4 @@
-# Genomic data analysis
+# G1 Genomic data analysis
 ![](/images/biopython_logo.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 **Biopython** is a suite of **libraries** and tools designed for analysis of biological datasets in Python, largely centred around the processing of DNA sequence data.

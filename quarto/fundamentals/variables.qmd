@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Variable rules
+# F3.1 Variable rules
 ![](/images/cargo_container.png){style="width:200px; background:white; border-radius:5px; border: white 5px solid" fig-align="center"}
 
 __<u id='variable'>Variables</u>__ are used to store information which can then be referenced or manipulated later. 

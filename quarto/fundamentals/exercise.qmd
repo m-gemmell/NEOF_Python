@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Fundamental exercise {#fundamental_exercise}
+# F8 Fundamental exercise {#fundamental_exercise}
 ![](/images/Mimas tiliae.png){style="width:200px" fig-align="center"}
 
 To reinforce what you have learnt please attempt the challenges in this page.

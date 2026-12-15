@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Nucleotide count comparison
+# P2.5 Nucleotide count comparison
 ![](/images/abacus.png){style="width:200px; background: white; border-radius:5px" fig-align="center"}
 
 In this page we'll compare the numbers of specific nucleotides between sequences.

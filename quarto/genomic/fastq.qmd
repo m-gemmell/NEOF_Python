@@ -1,4 +1,4 @@
-# FASTQ
+# G2.1 FASTQ
 ![](/images/fastq.png){style="width:150px; background: white; border-radius:5px" fig-align="center"}
 
 Before carrying out any genomic analysis in Python we first need to **read** in some genomic data.

@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# While loops
+# P3.7 While loops
 ![](/images/while_loop.png){style="width:200px; background: white; border-radius:5px; border: white 5px solid" fig-align="center"}
 
 The other type of **loop** you might encounter is the **while** **loop**. A **while** **loop** continues to run **while** a statement remains **True**. 

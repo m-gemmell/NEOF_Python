@@ -2,7 +2,7 @@
 engine: knitr
 ---
 
-# Functions
+# F6.2 Functions
 ![](/images/dna.png){style="width:200px; background:white; border-radius:5px" fig-align="center"}
 
 A __<u id='function'>function</u>__ is a distinct piece of code which requires data for it to run.

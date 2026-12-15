@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Reading and using files
+# G2.4 Reading and using files
 ![](/images/disappear.png){style="width:200px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 A peculiarity of **Python** is that when a file has been read and then used it is removed from memory.

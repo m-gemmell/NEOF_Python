@@ -1,4 +1,4 @@
-# Reading and writing recap
+# G4.6 Reading and writing recap
 ![](/images/question_bubble_red.png){style="width:150px; background: white; border-radius:5px; border: white solid 5px" fig-align="center"}
 
 Sublime! You've successfully finished this chapter.

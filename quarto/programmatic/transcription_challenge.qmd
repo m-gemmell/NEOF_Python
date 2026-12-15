@@ -1,7 +1,7 @@
 ---
 engine: knitr
 ---
-# Transcription challenge
+# P3.6 Transcription challenge
 ![](/images/transcription.png){style="width:200px; background: white; border-radius:5px; border: 5px white solid" fig-align="center"}
 
 In a new __code cell__ create and run code to transcribe the DNA (__"DNA_string"__) to a RNA sequence.

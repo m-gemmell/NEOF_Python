@@ -1,4 +1,4 @@
-# Logical operators reflection
+# G5.6 Logical operators reflection
 ![](/images/reflection.png){style="width:200px; background: white; border-radius:100px; border: white solid 5px" fig-align="center"}
 
 Excellent! You have learnt how to use the `and` and `or` __logical operators__.
